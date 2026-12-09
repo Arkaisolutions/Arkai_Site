@@ -14,7 +14,7 @@
     "badge": "Agência de Automação com IA",
     "title1": "Mais receita.",
     "title2": "Sem contratar mais ninguém.",
-    "subtitle": "A Arkai Solutions constrói sistemas autônomos de IA que captam leads, fecham vendas e tocam a operação 24/7 — pra sua empresa escalar sem aumentar a equipe.",
+    "subtitle": "A Arkai Solutions constrói sistemas autônomos de IA que captam leads, fecham vendas e tocam a operação 24/7, pra sua empresa escalar sem aumentar a equipe.",
     "ctaPrimary": "Quero meu diagnóstico grátis",
     "ctaSecondary": "Ver sistemas reais",
     "stat1Value": "24/7",
@@ -75,14 +75,14 @@
       "titleLines": ["Você contrataria", "6 profissionais.", "Contrate 1 sistema,", "pelo preço de 1 CLT."],
       "alternateTitleLines": ["Não é você que", "se molda ao sistema.", "É o sistema que", "se molda a você."],
       "alternateMobileTitleLines": ["Não é você", "que se molda", "ao sistema.", "É o sistema", "que se molda", "a você."],
-      "subtitle": "Uma operação inteira de vendas e atendimento — montada com agentes que já rodam em produção. Trabalham 24/7, sem férias, sem 13º, sem faltas.",
+      "subtitle": "Uma operação inteira de vendas e atendimento, montada com agentes que já rodam em produção. Trabalham 24/7, sem férias, sem 13º, sem faltas.",
       "ctaPrimary": "Quero minha vaga",
       "ctaSecondary": "Como funciona?"
     },
     "problem": {
       "eyebrow": "O problema real",
       "title": "Você paga o clique. Mas só fatura se converter.",
-      "body": "Quanto custa um lead que esfria 4 horas esperando atendimento? Quanto vale a venda perdida porque a recepção estava ocupada? Você queima verba de Meta Ads enquanto leads quentes vão pra concorrência mais rápida. A diferença entre quem cresce e quem trava é o tempo de resposta — e a consistência."
+      "body": "Quanto custa um lead que esfria 4 horas esperando atendimento? Quanto vale a venda perdida porque a recepção estava ocupada? Você queima verba de Meta Ads enquanto leads quentes vão pra concorrência mais rápida. A diferença entre quem cresce e quem trava é o tempo de resposta, e a consistência."
     },
     "solution": {
       "eyebrow": "A solução completa",
@@ -94,7 +94,7 @@
       "eyebrow": "A sua equipe IA",
       "title1": "Você contrataria 6 profissionais.",
       "title2": "Contrate 1 sistema, pelo preço de 1 CLT.",
-      "subtitle": "Cada agente faz o trabalho de um cargo — juntos, 24/7, sem folha de pagamento, sem rotatividade e sem você gerenciar ninguém.",
+      "subtitle": "Cada agente faz o trabalho de um cargo: juntos, 24/7, sem folha de pagamento, sem rotatividade e sem você gerenciar ninguém.",
       "replaceLabel": "O que muda",
       "roles": [
         { "icon": "agent",    "name": "Atendimento", "role": "Responde cada contato em segundos, 24 horas, inclusive áudio e foto.", "replaces": "Ninguém espera para ser atendido." },
@@ -189,7 +189,7 @@
         },
         {
           "q": "Quanto tempo até ver resultado?",
-          "a": "Implantação completa em até 30 dias (configuração + treinamento + go-live). A partir do go-live, agentes começam a operar 24/7. Volume de leads cresce conforme você acelera tráfego pago — eles ficam mais inteligentes a cada interação."
+          "a": "Implantação completa em até 30 dias (configuração + treinamento + go-live). A partir do go-live, agentes começam a operar 24/7. Volume de leads cresce conforme você acelera tráfego pago: eles ficam mais inteligentes a cada interação."
         }
       ]
     },
@@ -202,16 +202,16 @@
     }
   },
   "seo": {
-    "agenciaTitle": "Arkai Solutions — Operação com seis agentes de IA",
+    "agenciaTitle": "Arkai Solutions · Operação com seis agentes de IA",
     "agenciaDesc": "Seis agentes de IA para atendimento, qualificação, marketing, gestão comercial, leitura de números e acompanhamento, com implantação e ajustes pela Arkai.",
-    "diagDesc": "Responda 4 perguntas e receba um diagnóstico personalizado de onde a IA gera receita no seu negócio — grátis, em 24h.",
+    "diagDesc": "Responda 4 perguntas e receba um diagnóstico personalizado de onde a IA gera receita no seu negócio: grátis, em 24h.",
     "thanksDesc": "Sua solicitação de diagnóstico de IA foi recebida. Em breve nosso time entra em contato."
   },
   "diagPage": {
     "badge": "Diagnóstico Gratuito de IA",
     "title1": "Descubra as automações de IA",
     "title2": "que se pagam sozinhas",
-    "subtitle": "Responda 4 perguntas rápidas e te enviamos um diagnóstico personalizado onde a IA economiza tempo e gera receita no seu negócio — em até 24h.",
+    "subtitle": "Responda 4 perguntas rápidas e te enviamos um diagnóstico personalizado onde a IA economiza tempo e gera receita no seu negócio, em até 24h.",
     "trust1": "100% gratuito",
     "trust2": "Resposta em 24h",
     "trust3": "Sem compromisso",
@@ -257,7 +257,7 @@
     "q2Options": ["Gerar leads", "Atendimento ao cliente", "Follow-up de vendas", "Cobrança / recuperação", "Operação / relatórios", "Outro"],
     "q3Title": "Qual o faturamento mensal?",
     "q3Subtitle": "Ajuda a recomendar o plano certo.",
-    "q3Options": ["Até R$50k", "R$50k – R$200k", "R$200k – R$1M", "R$1M+", "Prefiro não dizer"],
+    "q3Options": ["Até R$50k", "R$50k a R$200k", "R$200k a R$1M", "R$1M+", "Prefiro não dizer"],
     "q4Title": "Pra onde enviamos seu diagnóstico?",
     "q4Subtitle": "Grátis, sem compromisso. Você recebe em 24h.",
     "nameLabel": "Seu nome",
@@ -304,7 +304,7 @@
       {
         "icon": "workflow",
         "title": "Automação de Processos",
-        "desc": "Fluxos ponta a ponta que conectam seu CRM, planilhas, pagamentos e ferramentas — nunca mais copiar e colar.",
+        "desc": "Fluxos ponta a ponta que conectam seu CRM, planilhas, pagamentos e ferramentas: nunca mais copiar e colar.",
         "flow": ["Evento detectado", "Dados sincronizados", "Etapa concluída"]
       },
       {
@@ -316,13 +316,13 @@
       {
         "icon": "traffic",
         "title": "Geração de Leads & Tráfego",
-        "desc": "Tráfego pago integrado a captura, qualificação e nutrição automáticas — um fluxo previsível de compradores.",
+        "desc": "Tráfego pago integrado a captura, qualificação e nutrição automáticas: um fluxo previsível de compradores.",
         "flow": ["Campanha ativada", "Lead capturado", "Nutrição iniciada"]
       },
       {
         "icon": "data",
         "title": "Dashboards & Relatórios",
-        "desc": "Painéis ao vivo e relatórios automáticos para você saber o que funciona — sem montar uma única planilha.",
+        "desc": "Painéis ao vivo e relatórios automáticos para você saber o que funciona, sem montar uma única planilha.",
         "flow": ["Dados conectados", "Indicadores atualizados", "Decisão orientada"]
       }
     ]
@@ -345,7 +345,7 @@
       {
         "n": "03",
         "title": "Construção & Deploy",
-        "desc": "Construímos, testamos e colocamos seus sistemas de IA no ar — integrados às ferramentas que você já usa."
+        "desc": "Construímos, testamos e colocamos seus sistemas de IA no ar, integrados às ferramentas que você já usa."
       },
       {
         "n": "04",
@@ -357,7 +357,7 @@
   "work": {
     "eyebrow": "Setores que atendemos",
     "title": "Feito pros setores que mais investem em IA",
-    "subtitle": "Aplicamos o mesmo playbook — adaptado às métricas, canais e gargalos que movem cada setor.",
+    "subtitle": "Aplicamos o mesmo playbook, adaptado às métricas, canais e gargalos que movem cada setor.",
     "moreTag": "Em alta em 2026",
     "alsoLabel": "Também atendemos",
     "alsoList": "Educação · Engenharia & Construção · Agronegócio · Restaurantes · Agências de Marketing",
@@ -369,7 +369,7 @@
         "icon": "realestate",
         "tag": "Imobiliário",
         "title": "Imobiliárias e corretores",
-        "desc": "Casa o perfil do comprador/inquilino com imóveis em segundos — e nunca mais perca lead na caixa de entrada.",
+        "desc": "Casa o perfil do comprador/inquilino com imóveis em segundos, e nunca mais perca lead na caixa de entrada.",
         "bullets": [
           "Agente IA casando perfil com imóveis disponíveis",
           "Agendamento automático com o corretor certo",
@@ -380,7 +380,7 @@
         "icon": "health",
         "tag": "Saúde · Estética · Odonto",
         "title": "Clínicas e consultórios",
-        "desc": "Lota a agenda com os pacientes certos — sem queimar verba em curioso no Meta Ads.",
+        "desc": "Lota a agenda com os pacientes certos, sem queimar verba em curioso no Meta Ads.",
         "bullets": [
           "Qualificador IA antes de agendar a primeira consulta",
           "Lembretes que cortam o no-show pela metade",
@@ -391,7 +391,7 @@
         "icon": "solar",
         "tag": "Energia Solar & Renovável",
         "title": "Empresas de energia solar",
-        "desc": "Transforme tráfego pago em leads qualificados — encurtando o ciclo do clique ao contrato assinado.",
+        "desc": "Transforme tráfego pago em leads qualificados, encurtando o ciclo do clique ao contrato assinado.",
         "bullets": [
           "Lead scoring com IA (filtra curioso de comprador real)",
           "Proposta e cálculo de ROI automatizados por endereço",
@@ -402,7 +402,7 @@
         "icon": "automotive",
         "tag": "Automotivo · Concessionárias",
         "title": "Concessionárias e consórcios",
-        "desc": "Mais test drives e visitas — sem aumentar o time de vendas.",
+        "desc": "Mais test drives e visitas, sem aumentar o time de vendas.",
         "bullets": [
           "Captura de leads do Meta e Google Ads 24/7",
           "Qualificação automática por modelo, orçamento e troca",
@@ -413,7 +413,7 @@
         "icon": "homeservices",
         "tag": "Serviços Residenciais",
         "title": "Empresas de manutenção",
-        "desc": "Seja o primeiro a responder quando o cliente tem um vazamento — e feche o serviço antes da concorrência.",
+        "desc": "Seja o primeiro a responder quando o cliente tem um vazamento, e feche o serviço antes da concorrência.",
         "bullets": [
           "Agente IA 24/7 atendendo emergências no WhatsApp",
           "Orçamento na hora baseado em problema, endereço e urgência",
@@ -424,7 +424,7 @@
         "icon": "insurance",
         "tag": "Seguros",
         "title": "Corretoras de seguros",
-        "desc": "Pré-qualifique e cote leads de seguros em escala — inclusive fora do horário comercial.",
+        "desc": "Pré-qualifique e cote leads de seguros em escala, inclusive fora do horário comercial.",
         "bullets": [
           "Agente IA cotando auto, residencial e vida",
           "Coleta de documentos e lembretes de renovação",
@@ -435,7 +435,7 @@
         "icon": "legal",
         "tag": "Jurídico",
         "title": "Escritórios de advocacia",
-        "desc": "Lead de alto valor (US$ 200–800 cada) merece resposta imediata — IA cuida da triagem pra advogados focarem nos casos.",
+        "desc": "Lead de alto valor (US$ 200 a 800 cada) merece resposta imediata: IA cuida da triagem pra advogados focarem nos casos.",
         "bullets": [
           "Triagem e intake de casos automatizados",
           "Primeiro contato 24/7 com cliente em potencial",
@@ -446,7 +446,7 @@
         "icon": "finance",
         "tag": "Financeiro · Crédito · Consultoria",
         "title": "Empresas financeiras",
-        "desc": "Pontua e roteia leads financeiros na hora — a uma fração do custo por lead qualificado.",
+        "desc": "Pontua e roteia leads financeiros na hora, a uma fração do custo por lead qualificado.",
         "bullets": [
           "Lead scoring por perfil, ticket e intenção",
           "Coleta automatizada de documentos no WhatsApp",
@@ -457,7 +457,7 @@
         "icon": "ecommerce",
         "tag": "E-commerce · Varejo",
         "title": "Lojas e e-commerce",
-        "desc": "Recupere receita perdida de clientes inativos e carrinhos abandonados — no automático.",
+        "desc": "Recupere receita perdida de clientes inativos e carrinhos abandonados, no automático.",
         "bullets": [
           "Recuperação de carrinho + cobrança inteligente",
           "Fluxos de reativação pra clientes inativos",
@@ -468,7 +468,7 @@
         "icon": "saas",
         "tag": "SaaS",
         "title": "Empresas de SaaS",
-        "desc": "SDR IA inbound pra product-led growth — qualifica trial free, agenda demos, expande contas.",
+        "desc": "SDR IA inbound pra product-led growth: qualifica trial free, agenda demos, expande contas.",
         "bullets": [
           "SDR IA qualificando cadastros do free-tier",
           "Agendamento automático de demos pra leads qualificados",
@@ -479,7 +479,7 @@
         "icon": "hospitality",
         "tag": "Hotelaria · Turismo",
         "title": "Hotéis e pousadas",
-        "desc": "Concierge de IA que aumenta reservas diretas — e para de queimar margem com OTAs.",
+        "desc": "Concierge de IA que aumenta reservas diretas, e para de queimar margem com OTAs.",
         "bullets": [
           "Concierge IA 24/7 no WhatsApp e site",
           "Jornadas pré-chegada, durante e pós-estadia",
@@ -490,7 +490,7 @@
         "icon": "fitness",
         "tag": "Fitness · Academias",
         "title": "Academias e estúdios",
-        "desc": "Lota turmas e captura aulas experimentais — mesmo quando a recepção tá ocupada.",
+        "desc": "Lota turmas e captura aulas experimentais, mesmo quando a recepção tá ocupada.",
         "bullets": [
           "Agente IA pra aula experimental e tour pela academia",
           "Renovação de matrícula e win-back de ex-alunos",
@@ -508,25 +508,25 @@
     "eyebrow": "Sua equipe IA",
     "title1": "14 agentes.",
     "title2": "24/7. Sem férias.",
-    "subtitle": "Uma operação inteira de vendas e atendimento — montada com agentes que já rodam em produção.",
+    "subtitle": "Uma operação inteira de vendas e atendimento, montada com agentes que já rodam em produção.",
     "guaranteeBadge": "✓ Implantação completa em até 30 dias · Suporte mensal incluso",
     "wa": {
       "label": "WhatsApp · Agentes de frente",
-      "sub": "Recebem, qualificam e fecham — ligados ao seu CRM via Evolution API + n8n.",
+      "sub": "Recebem, qualificam e fecham, ligados ao seu CRM via Evolution API + n8n.",
       "items": [
-        { "n": "01", "icon": "agent",    "name": "Qualificador de Tráfego",  "role": "Recebe o lead do anúncio, identifica o perfil, recomenda o plano e registra no CRM — em menos de 30s, sem humano." },
-        { "n": "02", "icon": "spark",    "name": "Mecânico Áudio-First",     "role": "Cliente descreve a peça falando — o bot transcreve e entende (Whisper)." },
-        { "n": "03", "icon": "saas",     "name": "Leitor de Peça por Foto",  "role": "Cliente manda a foto da peça — o bot identifica e sugere similares." },
+        { "n": "01", "icon": "agent",    "name": "Qualificador de Tráfego",  "role": "Recebe o lead do anúncio, identifica o perfil, recomenda o plano e registra no CRM em menos de 30s, sem humano." },
+        { "n": "02", "icon": "spark",    "name": "Mecânico Áudio-First",     "role": "Cliente descreve a peça falando: o bot transcreve e entende (Whisper)." },
+        { "n": "03", "icon": "saas",     "name": "Leitor de Peça por Foto",  "role": "Cliente manda a foto da peça: o bot identifica e sugere similares." },
         { "n": "04", "icon": "workflow", "name": "Disparos & Remarketing",   "role": "Reaquece base parada em vários números em paralelo, segmentado por comportamento." },
-        { "n": "05", "icon": "support",  "name": "Handoff Inteligente",      "role": "Transfere pro vendedor humano só quando precisa — desconto, negociação, reclamação." },
-        { "n": "06", "icon": "check",    "name": "CRM no Automático",        "role": "Move o lead de etapa do funil sozinho — zero digitação." }
+        { "n": "05", "icon": "support",  "name": "Handoff Inteligente",      "role": "Transfere pro vendedor humano só quando precisa: desconto, negociação, reclamação." },
+        { "n": "06", "icon": "check",    "name": "CRM no Automático",        "role": "Move o lead de etapa do funil sozinho, zero digitação." }
       ]
     },
     "ops": {
       "label": "Back-office · Skills que se cuidam sozinhas",
-      "sub": "Inteligência operacional — alertas, relatórios e decisões reativas, em piloto automático.",
+      "sub": "Inteligência operacional: alertas, relatórios e decisões reativas, em piloto automático.",
       "items": [
-        { "n": "07", "icon": "data",     "name": "Ads Intelligence",         "role": "Vigia Google + Meta + GA4 — alerta quando CPL ou ROAS sai do trilho." },
+        { "n": "07", "icon": "data",     "name": "Ads Intelligence",         "role": "Vigia Google + Meta + GA4 e alerta quando CPL ou ROAS sai do trilho." },
         { "n": "08", "icon": "finance",  "name": "CRM Sales Ops",            "role": "Relatório diário de vendas + alerta instantâneo de lead quente." },
         { "n": "09", "icon": "traffic",  "name": "Marketing Ops",            "role": "Reengajamento multicanal de leads frios." },
         { "n": "10", "icon": "calendar", "name": "Infra Monitoring",         "role": "Servidor monitorado 24/7 com alerta no Telegram em qualquer anomalia." },
@@ -544,7 +544,7 @@
   "pricing": {
     "eyebrow": "Investimento",
     "title": "Comece pequeno. Escale quando se pagar.",
-    "subtitle": "Cada plano combina um setup único com mensalidade recorrente. Você só escala quando a automação prova o retorno. Preços em USD — EUR sob consulta.",
+    "subtitle": "Cada plano combina um setup único com mensalidade recorrente. Você só escala quando a automação prova o retorno. Preços em USD. EUR sob consulta.",
     "sixAgentNote": "Os três planos seguem disponíveis para projetos por escopo. A solução coordenada dos seis agentes é avaliada no diagnóstico.",
     "perMonth": "/mês",
     "setupSuffix": "de setup",
@@ -593,7 +593,7 @@
   },
   "cta": {
     "title": "Pronto para colocar a IA para trabalhar?",
-    "subtitle": "Agende um diagnóstico gratuito de 30 minutos. Mostramos exatamente onde a IA economiza tempo e gera receita no seu negócio — sem pitch, só um plano.",
+    "subtitle": "Agende um diagnóstico gratuito de 30 minutos. Mostramos exatamente onde a IA economiza tempo e gera receita no seu negócio. Sem pitch, só um plano.",
     "button": "Agendar diagnóstico gratuito",
     "note": "Sem compromisso. Disponível em português e inglês."
   },
@@ -615,7 +615,7 @@
       },
       {
         "q": "Preciso trocar minhas ferramentas atuais?",
-        "a": "Não. Integramos com o que você já usa — CRM, planilhas, WhatsApp, ferramentas de pagamento e mais."
+        "a": "Não. Integramos com o que você já usa: CRM, planilhas, WhatsApp, ferramentas de pagamento e mais."
       }
     ]
   },

@@ -14,7 +14,7 @@
     "badge": "AI Automation Agency",
     "title1": "More revenue.",
     "title2": "Zero extra headcount.",
-    "subtitle": "Arkai Solutions builds autonomous AI systems that capture leads, close deals and run operations 24/7 — so your business scales without your team growing.",
+    "subtitle": "Arkai Solutions builds autonomous AI systems that capture leads, close deals and run operations 24/7, so your business scales without your team growing.",
     "ctaPrimary": "Get my free audit",
     "ctaSecondary": "See real systems",
     "stat1Value": "24/7",
@@ -75,14 +75,14 @@
       "titleLines": ["You'd hire", "6 professionals.", "Hire 1 system,", "for the price of 1 employee."],
       "alternateTitleLines": ["You don't have to", "adapt to a system.", "The system adapts", "to you."],
       "alternateMobileTitleLines": ["You don't have", "to adapt to", "a system.", "The system", "adapts to you."],
-      "subtitle": "A full sales and operations team — built with agents already running in production. Working 24/7, no vacation, no overhead, no sick days.",
+      "subtitle": "A full sales and operations team, built with agents already running in production. Working 24/7, no vacation, no overhead, no sick days.",
       "ctaPrimary": "Claim my spot",
       "ctaSecondary": "How it works"
     },
     "problem": {
       "eyebrow": "The real problem",
       "title": "You pay for the click. You only profit when it converts.",
-      "body": "How much does a lead cost when it cools for 4 hours waiting for a reply? How much is the sale you lose because reception was busy? You burn ad spend while hot leads go to whoever responds faster. The gap between growth and stagnation is response time — and consistency."
+      "body": "How much does a lead cost when it cools for 4 hours waiting for a reply? How much is the sale you lose because reception was busy? You burn ad spend while hot leads go to whoever responds faster. The gap between growth and stagnation is response time, and consistency."
     },
     "solution": {
       "eyebrow": "The full solution",
@@ -93,8 +93,8 @@
     "team": {
       "eyebrow": "Your AI team",
       "title1": "You would hire 6 professionals.",
-      "title2": "Hire 1 system — for the price of 1 employee.",
-      "subtitle": "Each agent does the job of a role — together, 24/7, with no payroll, no turnover and no one for you to manage.",
+      "title2": "Hire 1 system, for the price of 1 employee.",
+      "subtitle": "Each agent does the job of a role: together, 24/7, with no payroll, no turnover and no one for you to manage.",
       "replaceLabel": "What changes",
       "roles": [
         { "icon": "agent",    "name": "Customer service", "role": "Answers each inquiry in seconds, around the clock, including audio and photos.", "replaces": "No inquiry is left waiting." },
@@ -189,7 +189,7 @@
         },
         {
           "q": "How long until I see results?",
-          "a": "Full implementation in up to 30 days (configuration + training + go-live). Agents start running 24/7 from go-live. Lead volume grows as you accelerate paid traffic — and they get smarter with every interaction."
+          "a": "Full implementation in up to 30 days (configuration + training + go-live). Agents start running 24/7 from go-live. Lead volume grows as you accelerate paid traffic, and they get smarter with every interaction."
         }
       ]
     },
@@ -202,16 +202,16 @@
     }
   },
   "seo": {
-    "agenciaTitle": "Arkai Solutions — Operations with six AI agents",
+    "agenciaTitle": "Arkai Solutions · Operations with six AI agents",
     "agenciaDesc": "Six AI agents for service, qualification, marketing, sales management, reporting and follow-through, configured and monitored by Arkai.",
-    "diagDesc": "Answer 4 questions and get a custom diagnosis of where AI generates revenue in your business — free, within 24h.",
+    "diagDesc": "Answer 4 questions and get a custom diagnosis of where AI generates revenue in your business: free, within 24h.",
     "thanksDesc": "Your AI audit request has been received. Our team will reach out soon."
   },
   "diagPage": {
     "badge": "Free AI Audit",
     "title1": "Find the AI automations",
     "title2": "that pay for themselves",
-    "subtitle": "Answer 4 quick questions and we'll send you a custom diagnosis of where AI can save time and generate revenue in your business — within 24h.",
+    "subtitle": "Answer 4 quick questions and we'll send you a custom diagnosis of where AI can save time and generate revenue in your business, within 24h.",
     "trust1": "100% free",
     "trust2": "Answer in 24h",
     "trust3": "No commitment",
@@ -257,7 +257,7 @@
     "q2Options": ["Generating leads", "Customer support", "Sales follow-up", "Billing / recovery", "Operations / reports", "Other"],
     "q3Title": "What's your monthly revenue range?",
     "q3Subtitle": "Helps us recommend the right plan.",
-    "q3Options": ["Under $10k", "$10k – $50k", "$50k – $200k", "$200k+", "Prefer not to say"],
+    "q3Options": ["Under $10k", "$10k to $50k", "$50k to $200k", "$200k+", "Prefer not to say"],
     "q4Title": "Where do we send your audit?",
     "q4Subtitle": "Free, no commitment. You get it in 24h.",
     "nameLabel": "Your name",
@@ -304,7 +304,7 @@
       {
         "icon": "workflow",
         "title": "Workflow Automation",
-        "desc": "End-to-end pipelines that connect your CRM, spreadsheets, payments and tools — no copy-paste ever again.",
+        "desc": "End-to-end pipelines that connect your CRM, spreadsheets, payments and tools: no copy-paste ever again.",
         "flow": ["Event detected", "Data synchronized", "Step completed"]
       },
       {
@@ -316,13 +316,13 @@
       {
         "icon": "traffic",
         "title": "Lead Generation & Traffic",
-        "desc": "Paid traffic engines wired to automated capture, scoring and nurturing — a predictable pipeline of buyers.",
+        "desc": "Paid traffic engines wired to automated capture, scoring and nurturing: a predictable pipeline of buyers.",
         "flow": ["Campaign launched", "Lead captured", "Nurturing started"]
       },
       {
         "icon": "data",
         "title": "Dashboards & Reporting",
-        "desc": "Live dashboards and automated reports so you always know what's working — without building a single sheet.",
+        "desc": "Live dashboards and automated reports so you always know what's working, without building a single sheet.",
         "flow": ["Data connected", "Metrics updated", "Decision informed"]
       }
     ]
@@ -345,7 +345,7 @@
       {
         "n": "03",
         "title": "Build & Deploy",
-        "desc": "We build, test and launch your AI systems — integrated with the tools you already use."
+        "desc": "We build, test and launch your AI systems, integrated with the tools you already use."
       },
       {
         "n": "04",
@@ -357,7 +357,7 @@
   "work": {
     "eyebrow": "Industries we serve",
     "title": "Built for the sectors investing the most in AI",
-    "subtitle": "We bring the same playbook — adapted to the metrics, channels and bottlenecks that move each industry.",
+    "subtitle": "We bring the same playbook, adapted to the metrics, channels and bottlenecks that move each industry.",
     "moreTag": "Hot in 2026",
     "alsoLabel": "Also serving",
     "alsoList": "Education · Construction · Agribusiness · Restaurants · Marketing Agencies",
@@ -369,7 +369,7 @@
         "icon": "realestate",
         "tag": "Real Estate",
         "title": "Real Estate Agencies",
-        "desc": "Match buyers and tenants to listings in seconds — and never lose a lead in the inbox.",
+        "desc": "Match buyers and tenants to listings in seconds, and never lose a lead in the inbox.",
         "bullets": [
           "AI agent that matches profile to listings",
           "Automated visit scheduling with the right agent",
@@ -380,7 +380,7 @@
         "icon": "health",
         "tag": "Health · Aesthetics · Dental",
         "title": "Clinics & Practices",
-        "desc": "Fill the agenda with the right patients — without paying for tire-kickers on Meta Ads.",
+        "desc": "Fill the agenda with the right patients, without paying for tire-kickers on Meta Ads.",
         "bullets": [
           "AI lead qualifier before booking the first consultation",
           "Reminders that cut no-shows by half",
@@ -391,7 +391,7 @@
         "icon": "solar",
         "tag": "Solar & Renewable",
         "title": "Solar Energy Companies",
-        "desc": "Turn paid traffic into qualified solar leads — shortening the cycle from first click to signed contract.",
+        "desc": "Turn paid traffic into qualified solar leads, shortening the cycle from first click to signed contract.",
         "bullets": [
           "AI lead scoring (filter tire-kickers from real buyers)",
           "Automated proposal & ROI calc per address",
@@ -402,7 +402,7 @@
         "icon": "automotive",
         "tag": "Automotive · Dealerships",
         "title": "Dealerships & Consortia",
-        "desc": "More test drives and visits — without growing your sales team.",
+        "desc": "More test drives and visits, without growing your sales team.",
         "bullets": [
           "Capture leads from Meta & Google Ads 24/7",
           "Auto-qualify by model, budget and trade-in",
@@ -413,7 +413,7 @@
         "icon": "homeservices",
         "tag": "Home Services",
         "title": "Home Service Companies",
-        "desc": "Be the first to answer when a homeowner has a leak — and win the job before competitors.",
+        "desc": "Be the first to answer when a homeowner has a leak, and win the job before competitors.",
         "bullets": [
           "24/7 AI agent answering emergencies on WhatsApp",
           "Instant quote based on issue, address and urgency",
@@ -424,7 +424,7 @@
         "icon": "insurance",
         "tag": "Insurance",
         "title": "Insurance Brokerages",
-        "desc": "Pre-qualify and quote insurance leads at scale — even outside business hours.",
+        "desc": "Pre-qualify and quote insurance leads at scale, even outside business hours.",
         "bullets": [
           "AI quoting agent across auto, home and life",
           "Document collection and renewal reminders",
@@ -435,7 +435,7 @@
         "icon": "legal",
         "tag": "Legal",
         "title": "Law Firms",
-        "desc": "High-value leads ($200–$800 each) deserve instant response — let AI handle intake so attorneys focus on cases.",
+        "desc": "High-value leads ($200 to $800 each) deserve instant response: let AI handle intake so attorneys focus on cases.",
         "bullets": [
           "Conflict-check and case intake automation",
           "24/7 first-touch with prospective clients",
@@ -446,7 +446,7 @@
         "icon": "finance",
         "tag": "Financial · Credit · Advisory",
         "title": "Financial Firms",
-        "desc": "Score and route financial leads instantly — at a fraction of the cost per qualified lead.",
+        "desc": "Score and route financial leads instantly, at a fraction of the cost per qualified lead.",
         "bullets": [
           "Lead scoring by profile, ticket and intent",
           "Automated document collection by WhatsApp",
@@ -457,7 +457,7 @@
         "icon": "ecommerce",
         "tag": "E-commerce · Retail",
         "title": "Retail & E-commerce Firms",
-        "desc": "Recover lost revenue from inactive customers and abandoned carts — automatically.",
+        "desc": "Recover lost revenue from inactive customers and abandoned carts, automatically.",
         "bullets": [
           "Cart recovery + smart billing reminders",
           "Reactivation flows for inactive buyers",
@@ -468,7 +468,7 @@
         "icon": "saas",
         "tag": "SaaS",
         "title": "SaaS Companies",
-        "desc": "Inbound AI SDR for product-led growth — qualify free users, route demos, expand accounts.",
+        "desc": "Inbound AI SDR for product-led growth: qualify free users, route demos, expand accounts.",
         "bullets": [
           "AI SDR that qualifies free-tier signups",
           "Auto-book demos for product-qualified leads",
@@ -479,7 +479,7 @@
         "icon": "hospitality",
         "tag": "Hospitality · Tourism",
         "title": "Hotels & Inns",
-        "desc": "AI concierge that lifts direct bookings — and stops draining margin to OTAs.",
+        "desc": "AI concierge that lifts direct bookings, and stops draining margin to OTAs.",
         "bullets": [
           "24/7 AI concierge across WhatsApp and site",
           "Pre-arrival, in-stay and post-stay journeys",
@@ -490,7 +490,7 @@
         "icon": "fitness",
         "tag": "Fitness · Gyms",
         "title": "Gyms & Fitness Studios",
-        "desc": "Fill class slots and capture trial sign-ups — even when reception is busy.",
+        "desc": "Fill class slots and capture trial sign-ups, even when reception is busy.",
         "bullets": [
           "AI agent for trial sign-ups and tours",
           "Membership renewal and win-back flows",
@@ -508,25 +508,25 @@
     "eyebrow": "Your AI team",
     "title1": "14 agents.",
     "title2": "24/7. No vacation.",
-    "subtitle": "A full sales and operations team — assembled with agents that already run in production.",
+    "subtitle": "A full sales and operations team, assembled with agents that already run in production.",
     "guaranteeBadge": "✓ Full implementation in up to 30 days · Monthly support included",
     "wa": {
       "label": "WhatsApp · Front-line agents",
-      "sub": "Receive, qualify and close — connected to your CRM via Evolution API + n8n.",
+      "sub": "Receive, qualify and close, connected to your CRM via Evolution API + n8n.",
       "items": [
-        { "n": "01", "icon": "agent",    "name": "Paid-Traffic Qualifier", "role": "Receives the ad lead, identifies the profile, recommends the right plan and logs in CRM — under 30 seconds, no human." },
-        { "n": "02", "icon": "spark",    "name": "Audio-First Agent",      "role": "Customer describes the part by voice — bot transcribes and understands (Whisper)." },
-        { "n": "03", "icon": "saas",     "name": "Photo Recognition",      "role": "Customer sends a photo of the part — bot identifies and suggests similar items." },
+        { "n": "01", "icon": "agent",    "name": "Paid-Traffic Qualifier", "role": "Receives the ad lead, identifies the profile, recommends the right plan and logs in CRM in under 30 seconds, no human." },
+        { "n": "02", "icon": "spark",    "name": "Audio-First Agent",      "role": "Customer describes the part by voice: bot transcribes and understands (Whisper)." },
+        { "n": "03", "icon": "saas",     "name": "Photo Recognition",      "role": "Customer sends a photo of the part: bot identifies and suggests similar items." },
         { "n": "04", "icon": "workflow", "name": "Broadcast & Remarketing","role": "Re-warms cold base in parallel across multiple numbers, segmented by behavior." },
-        { "n": "05", "icon": "support",  "name": "Smart Hand-off",         "role": "Transfers to a human only when needed — discount, negotiation, complaint." },
-        { "n": "06", "icon": "check",    "name": "Autopilot CRM",          "role": "Moves the lead between pipeline stages on its own — zero typing." }
+        { "n": "05", "icon": "support",  "name": "Smart Hand-off",         "role": "Transfers to a human only when needed: discount, negotiation, complaint." },
+        { "n": "06", "icon": "check",    "name": "Autopilot CRM",          "role": "Moves the lead between pipeline stages on its own, zero typing." }
       ]
     },
     "ops": {
       "label": "Back-office · Skills that run themselves",
-      "sub": "Operational intelligence — alerts, reports and reactive decisions, on autopilot.",
+      "sub": "Operational intelligence: alerts, reports and reactive decisions, on autopilot.",
       "items": [
-        { "n": "07", "icon": "data",     "name": "Ads Intelligence",       "role": "Watches Google + Meta + GA4 — alerts when CPL or ROAS goes off track." },
+        { "n": "07", "icon": "data",     "name": "Ads Intelligence",       "role": "Watches Google + Meta + GA4 and alerts when CPL or ROAS goes off track." },
         { "n": "08", "icon": "finance",  "name": "CRM Sales Ops",          "role": "Daily sales report + instant alert for hot leads." },
         { "n": "09", "icon": "traffic",  "name": "Marketing Ops",          "role": "Multi-channel re-engagement of cold leads." },
         { "n": "10", "icon": "calendar", "name": "Infra Monitoring",       "role": "Servers monitored 24/7 with Telegram alerts on any anomaly." },
@@ -537,14 +537,14 @@
       ]
     },
     "anchorTitle": "The cost of 1 minimum-wage employee",
-    "anchorBody": "Hiring one minimum-wage worker — with payroll taxes, benefits and overhead — easily exceeds what most companies budget for an entire AI stack.",
+    "anchorBody": "Hiring one minimum-wage worker, with payroll taxes, benefits and overhead, easily exceeds what most companies budget for an entire AI stack.",
     "anchorFooter": "Now imagine 14 specialists, working in parallel, 24/7, for a fraction of that.",
     "ctaButton": "I want my AI team"
   },
   "pricing": {
     "eyebrow": "Investment",
     "title": "Start small. Scale when it pays off.",
-    "subtitle": "Each plan combines a one-time setup with a monthly retainer. You only scale once the automation proves its return. Prices in USD — EUR on request.",
+    "subtitle": "Each plan combines a one-time setup with a monthly retainer. You only scale once the automation proves its return. Prices in USD. EUR on request.",
     "sixAgentNote": "All three plans remain available for scoped projects. The coordinated six-agent solution is assessed in the consultation.",
     "perMonth": "/mo",
     "setupSuffix": "setup fee",
@@ -593,7 +593,7 @@
   },
   "cta": {
     "title": "Ready to put AI to work?",
-    "subtitle": "Book a free 30-minute automation audit. We'll show you exactly where AI can save time and generate revenue in your business — no pitch, just a plan.",
+    "subtitle": "Book a free 30-minute automation audit. We'll show you exactly where AI can save time and generate revenue in your business. No pitch, just a plan.",
     "button": "Book your free audit",
     "note": "No commitment. Available in English & Portuguese."
   },
@@ -607,7 +607,7 @@
       },
       {
         "q": "How long does it take to launch?",
-        "a": "A Starter automation typically goes live in 1–2 weeks. Full systems and custom SaaS depend on scope, defined in the blueprint stage."
+        "a": "A Starter automation typically goes live in 1 to 2 weeks. Full systems and custom SaaS depend on scope, defined in the blueprint stage."
       },
       {
         "q": "What if I'm not technical?",
@@ -615,7 +615,7 @@
       },
       {
         "q": "Do I need to replace my current tools?",
-        "a": "No. We integrate with what you already use — CRM, spreadsheets, WhatsApp, payment tools and more."
+        "a": "No. We integrate with what you already use: CRM, spreadsheets, WhatsApp, payment tools and more."
       }
     ]
   },
