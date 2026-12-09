@@ -52,31 +52,13 @@ export default function Agents() {
           <AgentBlockGrid block={ops} delayBase={400} columnsClass="md:grid-cols-3 lg:grid-cols-4" />
         </div>
 
-        {/* CLT anchor block */}
+        {/* CTA direto (a âncora de salário mínimo saiu da oferta) */}
         <Reveal delay={500}>
-          <div className="relative mt-16 overflow-hidden rounded-2xl border border-line bg-surface px-7 py-8 sm:px-10 sm:py-10">
-            <div className="glow left-1/2 top-1/2 h-[300px] w-[300px] -translate-x-1/2 -translate-y-1/2 bg-accent opacity-30" />
-
-            <div className="relative grid items-center gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-muted">
-                  {t('agents.anchorTitle')}
-                </p>
-                <p className="mt-3 text-base leading-relaxed text-ink/90 sm:text-lg">
-                  {t('agents.anchorBody')}
-                </p>
-                <p className="mt-4 text-sm font-semibold text-accent-2">
-                  {t('agents.anchorFooter')}
-                </p>
-              </div>
-
-              <div className="flex justify-center lg:justify-end">
-                <a href="/diagnostico" className="btn-primary text-base">
-                  {t('agents.ctaButton')}
-                  <IconArrow width={17} height={17} />
-                </a>
-              </div>
-            </div>
+          <div className="mt-16 flex justify-center">
+            <a href="/diagnostico" className="btn-primary text-base">
+              {t('agents.ctaButton')}
+              <IconArrow width={17} height={17} />
+            </a>
           </div>
         </Reveal>
       </div>

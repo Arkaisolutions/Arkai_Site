@@ -14,7 +14,7 @@
     "badge": "Agencia de Automatización con IA",
     "title1": "Más ingresos.",
     "title2": "Sin contratar a nadie más.",
-    "subtitle": "Para empresas con equipo, a partir de 10 empleados o R$ 50 mil de facturación mensual: los seis agentes de Arkai trabajan juntos en un plan adaptado a la etapa actual de tu operación.",
+    "subtitle": "Arkai Solutions construye sistemas autónomos de IA que capturan leads, cierran ventas y operan 24/7, para que tu empresa escale sin que tu equipo crezca.",
     "ctaPrimary": "Quiero mi diagnóstico gratis",
     "ctaSecondary": "Ver sistemas reales",
     "stat1Value": "24/7",
@@ -27,7 +27,7 @@
   "audiences": {
     "eyebrow": "Dos puntos de partida · una operación coordinada",
     "title": "¿Tu empresa ya usa IA o quiere empezar ahora?",
-    "subtitle": "Para empresas que facturan entre R$ 300 mil y R$ 1 millón al mes: los seis agentes de Arkai trabajan juntos en un plan adaptado a la etapa actual de tu operación.",
+    "subtitle": "Para empresas con equipo, a partir de 10 empleados o R$ 50 mil de facturación mensual: los seis agentes de Arkai trabajan juntos en un plan adaptado a la etapa actual de tu operación.",
     "existing": {
       "label": "Ya usa IA",
       "title": "La IA está presente, pero la operación se pierde",
@@ -71,7 +71,7 @@
     "spotsTaken": "tomadas",
     "spotsLeft": "restantes",
     "hero": {
-      "badge": "OFERTA EXCLUSIVA · LANZAMIENTO",
+      "badge": "AGENTES DE IA PARA EMPRESAS",
       "titleLines": ["Contratarías", "a 6 profesionales.", "Contrata 1 sistema,", "por el precio de 1 empleado."],
       "alternateTitleLines": ["No eres tú quien", "se adapta al sistema.", "Es el sistema el que", "se adapta a ti."],
       "alternateMobileTitleLines": ["No eres tú", "quien se adapta", "al sistema.", "Es el sistema", "el que se adapta", "a ti."],
@@ -536,58 +536,29 @@
         { "n": "14", "icon": "agent",    "name": "Sales Engine",             "role": "Metodología SPIN para cerrar planes y ventas B2B presenciales." }
       ]
     },
-    "anchorTitle": "El costo de 1 empleado en salario mínimo",
-    "anchorBody": "Contratar a un empleado en salario mínimo, con cargas sociales, beneficios y costos extras, supera fácilmente lo que la mayoría de las empresas presupuesta para un stack completo de IA.",
-    "anchorFooter": "Ahora imagina 6 especialistas trabajando en paralelo, 24/7, por una fracción de ese valor.",
     "ctaButton": "Quiero mi equipo IA"
   },
   "pricing": {
     "eyebrow": "Inversión",
-    "title": "Empieza pequeño. Escala cuando se pague solo.",
-    "subtitle": "Cada plan combina una implementación única con una mensualidad recurrente. Solo escalas cuando la automatización prueba el retorno. Valores definidos en la propuesta.",
-    "sixAgentNote": "Los tres planes siguen disponibles para proyectos por alcance. La solución coordinada de seis agentes se evalúa en el diagnóstico.",
+    "title": "Inversión clara, sin sorpresas.",
+    "subtitle": "Una oferta única: implementación de R$ 2.500 pagada una sola vez y mensualidad de R$ 2.500 para operar los seis agentes. El alcance se confirma en el diagnóstico.",
+    "sixAgentNote": "El alcance exacto y las integraciones se confirman en el diagnóstico gratuito.",
     "perMonth": "/mes",
-    "setupSuffix": "de setup",
+    "setupSuffix": "de implementación (pago único)",
     "popular": "Más elegido",
     "plans": [
       {
-        "name": "Starter",
-        "price": "A consultar",
-        "setup": "",
-        "desc": "Un agente o automatización de IA, implementado y corriendo.",
+        "name": "Operación con seis agentes",
+        "price": "R$ 2.500",
+        "setup": "R$ 2.500",
+        "desc": "Implementación pagada una sola vez y mensualidad fija para operar los seis agentes, con acompañamiento incluido.",
         "features": [
-          "1 agente de IA (ventas O atención)",
-          "Integración con 1 canal",
-          "Setup, capacitación y lanzamiento",
-          "Soporte por email"
+          "Seis agentes implementados y entrenados con tu contenido",
+          "Conexión con WhatsApp y con el sistema que ya usas",
+          "Panel de seguimiento con resumen diario",
+          "Acompañamiento y ajustes todos los meses"
         ],
-        "cta": "Empezar aquí"
-      },
-      {
-        "name": "Growth",
-        "price": "A consultar",
-        "setup": "",
-        "desc": "Un sistema completo de automatización en tu operación.",
-        "features": [
-          "Hasta 5 agentes de IA",
-          "Multi-canal (WhatsApp, email, web)",
-          "Tráfico pago + dashboard",
-          "Soporte prioritario y optimización mensual"
-        ],
-        "cta": "Escalar con nosotros"
-      },
-      {
-        "name": "Scale",
-        "price": "A consultar",
-        "setup": "",
-        "desc": "Un producto de IA o SaaS a medida para tu mercado.",
-        "features": [
-          "Desarrollo de software / SaaS a medida",
-          "Agentes e integraciones ilimitados",
-          "Roadmap dedicado y SLA",
-          "Sociedad continua"
-        ],
-        "cta": "Pedir cotización"
+        "cta": "Quiero mi diagnóstico"
       }
     ]
   },

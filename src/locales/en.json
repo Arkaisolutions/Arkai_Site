@@ -14,7 +14,7 @@
     "badge": "AI Automation Agency",
     "title1": "More revenue.",
     "title2": "Zero extra headcount.",
-    "subtitle": "For companies with a team, from 10 employees or R$ 50,000 in monthly revenue: Arkai's six agents work together in a plan matched to where your operation stands today.",
+    "subtitle": "Arkai Solutions builds autonomous AI systems that capture leads, close deals and run operations 24/7, so your business scales without your team growing.",
     "ctaPrimary": "Get my free audit",
     "ctaSecondary": "See real systems",
     "stat1Value": "24/7",
@@ -27,7 +27,7 @@
   "audiences": {
     "eyebrow": "Two starting points · one coordinated operation",
     "title": "Already using AI, or ready to start?",
-    "subtitle": "For companies with monthly revenue between R$300,000 and R$1 million: Arkai's six agents work together in a plan matched to where your operation stands today.",
+    "subtitle": "For companies with a team, from 10 employees or R$ 50,000 in monthly revenue: Arkai's six agents work together in a plan matched to where your operation stands today.",
     "existing": {
       "label": "Already using AI",
       "title": "AI is there, but the operation loses its way",
@@ -71,7 +71,7 @@
     "spotsTaken": "taken",
     "spotsLeft": "left",
     "hero": {
-      "badge": "EXCLUSIVE OFFER · LAUNCH",
+      "badge": "AI AGENTS FOR BUSINESSES",
       "titleLines": ["You'd hire", "6 professionals.", "Hire 1 system,", "for the price of 1 employee."],
       "alternateTitleLines": ["You don't have to", "adapt to a system.", "The system adapts", "to you."],
       "alternateMobileTitleLines": ["You don't have", "to adapt to", "a system.", "The system", "adapts to you."],
@@ -536,58 +536,29 @@
         { "n": "14", "icon": "agent",    "name": "Sales Engine",           "role": "SPIN methodology to close plans and B2B field sales." }
       ]
     },
-    "anchorTitle": "The cost of 1 minimum-wage employee",
-    "anchorBody": "Hiring one minimum-wage worker, with payroll taxes, benefits and overhead, easily exceeds what most companies budget for an entire AI stack.",
-    "anchorFooter": "Now imagine 6 specialists, working in parallel, 24/7, for a fraction of that.",
     "ctaButton": "I want my AI team"
   },
   "pricing": {
     "eyebrow": "Investment",
-    "title": "Start small. Scale when it pays off.",
-    "subtitle": "Each plan combines a one-time implementation with a monthly retainer. You only scale once the automation proves its return. Values defined in the proposal.",
-    "sixAgentNote": "All three plans remain available for scoped projects. The coordinated six-agent solution is assessed in the consultation.",
+    "title": "Clear investment, no surprises.",
+    "subtitle": "One single offer: a R$ 2,500 one-time implementation and a R$ 2,500 monthly fee to run the six agents. The scope is confirmed in the diagnosis.",
+    "sixAgentNote": "The exact scope and integrations are confirmed in the free diagnosis.",
     "perMonth": "/mo",
-    "setupSuffix": "setup fee",
+    "setupSuffix": "implementation (one-time payment)",
     "popular": "Most popular",
     "plans": [
       {
-        "name": "Starter",
-        "price": "On request",
-        "setup": "",
-        "desc": "One AI agent or automation, deployed and running.",
+        "name": "Six-agent operation",
+        "price": "R$ 2,500",
+        "setup": "R$ 2,500",
+        "desc": "A one-time implementation and a fixed monthly fee to run the six agents, follow-up included.",
         "features": [
-          "1 AI agent (sales OR support)",
-          "Integration with 1 channel",
-          "Setup, training & launch",
-          "Email support"
+          "Six agents implemented and trained with your content",
+          "Connection to WhatsApp and the system you already use",
+          "Tracking dashboard with a daily summary",
+          "Follow-up and adjustments every month"
         ],
-        "cta": "Start here"
-      },
-      {
-        "name": "Growth",
-        "price": "On request",
-        "setup": "",
-        "desc": "A full automation system across your operation.",
-        "features": [
-          "Up to 5 AI agents",
-          "Multi-channel (WhatsApp, email, web)",
-          "Paid traffic + dashboard",
-          "Priority support & monthly optimization"
-        ],
-        "cta": "Scale with us"
-      },
-      {
-        "name": "Scale",
-        "price": "On request",
-        "setup": "",
-        "desc": "A tailored AI product or SaaS for your market.",
-        "features": [
-          "Custom software / SaaS build",
-          "Unlimited agents & integrations",
-          "Dedicated roadmap & SLA",
-          "Ongoing partnership"
-        ],
-        "cta": "Request a quote"
+        "cta": "I want my diagnosis"
       }
     ]
   },

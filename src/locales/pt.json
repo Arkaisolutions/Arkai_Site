@@ -14,7 +14,7 @@
     "badge": "Agência de Automação com IA",
     "title1": "Mais receita.",
     "title2": "Sem contratar mais ninguém.",
-    "subtitle": "Para empresas com equipe, a partir de 10 funcionários ou R$ 50 mil de faturamento por mês: os seis agentes da Arkai trabalham juntos, com um plano ajustado ao ponto em que sua operação está.",
+    "subtitle": "A Arkai Solutions constrói sistemas autônomos de IA que captam leads, fecham vendas e tocam a operação 24/7, pra sua empresa escalar sem aumentar a equipe.",
     "ctaPrimary": "Quero meu diagnóstico grátis",
     "ctaSecondary": "Ver sistemas reais",
     "stat1Value": "24/7",
@@ -27,7 +27,7 @@
   "audiences": {
     "eyebrow": "Dois pontos de partida · uma operação coordenada",
     "title": "Sua empresa já usa IA ou quer começar agora?",
-    "subtitle": "Para empresas que faturam entre R$ 300 mil e R$ 1 milhão por mês: os seis agentes da Arkai trabalham juntos, com um plano ajustado ao ponto em que sua operação está.",
+    "subtitle": "Para empresas com equipe, a partir de 10 funcionários ou R$ 50 mil de faturamento por mês: os seis agentes da Arkai trabalham juntos, com um plano ajustado ao ponto em que sua operação está.",
     "existing": {
       "label": "Já usa IA",
       "title": "A IA está presente, mas a operação se perde",
@@ -71,7 +71,7 @@
     "spotsTaken": "tomadas",
     "spotsLeft": "restantes",
     "hero": {
-      "badge": "OFERTA EXCLUSIVA · LANÇAMENTO",
+      "badge": "AGENTES DE IA PARA EMPRESAS",
       "titleLines": ["Você contrataria", "6 profissionais.", "Contrate 1 sistema,", "pelo preço de 1 CLT."],
       "alternateTitleLines": ["Não é você que", "se molda ao sistema.", "É o sistema que", "se molda a você."],
       "alternateMobileTitleLines": ["Não é você", "que se molda", "ao sistema.", "É o sistema", "que se molda", "a você."],
@@ -536,58 +536,29 @@
         { "n": "14", "icon": "agent",    "name": "Sales Engine",             "role": "Método SPIN pra fechar plano e vendas B2B presenciais." }
       ]
     },
-    "anchorTitle": "O custo real de 1 funcionário CLT",
-    "anchorBody": "1 salário mínimo (R$ 1.518) + encargos (FGTS, INSS, 13º, férias, vale-transporte, vale-alimentação) ≈ R$ 2.500/mês por funcionário. E é só 1 pessoa, 8h/dia, 22 dias/mês.",
-    "anchorFooter": "Agora imagine 6 especialistas trabalhando em paralelo, 24/7, por uma fração desse valor.",
     "ctaButton": "Quero minha equipe IA"
   },
   "pricing": {
     "eyebrow": "Investimento",
-    "title": "Comece pequeno. Escale quando se pagar.",
-    "subtitle": "Cada plano combina uma implantação única com mensalidade recorrente. Você só escala quando a automação prova o retorno. Valores definidos em proposta.",
-    "sixAgentNote": "Os três planos seguem disponíveis para projetos por escopo. A solução coordenada dos seis agentes é avaliada no diagnóstico.",
+    "title": "Investimento claro, sem surpresa.",
+    "subtitle": "Uma oferta única: implantação de R$ 2.500 paga uma vez e mensalidade de R$ 2.500 para operar os seis agentes. O escopo é confirmado no diagnóstico.",
+    "sixAgentNote": "O escopo exato e as integrações são confirmados no diagnóstico gratuito.",
     "perMonth": "/mês",
-    "setupSuffix": "de setup",
+    "setupSuffix": "de implantação (pagamento único)",
     "popular": "Mais escolhido",
     "plans": [
       {
-        "name": "Starter",
-        "price": "Sob consulta",
-        "setup": "",
-        "desc": "Um agente ou automação de IA, implantado e rodando.",
+        "name": "Operação com seis agentes",
+        "price": "R$ 2.500",
+        "setup": "R$ 2.500",
+        "desc": "Implantação paga uma única vez e mensalidade fixa para operar os seis agentes, com acompanhamento incluso.",
         "features": [
-          "1 agente de IA (vendas OU atendimento)",
-          "Integração com 1 canal",
-          "Setup, treinamento e lançamento",
-          "Suporte por e-mail"
+          "Seis agentes implantados e treinados com seu conteúdo",
+          "Conexão com WhatsApp e com o sistema que você já usa",
+          "Painel de acompanhamento com resumo diário",
+          "Acompanhamento e ajustes todo mês"
         ],
-        "cta": "Começar aqui"
-      },
-      {
-        "name": "Growth",
-        "price": "Sob consulta",
-        "setup": "",
-        "desc": "Um sistema completo de automação na sua operação.",
-        "features": [
-          "Até 5 agentes de IA",
-          "Multicanal (WhatsApp, e-mail, site)",
-          "Tráfego pago + dashboard",
-          "Suporte prioritário e otimização mensal"
-        ],
-        "cta": "Escalar com a gente"
-      },
-      {
-        "name": "Scale",
-        "price": "Sob consulta",
-        "setup": "",
-        "desc": "Um produto de IA ou SaaS sob medida para o seu mercado.",
-        "features": [
-          "Desenvolvimento de software / SaaS sob medida",
-          "Agentes e integrações ilimitados",
-          "Roadmap dedicado e SLA",
-          "Parceria contínua"
-        ],
-        "cta": "Pedir orçamento"
+        "cta": "Quero meu diagnóstico"
       }
     ]
   },
