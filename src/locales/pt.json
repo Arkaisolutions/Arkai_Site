@@ -64,8 +64,8 @@
     "title2": "rodando com IA."
   },
   "oferta": {
-    "metaTitle": "Oferta Exclusiva · Arkai Solutions",
-    "metaDesc": "6 agentes IA pelo preço de 1 funcionário CLT. Apenas 10 vagas iniciais.",
+    "metaTitle": "Agentes de IA para atendimento e vendas no WhatsApp | Arkai Solutions",
+    "metaDesc": "Implantamos agentes de IA que respondem, qualificam e fazem follow-up no WhatsApp da sua empresa. No ar em 4 semanas, com acompanhamento da nossa equipe.",
     "scarcity": "🔥 EARLY ACCESS · {{remaining}} DE {{total}} VAGAS RESTANTES · SETUP GRÁTIS",
     "spotsTitle": "Vagas restantes",
     "spotsTaken": "tomadas",
@@ -115,7 +115,7 @@
         { "v": "1", "l": "Operação coordenada" }
       ],
       "socialLabel": "Empresas com projetos Arkai",
-      "socialClients": "ClickParts · Hotel Palace · Futuro Solar · Principal Automóveis"
+      "socialClients": "Hotel Palace · Futuro Solar · Principal Automóveis"
     },
     "offer": {
       "eyebrow": "A OFERTA",
@@ -177,7 +177,7 @@
       "items": [
         {
           "q": "Por que apenas 10 vagas?",
-          "a": "Cada implantação consome ~40h reais do nosso time (configuração, treinamento, integração). Pra manter qualidade na primeira leva, limitamos a 10. Depois desses 10, o preço volta a $997/mês (≈ R$ 5.400)."
+          "a": "Cada implantação consome ~40h reais do nosso time (configuração, treinamento, integração). Pra manter qualidade na primeira leva, limitamos a 10. Depois dessas 10, a implantação passa a ser cobrada."
         },
         {
           "q": "E se eu não tiver CRM?",

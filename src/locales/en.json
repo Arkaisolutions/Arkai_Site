@@ -64,8 +64,8 @@
     "title2": "running on AI."
   },
   "oferta": {
-    "metaTitle": "Exclusive Offer · Arkai Solutions",
-    "metaDesc": "6 AI agents for the cost of one minimum-wage hire. Only 10 founding spots.",
+    "metaTitle": "AI agents for WhatsApp sales and customer service | Arkai Solutions",
+    "metaDesc": "We deploy AI agents that reply, qualify and follow up on your company's WhatsApp. Live in 4 weeks, with our team watching every day.",
     "scarcity": "🔥 EARLY ACCESS · {{remaining}} OF {{total}} SPOTS LEFT · FREE SETUP",
     "spotsTitle": "Spots remaining",
     "spotsTaken": "taken",
@@ -115,7 +115,7 @@
         { "v": "1", "l": "Coordinated operation" }
       ],
       "socialLabel": "Companies connected to Arkai projects",
-      "socialClients": "ClickParts · Hotel Palace · Futuro Solar · Principal Automóveis"
+      "socialClients": "Hotel Palace · Futuro Solar · Principal Automóveis"
     },
     "offer": {
       "eyebrow": "THE OFFER",
@@ -177,7 +177,7 @@
       "items": [
         {
           "q": "Why only 10 spots?",
-          "a": "Each implementation takes ~40 real hours from our team (configuration, training, integration). To keep quality on the first batch, we cap at 10. After that, pricing returns to $997/mo for the Growth plan."
+          "a": "Each implementation takes ~40 real hours from our team (configuration, training, integration). To keep quality on the first batch, we cap at 10. After those 10, implementation is charged."
         },
         {
           "q": "What if I don't have a CRM?",

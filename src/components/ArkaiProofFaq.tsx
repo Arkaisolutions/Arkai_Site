@@ -44,10 +44,6 @@ export interface ArkaiFaqItem {
 
 const companies: Company[] = [
   {
-    name: 'ClickParts',
-    image: '/assets/clientes/clickparts-captura.png',
-  },
-  {
     name: 'Hotel Palace',
     image: '/assets/clientes/hotel-palace-captura.png',
     mediaVariant: 'hotel',
@@ -85,11 +81,6 @@ const copy: Record<Locale, SectionCopy> = {
     faqEyebrow: 'Perguntas frequentes',
     faqTitle: 'Respostas claras antes de começar',
     companies: [
-      {
-        segment: 'Varejo / peças',
-        relationship: 'Agentes de IA da Arkai · melhorias nos resultados',
-        imageAlt: 'Captura enviada da marca ClickParts',
-      },
       {
         segment: 'Hotelaria / turismo',
         relationship: 'Agentes de IA da Arkai · melhorias nos resultados',
@@ -170,11 +161,6 @@ const copy: Record<Locale, SectionCopy> = {
     faqTitle: 'Clear answers before we begin',
     companies: [
       {
-        segment: 'Retail / parts',
-        relationship: 'Arkai AI agents · improved results',
-        imageAlt: 'Supplied capture of the ClickParts brand',
-      },
-      {
         segment: 'Hospitality / travel',
         relationship: 'Arkai AI agents · improved results',
         imageAlt: 'Supplied capture of the Hotel Palace brand',
@@ -253,11 +239,6 @@ const copy: Record<Locale, SectionCopy> = {
     faqEyebrow: 'Preguntas frecuentes',
     faqTitle: 'Respuestas claras antes de comenzar',
     companies: [
-      {
-        segment: 'Comercio / repuestos',
-        relationship: 'Agentes de IA de Arkai · mejores resultados',
-        imageAlt: 'Captura proporcionada de la marca ClickParts',
-      },
       {
         segment: 'Hotelería / turismo',
         relationship: 'Agentes de IA de Arkai · mejores resultados',

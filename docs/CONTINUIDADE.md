@@ -1,8 +1,17 @@
 # Continuidade — site Arkai Solutions
 
-Atualizado em 05/10/2026 (America/Sao_Paulo). Este arquivo é um resumo operacional, não uma transcrição de conversas. Antes de agir, confira o código, `git status`, o último commit e o ambiente publicado.
+Atualizado em 09/12/2026 (America/Sao_Paulo). Este arquivo é um resumo operacional, não uma transcrição de conversas. Antes de agir, confira o código, `git status`, o último commit e o ambiente publicado.
 
 ## Onde estamos
+
+## Assunto em andamento: SEO fase 1 (diagnóstico de 09/12)
+
+- Pedido em 09/12/2026: o usuário trouxe o documento "Site Arkai: oferta + SEO — diagnóstico e plano" (09/12). Este branch `seo-fase-1` executa os itens da "semana 1" que não dependem de decisão do dono.
+- Fatos verificados antes de editar: `$997` e `socialClients` nos locales eram **código morto** (a página renderiza `ArkaiFAQ`/`ArkaiCases`, sem $997); a única presença da ClickParts no ar era o carrossel de cases.
+- Feito neste branch: ClickParts removida do carrossel (`ArkaiProofFaq.tsx`, 3 idiomas) por fim da relação em 18/10 (relato do documento); limpeza do código morto ($997 e ClickParts em pt/en/es); título/descrição da home com palavra-chave ("Agentes de IA para atendimento e vendas no WhatsApp") no `index.html` e em `oferta.metaTitle/metaDesc`; `taxID` (CNPJ) no schema Organization; `vercel.json` com rewrites explícitos (URL inexistente agora responde 404) + `public/404.html`; sitemap com /privacidade e /termos.
+- Não feito de propósito (decisão do dono, ver docs/reescrita e o documento de 09/12): reposicionamento da oferta e preço (implantação R$ 2.000–2.500, fim do setup grátis), nomes Hotel Palace/Futuro Solar/Principal (exigem autorização por escrito documentada; imagens foram enviadas pelo usuário em outubro), pré-render/Astro, páginas de serviço/nicho, hreflang EN/ES, qual Instagram é o oficial.
+- Verificações: build local e checagem das páginas no preview (registrar resultado antes do merge). Branch publicado para revisão; merge somente com aprovação do usuário.
+- Branches relacionados: `reescrita-briefing` (institucional + /vagas de 23/09, não mergeado — textos reaproveitáveis), `backup/cases-faq-og`.
 
 ## Assunto em andamento: Google Tag Manager e Google Ads
 

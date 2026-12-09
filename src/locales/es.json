@@ -64,8 +64,8 @@
     "title2": "corriendo con IA."
   },
   "oferta": {
-    "metaTitle": "Oferta Exclusiva · Arkai Solutions",
-    "metaDesc": "6 agentes IA por el costo de 1 empleado en salario mínimo. Solo 10 vacantes iniciales.",
+    "metaTitle": "Agentes de IA para atención y ventas en WhatsApp | Arkai Solutions",
+    "metaDesc": "Implementamos agentes de IA que responden, califican y hacen seguimiento en el WhatsApp de tu empresa. En el aire en 4 semanas, con acompañamiento de nuestro equipo.",
     "scarcity": "🔥 EARLY ACCESS · {{remaining}} DE {{total}} VACANTES RESTANTES · SETUP GRATIS",
     "spotsTitle": "Vacantes restantes",
     "spotsTaken": "tomadas",
@@ -115,7 +115,7 @@
         { "v": "1", "l": "Operación coordinada" }
       ],
       "socialLabel": "Empresas vinculadas a proyectos Arkai",
-      "socialClients": "ClickParts · Hotel Palace · Futuro Solar · Principal Automóveis"
+      "socialClients": "Hotel Palace · Futuro Solar · Principal Automóveis"
     },
     "offer": {
       "eyebrow": "LA OFERTA",
@@ -177,7 +177,7 @@
       "items": [
         {
           "q": "¿Por qué solo 10 vacantes?",
-          "a": "Cada implementación consume ~40h reales de nuestro equipo. Para mantener calidad en la primera tanda, limitamos a 10. Después, el precio vuelve a $997/mes (plan Growth)."
+          "a": "Cada implementación consume ~40h reales de nuestro equipo. Para mantener calidad en la primera tanda, limitamos a 10. Después de esas 10, la implementación pasa a cobrarse."
         },
         {
           "q": "¿Y si no tengo CRM?",
