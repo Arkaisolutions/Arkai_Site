@@ -14,7 +14,7 @@
     "badge": "Agência de Automação com IA",
     "title1": "Mais receita.",
     "title2": "Sem contratar mais ninguém.",
-    "subtitle": "A Arkai Solutions constrói sistemas autônomos de IA que captam leads, fecham vendas e tocam a operação 24/7, pra sua empresa escalar sem aumentar a equipe.",
+    "subtitle": "Para empresas com equipe, a partir de 10 funcionários ou R$ 50 mil de faturamento por mês: os seis agentes da Arkai trabalham juntos, com um plano ajustado ao ponto em que sua operação está.",
     "ctaPrimary": "Quero meu diagnóstico grátis",
     "ctaSecondary": "Ver sistemas reais",
     "stat1Value": "24/7",
@@ -65,7 +65,7 @@
   },
   "oferta": {
     "metaTitle": "Agentes de IA para atendimento e vendas no WhatsApp | Arkai Solutions",
-    "metaDesc": "Implantamos agentes de IA que respondem, qualificam e fazem follow-up no WhatsApp da sua empresa. No ar em 4 semanas, com acompanhamento da nossa equipe.",
+    "metaDesc": "Agentes de IA que atendem, qualificam e acompanham seus clientes no WhatsApp 24 horas. Implantação em até 30 dias pela Arkai. Faça o diagnóstico.",
     "scarcity": "🔥 EARLY ACCESS · {{remaining}} DE {{total}} VAGAS RESTANTES · SETUP GRÁTIS",
     "spotsTitle": "Vagas restantes",
     "spotsTaken": "tomadas",
@@ -77,7 +77,8 @@
       "alternateMobileTitleLines": ["Não é você", "que se molda", "ao sistema.", "É o sistema", "que se molda", "a você."],
       "subtitle": "Uma operação inteira de vendas e atendimento, montada com agentes que já rodam em produção. Trabalham 24/7, sem férias, sem 13º, sem faltas.",
       "ctaPrimary": "Quero minha vaga",
-      "ctaSecondary": "Como funciona?"
+      "ctaSecondary": "Como funciona?",
+      "seoLine": "Agentes de IA para atendimento automático no WhatsApp: qualificação de leads, follow-up e registro no CRM, 24 horas por dia."
     },
     "problem": {
       "eyebrow": "O problema real",
@@ -120,7 +121,7 @@
     "offer": {
       "eyebrow": "A OFERTA",
       "title": "R$ 2.500/mês",
-      "subtitle": "Exato custo de 1 funcionário CLT no salário mínimo + encargos. Em vez de 1 pessoa 8h/dia, você tem 6 especialistas 24/7.",
+      "subtitle": "Menos do que custa uma pessoa para cobrir um turno, e os agentes cobrem 24 horas, todos os dias.",
       "priceBreakLabel": "Quebrando o preço",
       "priceBreakItems": [
         { "v": "R$ 83", "l": "por dia" },
@@ -128,8 +129,8 @@
         { "v": "R$ 417", "l": "por agente/mês" },
         { "v": "R$ 0,58", "l": "por hora · cada agente" }
       ],
-      "compareLabel": "1 funcionário CLT vs. Arkai (6 agentes)",
-      "compareHeaders": ["", "1 CLT (salário mínimo)", "Arkai (6 agentes)"],
+      "compareLabel": "1 funcionário vs. Arkai (6 agentes)",
+      "compareHeaders": ["", "1 funcionário", "Arkai (6 agentes)"],
       "compareRows": [
         ["Horas de trabalho",    "8h/dia · 22 dias/mês",         "24/7 · 30 dias/mês"],
         ["Especialidades",       "1 (ex: atendente)",            "6 agentes coordenados"],
@@ -137,7 +138,7 @@
         ["Tira férias",          "Sim · 30 dias/ano",            "Não"],
         ["Pede 13º + encargos",  "Sim · ~70% sobre salário",     "Não"],
         ["Tempo de treinamento", "3-6 meses",                    "7 dias"],
-        ["Custo total/mês",      "R$ 2.500",                     "R$ 2.500"]
+        ["Custo por hora coberta", "R$ 14,20", "R$ 3,47"]
       ],
       "notNeededLabel": "Você NÃO precisa de:",
       "notNeededItems": [
@@ -158,9 +159,8 @@
         "Suporte mensal incluído + otimizações contínuas",
         "Onboarding completo (normalmente 30 dias)"
       ],
-      "setupOriginal": "Setup completo: R$ 4.997",
-      "setupNow": "GRÁTIS pros primeiros 10",
-      "cta": "Quero minha vaga agora"
+      "implantacao": "Implantação: R$ 2.500 (pagamento único)",
+      "cta": "Quero meu diagnóstico"
     },
     "timeline": {
       "eyebrow": "Cronograma de implantação",
@@ -194,10 +194,10 @@
       ]
     },
     "finalCta": {
-      "title1": "10 vagas. Setup grátis.",
-      "title2": "R$ 2.500/mês.",
-      "subtitle": "Você não está contratando uma agência. Está contratando uma equipe IA pelo mesmo valor que pagaria a 1 funcionário CLT.",
-      "button": "Garantir minha vaga →",
+      "title1": "Implantação R$ 2.500",
+      "title2": "+ R$ 2.500/mês.",
+      "subtitle": "Você não está contratando uma agência. Está colocando uma equipe de agentes de IA pra trabalhar dentro da sua operação.",
+      "button": "Quero meu diagnóstico →",
       "note": "Clica → preenche 4 perguntas → recebe diagnóstico + proposta em 24h."
     }
   },
@@ -435,7 +435,7 @@
         "icon": "legal",
         "tag": "Jurídico",
         "title": "Escritórios de advocacia",
-        "desc": "Lead de alto valor (US$ 200 a 800 cada) merece resposta imediata: IA cuida da triagem pra advogados focarem nos casos.",
+        "desc": "Lead de alto valor merece resposta imediata: IA cuida da triagem pra advogados focarem nos casos.",
         "bullets": [
           "Triagem e intake de casos automatizados",
           "Primeiro contato 24/7 com cliente em potencial",
@@ -538,13 +538,13 @@
     },
     "anchorTitle": "O custo real de 1 funcionário CLT",
     "anchorBody": "1 salário mínimo (R$ 1.518) + encargos (FGTS, INSS, 13º, férias, vale-transporte, vale-alimentação) ≈ R$ 2.500/mês por funcionário. E é só 1 pessoa, 8h/dia, 22 dias/mês.",
-    "anchorFooter": "Agora imagine 14 especialistas trabalhando em paralelo, 24/7, por uma fração desse valor.",
+    "anchorFooter": "Agora imagine 6 especialistas trabalhando em paralelo, 24/7, por uma fração desse valor.",
     "ctaButton": "Quero minha equipe IA"
   },
   "pricing": {
     "eyebrow": "Investimento",
     "title": "Comece pequeno. Escale quando se pagar.",
-    "subtitle": "Cada plano combina um setup único com mensalidade recorrente. Você só escala quando a automação prova o retorno. Preços em USD. EUR sob consulta.",
+    "subtitle": "Cada plano combina uma implantação única com mensalidade recorrente. Você só escala quando a automação prova o retorno. Valores definidos em proposta.",
     "sixAgentNote": "Os três planos seguem disponíveis para projetos por escopo. A solução coordenada dos seis agentes é avaliada no diagnóstico.",
     "perMonth": "/mês",
     "setupSuffix": "de setup",
@@ -552,8 +552,8 @@
     "plans": [
       {
         "name": "Starter",
-        "price": "$497",
-        "setup": "$497",
+        "price": "Sob consulta",
+        "setup": "",
         "desc": "Um agente ou automação de IA, implantado e rodando.",
         "features": [
           "1 agente de IA (vendas OU atendimento)",
@@ -565,8 +565,8 @@
       },
       {
         "name": "Growth",
-        "price": "$997",
-        "setup": "$997",
+        "price": "Sob consulta",
+        "setup": "",
         "desc": "Um sistema completo de automação na sua operação.",
         "features": [
           "Até 5 agentes de IA",
@@ -578,8 +578,8 @@
       },
       {
         "name": "Scale",
-        "price": "a partir de $2.997",
-        "setup": "a partir de $2.997",
+        "price": "Sob consulta",
+        "setup": "",
         "desc": "Um produto de IA ou SaaS sob medida para o seu mercado.",
         "features": [
           "Desenvolvimento de software / SaaS sob medida",

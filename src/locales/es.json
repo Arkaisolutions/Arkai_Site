@@ -14,7 +14,7 @@
     "badge": "Agencia de Automatización con IA",
     "title1": "Más ingresos.",
     "title2": "Sin contratar a nadie más.",
-    "subtitle": "Arkai Solutions construye sistemas autónomos de IA que capturan leads, cierran ventas y operan 24/7, para que tu empresa escale sin que tu equipo crezca.",
+    "subtitle": "Para empresas con equipo, a partir de 10 empleados o R$ 50 mil de facturación mensual: los seis agentes de Arkai trabajan juntos en un plan adaptado a la etapa actual de tu operación.",
     "ctaPrimary": "Quiero mi diagnóstico gratis",
     "ctaSecondary": "Ver sistemas reales",
     "stat1Value": "24/7",
@@ -65,7 +65,7 @@
   },
   "oferta": {
     "metaTitle": "Agentes de IA para atención y ventas en WhatsApp | Arkai Solutions",
-    "metaDesc": "Implementamos agentes de IA que responden, califican y hacen seguimiento en el WhatsApp de tu empresa. En el aire en 4 semanas, con acompañamiento de nuestro equipo.",
+    "metaDesc": "Agentes de IA que atienden, califican y acompañan a tus clientes en WhatsApp 24 horas. Implementación en hasta 30 días por Arkai. Haz el diagnóstico.",
     "scarcity": "🔥 EARLY ACCESS · {{remaining}} DE {{total}} VACANTES RESTANTES · SETUP GRATIS",
     "spotsTitle": "Vacantes restantes",
     "spotsTaken": "tomadas",
@@ -77,7 +77,8 @@
       "alternateMobileTitleLines": ["No eres tú", "quien se adapta", "al sistema.", "Es el sistema", "el que se adapta", "a ti."],
       "subtitle": "Una operación completa de ventas y atención, armada con agentes que ya corren en producción. Trabajan 24/7, sin vacaciones, sin cargas, sin faltas.",
       "ctaPrimary": "Quiero mi vacante",
-      "ctaSecondary": "¿Cómo funciona?"
+      "ctaSecondary": "¿Cómo funciona?",
+      "seoLine": "Agentes de IA para atención automática en WhatsApp: calificación de leads, seguimiento y registro en el CRM, 24 horas al día."
     },
     "problem": {
       "eyebrow": "El problema real",
@@ -120,7 +121,7 @@
     "offer": {
       "eyebrow": "LA OFERTA",
       "title": "R$ 2.500/mes",
-      "subtitle": "Un precio mensual para seis agentes y su operación coordinada. El alcance final se confirma en la propuesta.",
+      "subtitle": "Menos de lo que cuesta una persona para cubrir un turno, y los agentes cubren 24 horas, todos los días.",
       "priceBreakLabel": "Desglosando el precio",
       "priceBreakItems": [
         { "v": "R$ 83", "l": "por día" },
@@ -129,7 +130,7 @@
         { "v": "R$ 0,58", "l": "por hora · cada agente" }
       ],
       "compareLabel": "1 empleado vs. Arkai (6 agentes)",
-      "compareHeaders": ["", "1 empleado salario mínimo", "Arkai (6 agentes)"],
+      "compareHeaders": ["", "1 empleado", "Arkai (6 agentes)"],
       "compareRows": [
         ["Horas de trabajo",   "8h/día · 22 días/mes",    "24/7 · 30 días/mes"],
         ["Especialidades",     "1 (ej. atención)",        "6 agentes coordinados"],
@@ -137,7 +138,7 @@
         ["Toma vacaciones",    "Sí · 2-4 semanas/año",    "No"],
         ["Cargas sociales",    "Sí · ~30% extra",         "No"],
         ["Tiempo de capacitación", "3-6 meses",           "7 días"],
-        ["Costo total/mes",    "ilustrativo",             "R$ 2.500"]
+        ["Costo por hora cubierta", "R$ 14,20", "R$ 3,47"]
       ],
       "notNeededLabel": "Lo que NO necesitas:",
       "notNeededItems": [
@@ -158,9 +159,8 @@
         "Soporte mensual incluido + optimizaciones continuas",
         "Onboarding completo (típicamente 30 días)"
       ],
-      "setupOriginal": "Setup completo: $997",
-      "setupNow": "GRATIS para los primeros 10",
-      "cta": "Quiero mi vacante ahora"
+      "implantacao": "Implementación: R$ 2.500 (pago único)",
+      "cta": "Quiero mi diagnóstico"
     },
     "timeline": {
       "eyebrow": "Cronograma de implementación",
@@ -194,10 +194,10 @@
       ]
     },
     "finalCta": {
-      "title1": "10 vacantes. Setup gratis.",
-      "title2": "$497/mes.",
-      "subtitle": "No estás contratando una agencia. Estás contratando un equipo IA por el mismo costo que pagarías a 1 empleado.",
-      "button": "Asegurar mi vacante →",
+      "title1": "Implementación R$ 2.500",
+      "title2": "+ R$ 2.500/mes.",
+      "subtitle": "No estás contratando una agencia. Estás poniendo un equipo de agentes de IA a trabajar dentro de tu operación.",
+      "button": "Quiero mi diagnóstico →",
       "note": "Clic → 4 preguntas → recibes diagnóstico + propuesta en 24h."
     }
   },
@@ -257,7 +257,7 @@
     "q2Options": ["Generar leads", "Atención al cliente", "Seguimiento de ventas", "Cobranza / recuperación", "Operación / reportes", "Otro"],
     "q3Title": "¿Cuál es tu rango de ingresos mensuales?",
     "q3Subtitle": "Nos ayuda a recomendar el plan adecuado.",
-    "q3Options": ["Hasta $10k", "$10k a $50k", "$50k a $200k", "$200k+", "Prefiero no decirlo"],
+    "q3Options": ["Hasta R$50k", "R$50k a R$200k", "R$200k a R$1M", "R$1M+", "Prefiero no decirlo"],
     "q4Title": "¿A dónde enviamos tu diagnóstico?",
     "q4Subtitle": "Gratis, sin compromiso. Lo recibes en 24h.",
     "nameLabel": "Tu nombre",
@@ -435,7 +435,7 @@
         "icon": "legal",
         "tag": "Legal",
         "title": "Estudios Jurídicos & Servicios Legales",
-        "desc": "Leads de alto valor (US$ 200 a 800 c/u) merecen respuesta inmediata: la IA hace la triage para que los abogados se enfoquen en los casos.",
+        "desc": "Leads de alto valor merecen respuesta inmediata: la IA hace la triage para que los abogados se enfoquen en los casos.",
         "bullets": [
           "Verificación de conflictos y intake de casos automatizados",
           "Primer contacto 24/7 con clientes potenciales",
@@ -538,13 +538,13 @@
     },
     "anchorTitle": "El costo de 1 empleado en salario mínimo",
     "anchorBody": "Contratar a un empleado en salario mínimo, con cargas sociales, beneficios y costos extras, supera fácilmente lo que la mayoría de las empresas presupuesta para un stack completo de IA.",
-    "anchorFooter": "Ahora imagina 14 especialistas trabajando en paralelo, 24/7, por una fracción de ese valor.",
+    "anchorFooter": "Ahora imagina 6 especialistas trabajando en paralelo, 24/7, por una fracción de ese valor.",
     "ctaButton": "Quiero mi equipo IA"
   },
   "pricing": {
     "eyebrow": "Inversión",
     "title": "Empieza pequeño. Escala cuando se pague solo.",
-    "subtitle": "Cada plan combina un setup único con una mensualidad recurrente. Solo escalas cuando la automatización prueba el retorno. Precios en USD. EUR a pedido.",
+    "subtitle": "Cada plan combina una implementación única con una mensualidad recurrente. Solo escalas cuando la automatización prueba el retorno. Valores definidos en la propuesta.",
     "sixAgentNote": "Los tres planes siguen disponibles para proyectos por alcance. La solución coordinada de seis agentes se evalúa en el diagnóstico.",
     "perMonth": "/mes",
     "setupSuffix": "de setup",
@@ -552,8 +552,8 @@
     "plans": [
       {
         "name": "Starter",
-        "price": "$497",
-        "setup": "$497",
+        "price": "A consultar",
+        "setup": "",
         "desc": "Un agente o automatización de IA, implementado y corriendo.",
         "features": [
           "1 agente de IA (ventas O atención)",
@@ -565,8 +565,8 @@
       },
       {
         "name": "Growth",
-        "price": "$997",
-        "setup": "$997",
+        "price": "A consultar",
+        "setup": "",
         "desc": "Un sistema completo de automatización en tu operación.",
         "features": [
           "Hasta 5 agentes de IA",
@@ -578,8 +578,8 @@
       },
       {
         "name": "Scale",
-        "price": "desde $2.997",
-        "setup": "desde $2.997",
+        "price": "A consultar",
+        "setup": "",
         "desc": "Un producto de IA o SaaS a medida para tu mercado.",
         "features": [
           "Desarrollo de software / SaaS a medida",

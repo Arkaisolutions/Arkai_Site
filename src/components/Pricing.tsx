@@ -63,11 +63,15 @@ export default function Pricing() {
                   </p>
                   <div className="flex items-end gap-1.5">
                     <span className="text-4xl font-black tracking-tight">{price.amount}</span>
-                    <span className="mb-1.5 text-sm text-muted">{t('pricing.perMonth')}</span>
+                    {/\d/.test(price.amount) && (
+                      <span className="mb-1.5 text-sm text-muted">{t('pricing.perMonth')}</span>
+                    )}
                   </div>
-                  <p className="mt-1.5 text-xs font-medium text-muted">
-                    + {setup.label ? `${setup.label} ` : ''}{setup.amount} {t('pricing.setupSuffix')}
-                  </p>
+                  {setup.amount && (
+                    <p className="mt-1.5 text-xs font-medium text-muted">
+                      + {setup.label ? `${setup.label} ` : ''}{setup.amount} {t('pricing.setupSuffix')}
+                    </p>
+                  )}
 
                   <p className="mt-4 text-sm text-muted">{plan.desc}</p>
 

@@ -70,12 +70,8 @@ export default function OfertaPage() {
     trackPageView(window.location.pathname, t('oferta.metaTitle'))
     trackEvent('offer_view', {
       path: window.location.pathname,
-      slots_remaining: config.earlyAccess.remaining,
     })
   }, [t])
-
-  const { remaining, total } = config.earlyAccess
-  const taken = Math.max(0, total - remaining)
 
   const stats    = t('oferta.proof.stats',    { returnObjects: true }) as Stat[]
   const includes = t('oferta.offer.includes', { returnObjects: true }) as string[]
@@ -131,6 +127,11 @@ export default function OfertaPage() {
                 {t('oferta.hero.subtitle')}
               </p>
             </Reveal>
+            <Reveal delay={200}>
+              <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-muted/90">
+                {t('oferta.hero.seoLine')}
+              </p>
+            </Reveal>
             <Reveal delay={240}>
               <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a href="/diagnostico" className="btn-primary text-base">
@@ -143,17 +144,6 @@ export default function OfertaPage() {
               </div>
             </Reveal>
 
-            {/* Spots remaining visual — dots + counter */}
-            <Reveal delay={320}>
-              <SpotsRemaining
-                remaining={remaining}
-                total={total}
-                taken={taken}
-                spotsTitle={t('oferta.spotsTitle')}
-                takenLabel={t('oferta.spotsTaken')}
-                leftLabel={t('oferta.spotsLeft')}
-              />
-            </Reveal>
           </div>
         </section>
 
@@ -320,16 +310,11 @@ export default function OfertaPage() {
                   ))}
                 </ul>
 
-                {/* Setup line */}
+                {/* Implantação paga uma única vez */}
                 <div className="mt-7 flex flex-col items-start justify-between gap-3 rounded-xl border border-accent/40 bg-accent/10 px-5 py-4 sm:flex-row sm:items-center">
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-muted line-through">
-                      {t('oferta.offer.setupOriginal')}
-                    </p>
-                    <p className="mt-1 text-base font-bold text-accent-2">
-                      ✓ {t('oferta.offer.setupNow')}
-                    </p>
-                  </div>
+                  <p className="text-base font-bold text-accent-2">
+                    {t('oferta.offer.implantacao')}
+                  </p>
                   <a href="/diagnostico" className="btn-primary shrink-0">
                     {t('oferta.offer.cta')}
                     <IconArrow width={15} height={15} />
@@ -487,40 +472,3 @@ function ComparisonTable({ headers, rows }: { headers: string[]; rows: string[][
   )
 }
 
-/* ---------------- Spots remaining (dots indicator) ---------------- */
-
-function SpotsRemaining({
-  remaining, total, taken,
-  spotsTitle, takenLabel, leftLabel,
-}: {
-  remaining: number; total: number; taken: number
-  spotsTitle: string; takenLabel: string; leftLabel: string
-}) {
-  return (
-    <div className="mx-auto mt-12 max-w-md">
-      <p className="text-center text-xs font-bold uppercase tracking-[0.22em] text-muted">
-        {spotsTitle}
-      </p>
-      <div className="mt-3 flex items-center justify-center gap-1.5 sm:gap-2">
-        {Array.from({ length: total }).map((_, i) => {
-          const isTaken = i < taken
-          return (
-            <span
-              key={i}
-              className={
-                isTaken
-                  ? 'h-3 w-3 rounded-full border border-line bg-line sm:h-4 sm:w-4'
-                  : 'h-3 w-3 rounded-full bg-gradient-to-br from-accent to-accent-2 shadow-[0_0_12px_-2px_rgb(var(--accent))] sm:h-4 sm:w-4'
-              }
-            />
-          )
-        })}
-      </div>
-      <p className="mt-3 text-center text-xs text-muted">
-        <span className="text-line">{taken} {takenLabel}</span>
-        <span className="mx-2">·</span>
-        <span className="font-semibold text-accent-2">{remaining} {leftLabel}</span>
-      </p>
-    </div>
-  )
-}
