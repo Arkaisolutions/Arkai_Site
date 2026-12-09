@@ -11,7 +11,9 @@ const navLinks = [
 export default function Footer() {
   const { t } = useTranslation()
   const year = new Date().getFullYear()
-  const onAgency = window.location.pathname.replace(/\/+$/, '') === '/agencia'
+  const onAgency =
+    typeof window !== 'undefined' &&
+    window.location.pathname.replace(/\/+$/, '').replace(/^\/(en|es)(?=\/|$)/, '') === '/agencia'
 
   return (
     <footer className="border-t border-line bg-surface/40">

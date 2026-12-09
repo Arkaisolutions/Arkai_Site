@@ -1,4 +1,6 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
+import i18n from './i18n'
+import { htmlLang, langFromPath, stripLang, withLang } from './lib/locale'
 
 const App = lazy(() => import('./App.tsx'))
 const DiagnosticoPage = lazy(() => import('./pages/DiagnosticoPage.tsx'))
@@ -8,10 +10,10 @@ const LegalPage = lazy(() => import('./pages/LegalPage.tsx'))
 
 /**
  * Router minimalista, baseado em window.location.pathname.
- * O rewrite da Vercel serve index.html nas rotas; cada página carrega sob demanda.
+ * O idioma vem do prefixo da URL (/, /en, /es); o restante do caminho
+ * decide a página. O rewrite da Vercel serve o HTML nas rotas conhecidas.
  */
-function pickRoot() {
-  const path = window.location.pathname.replace(/\/+$/, '') || '/'
+function pickRoot(path: string) {
   if (path === '/diagnostico' || path === '/audit') return <DiagnosticoPage />
   if (path === '/diagnostico/obrigado' || path === '/audit/thank-you') return <ThankYouPage />
   if (path === '/privacidade') return <LegalPage kind="privacy" />
@@ -23,9 +25,37 @@ function pickRoot() {
 }
 
 export default function RouteRoot() {
+  const pathname = window.location.pathname
+  const lang = langFromPath(pathname)
+  const path = stripLang(pathname.replace(/\/+$/, '') || '/')
+
+  useEffect(() => {
+    if (i18n.language !== lang) void i18n.changeLanguage(lang)
+    document.documentElement.lang = htmlLang(lang)
+  }, [lang])
+
+  // Em /en e /es, links internos escritos como "/rota" seguem no mesmo idioma.
+  useEffect(() => {
+    if (lang === 'pt') return
+    const onClick = (event: MouseEvent) => {
+      if (event.defaultPrevented || event.button !== 0) return
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+      const target = event.target as Element | null
+      const anchor = target?.closest?.('a')
+      if (!anchor || anchor.target === '_blank') return
+      const href = anchor.getAttribute('href')
+      if (!href || !href.startsWith('/') || href.startsWith('//')) return
+      if (/^\/(en|es)(\/|$|[#?])/.test(href)) return
+      event.preventDefault()
+      window.location.href = withLang(stripLang(href), lang)
+    }
+    document.addEventListener('click', onClick)
+    return () => document.removeEventListener('click', onClick)
+  }, [lang])
+
   return (
     <Suspense fallback={<div className="grid min-h-screen place-items-center bg-bg text-sm text-muted" role="status">Carregando…</div>}>
-      {pickRoot()}
+      {pickRoot(path)}
     </Suspense>
   )
 }

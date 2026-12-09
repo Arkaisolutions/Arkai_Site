@@ -4,11 +4,16 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
+    { "source": "/(agencia|diagnostico|privacidade|termos)", "destination": "/$1/index.html" },
+    { "source": "/(en|es)", "destination": "/$1/index.html" },
+    { "source": "/(agency|servicos|vagas|oferta|offer|audit)", "destination": "/" },
+    { "source": "/diagnostico/obrigado", "destination": "/" },
+    { "source": "/audit/thank-you", "destination": "/" },
     {
-      "source": "/(agencia|agency|servicos|diagnostico|audit|privacidade|termos|vagas|oferta|offer)",
+      "source": "/(en|es)/(agencia|agency|servicos|diagnostico|audit|privacidade|termos|vagas|oferta|offer)",
       "destination": "/"
     },
-    { "source": "/diagnostico/obrigado", "destination": "/" },
-    { "source": "/audit/thank-you", "destination": "/" }
+    { "source": "/(en|es)/diagnostico/obrigado", "destination": "/" },
+    { "source": "/(en|es)/audit/thank-you", "destination": "/" }
   ]
 }

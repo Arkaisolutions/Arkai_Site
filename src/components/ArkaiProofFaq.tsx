@@ -391,6 +391,12 @@ const copy: Record<Locale, SectionCopy> = {
   },
 }
 
+/** Itens do FAQ por idioma, usados pelo pré-render para o JSON-LD FAQPage. */
+// eslint-disable-next-line react-refresh/only-export-components -- consumido só pelo entry-server no build
+export function getArkaiFaqItems(locale: Locale): ArkaiFaqItem[] {
+  return copy[locale].faqItems
+}
+
 function localeFor(language: string): Locale {
   if (language.startsWith('en')) return 'en'
   if (language.startsWith('es')) return 'es'

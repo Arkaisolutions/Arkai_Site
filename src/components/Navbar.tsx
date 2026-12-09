@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { IconClose, IconGlobe, IconMenu } from './icons'
+import { stripLang, withLang, type Lang } from '../lib/locale'
 
 // Links absolutos para a página institucional. Funcionam de qualquer rota.
 const baseLinks = [
@@ -14,7 +15,10 @@ export default function Navbar() {
   const { t, i18n } = useTranslation()
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
-  const currentPath = window.location.pathname.replace(/\/+$/, '') || '/'
+  const currentPath =
+    typeof window === 'undefined'
+      ? '/'
+      : stripLang(window.location.pathname.replace(/\/+$/, '') || '/')
   const offerPaths = ['/', '/vagas', '/oferta', '/offer']
   const faqHref = offerPaths.includes(currentPath) ? '/#faq' : '/agencia#faq'
   const links = [...baseLinks, { href: faqHref, key: 'nav.faq' }]
@@ -26,11 +30,13 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  // O idioma mora na URL (/, /en, /es): o botão navega para o endereço
+  // do próximo idioma mantendo a rota atual.
   const toggleLang = () => {
     const cur = i18n.language
-    if (cur.startsWith('pt')) i18n.changeLanguage('en')
-    else if (cur.startsWith('en')) i18n.changeLanguage('es')
-    else i18n.changeLanguage('pt')
+    const next: Lang = cur.startsWith('pt') ? 'en' : cur.startsWith('en') ? 'es' : 'pt'
+    const { pathname, search, hash } = window.location
+    window.location.href = withLang(stripLang(pathname.replace(/\/+$/, '') || '/'), next) + search + hash
   }
   const lang = i18n.language.startsWith('pt')
     ? 'PT'

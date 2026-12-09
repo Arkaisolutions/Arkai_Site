@@ -15,7 +15,9 @@ export default function Services() {
   const [exiting, setExiting] = useState<number | null>(null)
   const [paused, setPaused] = useState(false)
   const [inView, setInView] = useState(false)
-  const [visible, setVisible] = useState(!document.hidden)
+  const [visible, setVisible] = useState(
+    () => typeof document === 'undefined' || !document.hidden,
+  )
   const [reduceMotion, setReduceMotion] = useState(false)
   const [announcement, setAnnouncement] = useState('')
   const sectionRef = useRef<HTMLElement>(null)

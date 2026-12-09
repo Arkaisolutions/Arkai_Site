@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import { initMetaPixel } from '../lib/metaPixel'
 import { initGoogleTagManager } from '../lib/googleTagManager'
 import { readAnalyticsConsent, saveAnalyticsConsent, type AnalyticsConsent } from '../lib/consent'
@@ -6,6 +6,13 @@ import { captureAttribution, trackPageView } from '../lib/track'
 
 export default function CookieConsent() {
   const [choice, setChoice] = useState<AnalyticsConsent>(readAnalyticsConsent)
+  // No pré-render e na primeira passada de hidratação, nada é exibido:
+  // evita divergência entre o HTML do servidor e o do navegador.
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false,
+  )
 
   useEffect(() => {
     if (choice !== 'accepted') return
@@ -25,7 +32,7 @@ export default function CookieConsent() {
     setChoice(value)
   }
 
-  if (choice !== null) return null
+  if (!mounted || choice !== null) return null
 
   return (
     <aside className="fixed inset-x-3 bottom-3 z-[110] mx-auto max-w-3xl rounded-2xl border border-line bg-surface p-5 shadow-2xl sm:bottom-6 sm:p-6" aria-labelledby="cookie-consent-title">
