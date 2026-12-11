@@ -14,9 +14,10 @@ export default function LegalPage({ kind }: { kind: LegalKind }) {
     document.documentElement.lang = 'pt-BR'
     setSeo({
       title: `${isPrivacy ? 'Política de Privacidade' : 'Termos de Uso'} | Arkai Solutions`,
-      description: `${isPrivacy ? 'Informações sobre o tratamento de dados' : 'Condições de uso do site'} da Arkai Solutions. Rascunho pendente de revisão jurídica.`,
+      description: isPrivacy
+        ? 'Como a Arkai Solutions trata os dados do formulário e a medição de anúncios (Meta e Google), e como exercer seus direitos.'
+        : 'Condições de uso do site da Arkai Solutions.',
       canonicalPath: isPrivacy ? '/privacidade' : '/termos',
-      robots: 'noindex,nofollow',
     })
   }, [isPrivacy])
 
@@ -24,13 +25,12 @@ export default function LegalPage({ kind }: { kind: LegalKind }) {
     <>
       <main className="container-content mx-auto max-w-3xl pb-24 pt-16 text-ink sm:pt-24">
         <a href="/" className="text-sm text-accent hover:underline">← Voltar para Arkai Solutions</a>
-        <p className="mt-12 text-xs font-bold uppercase tracking-widest text-accent">Documento em revisão</p>
+        <p className="mt-12 text-xs font-bold uppercase tracking-widest text-accent">
+          Última atualização: 11 de dezembro de 2026
+        </p>
         <h1 className="mt-3 text-4xl font-black tracking-tight sm:text-5xl">
           {isPrivacy ? 'Política de Privacidade' : 'Termos de Uso'}
         </h1>
-        <p className="mt-5 rounded-xl border border-amber-400/30 bg-amber-400/10 p-4 text-sm leading-relaxed text-amber-100">
-          Este texto é um rascunho para a prévia local. Dados da empresa, fornecedores e condições finais precisam ser confirmados e revisados juridicamente antes da publicação.
-        </p>
 
         {isPrivacy ? <PrivacyContent /> : <TermsContent />}
       </main>
@@ -47,26 +47,79 @@ function PrivacyContent() {
 
   return (
     <div className="mt-12 space-y-9 text-sm leading-7 text-muted">
-      <Section title="Quem recebe a solicitação">
-        <p>Arkai Solutions. [Razão social, CNPJ e endereço do responsável pelo tratamento a confirmar.]</p>
+      <Section title="Quem trata os dados">
+        <p>
+          Arkai Solutions, CNPJ {config.cnpj}, responsável pelo site arkaisolutions.com.br.
+          Para qualquer assunto desta política, escreva para{' '}
+          <a className="text-accent underline" href={`mailto:${config.email}`}>{config.email}</a>.
+        </p>
       </Section>
+
       <Section title="Dados coletados no formulário">
-        <p>Nome, e-mail, WhatsApp, empresa (opcional), setor, maior gargalo e faixa de faturamento mensal escolhida. O site também registra o horário e a página de envio. Dados de origem da visita são armazenados apenas após o aceite da medição opcional.</p>
+        <p>
+          Nome, e-mail, WhatsApp, empresa (opcional), setor, o maior gargalo descrito e a faixa de
+          faturamento mensal escolhida. O site também registra o horário e a página de envio.
+          Dados de origem da visita (por exemplo, de qual anúncio ou link você veio) são
+          registrados apenas após o aceite da medição opcional.
+        </p>
       </Section>
+
       <Section title="Para que usamos os dados">
-        <p>Usamos as informações do formulário para responder à solicitação e conversar sobre a operação da empresa. A medição opcional ajuda a entender o desempenho do site e dos anúncios quando houver autorização.</p>
+        <p>
+          Para responder à solicitação, entender a operação da empresa e fazer contato comercial
+          pelo WhatsApp ou e-mail informados. Não vendemos seus dados e não os usamos para outra
+          finalidade.
+        </p>
       </Section>
-      <Section title="Armazenamento e compartilhamento">
-        <p>[Prazo de retenção, critérios de exclusão, fornecedores, locais de armazenamento e eventuais transferências internacionais a confirmar.] Essas informações precisam refletir o fluxo real de recebimento e atendimento antes da publicação desta página.</p>
-      </Section>
-      <Section title="Cookies e medição">
-        <p>O visitante pode aceitar ou recusar a medição opcional no aviso exibido pelo site. O Meta Pixel só é carregado quando estiver configurado e houver aceite. A escolha fica salva neste navegador.</p>
+
+      <Section title="Medição e anúncios (Meta e Google)">
+        <p>
+          Para medir o desempenho do site e das campanhas, usamos o Meta Pixel (Facebook e
+          Instagram) e, pelo Google Tag Manager, o Google Analytics 4 e o acompanhamento de
+          conversões do Google Ads. <strong className="text-ink">Nada disso é ativado antes do seu
+          aceite</strong> no aviso de medição; se você recusar, nenhuma dessas ferramentas carrega.
+        </p>
+        <p className="mt-3">
+          Com a medição ativa, são enviados eventos de navegação: visita de página, visualização
+          da oferta, envio do formulário e clique no botão do WhatsApp. O conteúdo das suas
+          conversas e respostas não é enviado às plataformas. A Meta e o Google usam esses
+          eventos para medir resultados dos anúncios e podem usá-los para formar públicos de
+          anúncios (remarketing), conforme as políticas de dados delas. Esses fornecedores podem
+          tratar dados fora do Brasil, com as salvaguardas previstas na LGPD.
+        </p>
+        <p className="mt-3">
+          Identificadores usados: a sua preferência de medição fica salva neste navegador e,
+          com a medição ativa, as plataformas definem cookies próprios (como _fbp, da Meta, e
+          _ga, do Google). Você pode mudar de ideia a qualquer momento:
+        </p>
         <button type="button" onClick={resetCookieChoice} className="mt-3 text-accent underline underline-offset-2 hover:text-ink">
           Alterar preferência de medição
         </button>
       </Section>
-      <Section title="Acesso, correção e exclusão">
-        <p>Para pedir acesso, correção ou exclusão dos dados da solicitação, escreva para <a className="text-accent underline" href={`mailto:${config.email}`}>{config.email}</a>. [Confirmar que este endereço recebe e responde solicitações de privacidade.]</p>
+
+      <Section title="Armazenamento e compartilhamento">
+        <p>
+          O site é hospedado na Vercel. As solicitações do formulário são recebidas e registradas
+          em infraestrutura da própria Arkai (automação e banco de dados) e o atendimento segue
+          pelo WhatsApp. Com a medição aceita, os eventos de navegação são compartilhados com a
+          Meta e o Google, como descrito acima. Compartilhamos apenas o necessário para operar o
+          site e o atendimento; não vendemos dados.
+        </p>
+      </Section>
+
+      <Section title="Por quanto tempo guardamos">
+        <p>
+          Pelo tempo do contato comercial ou da relação de serviço, ou até você pedir a exclusão.
+        </p>
+      </Section>
+
+      <Section title="Seus direitos (LGPD)">
+        <p>
+          Você pode pedir acesso, correção, exportação ou exclusão dos seus dados, e revogar o
+          consentimento de medição, a qualquer momento. Basta escrever para{' '}
+          <a className="text-accent underline" href={`mailto:${config.email}`}>{config.email}</a>{' '}
+          que respondemos pelo mesmo canal.
+        </p>
       </Section>
     </div>
   )
@@ -82,7 +135,7 @@ function TermsContent() {
         <p>Escopo, prazos, preços e responsabilidades de cada projeto precisam constar da proposta e do contrato aplicáveis. Informações gerais desta página não substituem esses documentos.</p>
       </Section>
       <Section title="Conteúdo e marcas">
-        <p>[Confirmar titularidade e permissões de uso de textos, imagens e marcas exibidas no site antes da publicação.]</p>
+        <p>Os textos, o logotipo e a identidade visual da Arkai pertencem à Arkai Solutions. Marcas e imagens de empresas atendidas aparecem com autorização dos titulares, apenas para indicar a relação com os projetos.</p>
       </Section>
       <Section title="Privacidade e contato">
         <p>Consulte a <a href="/privacidade" className="text-accent underline">Política de Privacidade</a> para informações sobre o formulário. Para contato sobre o site, escreva para <a href={`mailto:${config.email}`} className="text-accent underline">{config.email}</a>.</p>
