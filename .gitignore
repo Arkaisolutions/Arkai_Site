@@ -28,3 +28,5 @@ dist-ssr
 
 # Downloaded component references (not part of the deployable site)
 references/react-bits/
+
+dist-ssr

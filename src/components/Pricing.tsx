@@ -36,9 +36,9 @@ export default function Pricing() {
           <p className="mt-3 text-sm leading-relaxed text-muted">{t('pricing.sixAgentNote')}</p>
         </Reveal>
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-3">
+        <div className={plans.length === 1 ? 'mx-auto mt-14 grid max-w-md gap-5' : 'mt-14 grid gap-5 lg:grid-cols-3'}>
           {plans.map((plan, i) => {
-            const featured = i === 1
+            const featured = plans.length === 1 || i === 1
             const price = splitPrice(plan.price)
             const setup = splitPrice(plan.setup)
             return (
@@ -50,7 +50,7 @@ export default function Pricing() {
                       : 'border-line bg-surface hover:border-accent/40'
                   }`}
                 >
-                  {featured && (
+                  {featured && plans.length > 1 && (
                     <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-gradient-to-r from-accent to-accent-2 px-4 py-1 text-xs font-bold uppercase tracking-wider text-white">
                       {t('pricing.popular')}
                     </span>
@@ -63,11 +63,15 @@ export default function Pricing() {
                   </p>
                   <div className="flex items-end gap-1.5">
                     <span className="text-4xl font-black tracking-tight">{price.amount}</span>
-                    <span className="mb-1.5 text-sm text-muted">{t('pricing.perMonth')}</span>
+                    {/\d/.test(price.amount) && (
+                      <span className="mb-1.5 text-sm text-muted">{t('pricing.perMonth')}</span>
+                    )}
                   </div>
-                  <p className="mt-1.5 text-xs font-medium text-muted">
-                    + {setup.label ? `${setup.label} ` : ''}{setup.amount} {t('pricing.setupSuffix')}
-                  </p>
+                  {setup.amount && (
+                    <p className="mt-1.5 text-xs font-medium text-muted">
+                      + {setup.label ? `${setup.label} ` : ''}{setup.amount} {t('pricing.setupSuffix')}
+                    </p>
+                  )}
 
                   <p className="mt-4 text-sm text-muted">{plan.desc}</p>
 

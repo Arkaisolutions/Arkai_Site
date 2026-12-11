@@ -6,19 +6,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#06070d" />
 
-    <title>Arkai Solutions · Operação com IA para empresas que já vendem</title>
+    <title>Agentes de IA para atendimento e vendas no WhatsApp | Arkai Solutions</title>
     <meta
       name="description"
-      content="Seis agentes montados com o jeito da sua empresa atender, no ar em quatro semanas, com acompanhamento todo dia."
+      content="Agentes de IA que atendem, qualificam e acompanham seus clientes no WhatsApp 24 horas. Implantação em até 30 dias pela Arkai. Faça o diagnóstico."
     />
     <meta name="author" content="Arkai Solutions" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Arkai Solutions · Operação com IA para empresas que já vendem" />
+    <meta property="og:title" content="Agentes de IA para atendimento e vendas no WhatsApp | Arkai Solutions" />
     <meta
       property="og:description"
-      content="Seis agentes montados com o jeito da sua empresa atender, no ar em quatro semanas, com acompanhamento todo dia."
+      content="Agentes de IA que atendem, qualificam e acompanham seus clientes no WhatsApp 24 horas. Implantação em até 30 dias pela Arkai."
     />
     <meta property="og:site_name" content="Arkai Solutions" />
     <meta property="og:url" content="https://www.arkaisolutions.com.br/" />
@@ -29,10 +29,10 @@
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Arkai Solutions · Operação com IA para empresas que já vendem" />
+    <meta name="twitter:title" content="Agentes de IA para atendimento e vendas no WhatsApp | Arkai Solutions" />
     <meta
       name="twitter:description"
-      content="Seis agentes montados com o jeito da sua empresa atender, no ar em quatro semanas, com acompanhamento todo dia."
+      content="Agentes de IA que atendem, qualificam e acompanham seus clientes no WhatsApp 24 horas."
     />
     <meta name="twitter:image" content="https://www.arkaisolutions.com.br/og-image.png" />
 
@@ -42,17 +42,52 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Arkai Solutions",
-        "url": "https://www.arkaisolutions.com.br",
-        "logo": "https://www.arkaisolutions.com.br/favicon.svg",
-        "description": "Operação com seis agentes de IA para atendimento, vendas e acompanhamento.",
-        "sameAs": ["https://www.instagram.com/arkai_solutions/"],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "sales",
-          "availableLanguage": ["Portuguese", "English", "Spanish"]
-        }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.arkaisolutions.com.br/#org",
+            "name": "Arkai Solutions",
+            "url": "https://www.arkaisolutions.com.br",
+            "logo": "https://www.arkaisolutions.com.br/logo.png",
+            "taxID": "67.279.923/0001-03",
+            "telephone": "+55-21-97961-0875",
+            "email": "contato@arkaisolutions.com.br",
+            "description": "Agentes de IA para atendimento e vendas no WhatsApp, com implantação e acompanhamento pela Arkai.",
+            "sameAs": ["https://www.instagram.com/arkai_solutions/"],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "telephone": "+55-21-97961-0875",
+              "availableLanguage": ["Portuguese", "English", "Spanish"]
+            }
+          },
+          {
+            "@type": "Service",
+            "name": "Agentes de IA para atendimento e vendas no WhatsApp",
+            "serviceType": "Automação de atendimento e vendas com agentes de IA",
+            "provider": { "@id": "https://www.arkaisolutions.com.br/#org" },
+            "areaServed": { "@type": "Country", "name": "Brasil" },
+            "description": "Seis agentes de IA que atendem, qualificam e acompanham clientes no WhatsApp 24 horas, com implantação em até 30 dias.",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Implantação",
+                "price": "2500",
+                "priceCurrency": "BRL"
+              },
+              {
+                "@type": "Offer",
+                "name": "Mensalidade",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "2500",
+                  "priceCurrency": "BRL",
+                  "unitCode": "MON"
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>

@@ -44,15 +44,6 @@ export interface ArkaiFaqItem {
 
 const companies: Company[] = [
   {
-    name: 'ClickParts',
-    image: '/assets/clientes/clickparts-captura.png',
-  },
-  {
-    name: 'Hotel Palace',
-    image: '/assets/clientes/hotel-palace-captura.png',
-    mediaVariant: 'hotel',
-  },
-  {
     name: 'Futuro Solar',
     image: '/assets/clientes/futuro-solar-marca-2026-09-25.png',
     mediaVariant: 'solar',
@@ -61,6 +52,15 @@ const companies: Company[] = [
     name: 'Principal Automóveis',
     image: '/assets/clientes/principal-automoveis-captura.png',
     mediaVariant: 'principal',
+  },
+  {
+    name: 'Hotel Palace',
+    image: '/assets/clientes/hotel-palace-captura.png',
+    mediaVariant: 'hotel',
+  },
+  {
+    name: 'FPVieira',
+    image: '/assets/clientes/fpvieira-marca.png',
   },
 ]
 
@@ -80,30 +80,29 @@ const copy: Record<Locale, SectionCopy> = {
     showCompany: 'Mostrar',
     play: 'Reproduzir',
     pause: 'Pausar',
-    imageNote:
-      'A arte da Futuro Solar foi recriada a partir do símbolo enviado como referência.',
+    imageNote: '',
     faqEyebrow: 'Perguntas frequentes',
     faqTitle: 'Respostas claras antes de começar',
     companies: [
       {
-        segment: 'Varejo / peças',
-        relationship: 'Agentes de IA da Arkai · melhorias nos resultados',
-        imageAlt: 'Captura enviada da marca ClickParts',
-      },
-      {
-        segment: 'Hotelaria / turismo',
-        relationship: 'Agentes de IA da Arkai · melhorias nos resultados',
-        imageAlt: 'Captura enviada da marca Hotel Palace',
-      },
-      {
         segment: 'Energia solar',
-        relationship: 'Agentes de IA da Arkai · melhorias nos resultados',
+        relationship: 'Agentes de IA no atendimento e na qualificação de contatos',
         imageAlt: 'Símbolo de sol e ondas com o nome Futuro Solar',
       },
       {
-        segment: 'Veículos / automóveis',
+        segment: 'Agência de carros',
         relationship: 'Atendimento automatizado com agentes da Arkai',
         imageAlt: 'Logo da Principal Automóveis enviada como referência',
+      },
+      {
+        segment: 'Hotelaria / turismo',
+        relationship: 'Agente de IA no atendimento pelo WhatsApp',
+        imageAlt: 'Captura enviada da marca Hotel Palace',
+      },
+      {
+        segment: 'Manutenção predial',
+        relationship: 'Agentes de IA na operação de ordens de serviço',
+        imageAlt: 'Marca FPVieira sobre fundo escuro',
       },
     ],
     faqItems: [
@@ -147,6 +146,31 @@ const copy: Record<Locale, SectionCopy> = {
         answer:
           'Não necessariamente. Mapeamos as ferramentas que você já usa e avaliamos as integrações possíveis. Se alguma conexão não for viável, explicamos as alternativas antes de implementar.',
       },
+      {
+        question: 'Quanto custa um agente de IA para minha empresa?',
+        answer:
+          'Na Arkai, a implantação custa R$ 2.500 (pagamento único) e a operação dos seis agentes custa R$ 2.500 por mês, com acompanhamento incluso. O escopo exato é confirmado no diagnóstico.',
+      },
+      {
+        question: 'Agente de IA substitui o atendente?',
+        answer:
+          'Ele assume o primeiro atendimento, a qualificação e o follow-up, 24 horas por dia. Sua equipe recebe o cliente pronto e cuida do que exige gente: negociação, exceções e relacionamento.',
+      },
+      {
+        question: 'Funciona no WhatsApp que eu já uso?',
+        answer:
+          'Sim. Os agentes atendem no número que seus clientes já conhecem. O canal e a forma de conexão são definidos no diagnóstico.',
+      },
+      {
+        question: 'Qual a diferença entre chatbot e agente de IA?',
+        answer:
+          'O chatbot segue um roteiro fixo de botões e trava quando a conversa foge do script. O agente de IA entende texto e áudio livres, consulta seus dados e executa a ação: responde, qualifica, agenda e registra no CRM.',
+      },
+      {
+        question: 'Quanto tempo leva para implantar?',
+        answer:
+          'Em até 30 dias do diagnóstico ao go-live: configuração, treinamento com seu conteúdo e testes acompanhados antes de liberar.',
+      },
     ],
   },
   en: {
@@ -164,30 +188,29 @@ const copy: Record<Locale, SectionCopy> = {
     showCompany: 'Show',
     play: 'Play',
     pause: 'Pause',
-    imageNote:
-      'The Futuro Solar artwork was recreated from the symbol supplied as a reference.',
+    imageNote: '',
     faqEyebrow: 'Frequently asked questions',
     faqTitle: 'Clear answers before we begin',
     companies: [
       {
-        segment: 'Retail / parts',
-        relationship: 'Arkai AI agents · improved results',
-        imageAlt: 'Supplied capture of the ClickParts brand',
-      },
-      {
-        segment: 'Hospitality / travel',
-        relationship: 'Arkai AI agents · improved results',
-        imageAlt: 'Supplied capture of the Hotel Palace brand',
-      },
-      {
         segment: 'Solar energy',
-        relationship: 'Arkai AI agents · improved results',
+        relationship: 'AI agents for customer service and lead qualification',
         imageAlt: 'Sun and waves symbol with the Futuro Solar name',
       },
       {
-        segment: 'Vehicles / automotive',
+        segment: 'Car dealership',
         relationship: 'Automated customer service with Arkai agents',
-        imageAlt: 'Supplied Principal Automóveis logo',
+        imageAlt: 'Principal Automóveis logo supplied as a reference',
+      },
+      {
+        segment: 'Hospitality / travel',
+        relationship: 'AI agent for WhatsApp customer service',
+        imageAlt: 'Supplied capture of the Hotel Palace brand',
+      },
+      {
+        segment: 'Building maintenance',
+        relationship: 'AI agents in the service-order operation',
+        imageAlt: 'FPVieira brand on a dark background',
       },
     ],
     faqItems: [
@@ -231,6 +254,31 @@ const copy: Record<Locale, SectionCopy> = {
         answer:
           'Not necessarily. We review the tools you already use and assess possible integrations. If a connection is not feasible, we explain the alternatives before implementation.',
       },
+      {
+        question: 'How much does an AI agent cost for my company?',
+        answer:
+          'At Arkai, implementation costs R$ 2,500 (one-time payment) and the operation of the six agents costs R$ 2,500 per month, with ongoing follow-up included. The exact scope is confirmed in the diagnosis.',
+      },
+      {
+        question: 'Does an AI agent replace my support staff?',
+        answer:
+          'It takes over first response, qualification and follow-up, 24 hours a day. Your team receives customers ready to buy and handles what needs people: negotiation, exceptions and relationships.',
+      },
+      {
+        question: 'Does it work on the WhatsApp number I already use?',
+        answer:
+          'Yes. The agents reply on the number your customers already know. The channel and connection method are defined in the diagnosis.',
+      },
+      {
+        question: 'What is the difference between a chatbot and an AI agent?',
+        answer:
+          'A chatbot follows a fixed script of buttons and gets stuck when the conversation leaves the script. An AI agent understands free text and voice notes, checks your data and takes action: it replies, qualifies, books and logs in the CRM.',
+      },
+      {
+        question: 'How long does implementation take?',
+        answer:
+          'Up to 30 days from diagnosis to go-live: configuration, training with your content and supervised tests before release.',
+      },
     ],
   },
   es: {
@@ -248,30 +296,29 @@ const copy: Record<Locale, SectionCopy> = {
     showCompany: 'Mostrar',
     play: 'Reproducir',
     pause: 'Pausar',
-    imageNote:
-      'La imagen de Futuro Solar se recreó a partir del símbolo enviado como referencia.',
+    imageNote: '',
     faqEyebrow: 'Preguntas frecuentes',
     faqTitle: 'Respuestas claras antes de comenzar',
     companies: [
       {
-        segment: 'Comercio / repuestos',
-        relationship: 'Agentes de IA de Arkai · mejores resultados',
-        imageAlt: 'Captura proporcionada de la marca ClickParts',
-      },
-      {
-        segment: 'Hotelería / turismo',
-        relationship: 'Agentes de IA de Arkai · mejores resultados',
-        imageAlt: 'Captura proporcionada de la marca Hotel Palace',
-      },
-      {
         segment: 'Energía solar',
-        relationship: 'Agentes de IA de Arkai · mejores resultados',
+        relationship: 'Agentes de IA en la atención y calificación de contactos',
         imageAlt: 'Símbolo de sol y ondas con el nombre Futuro Solar',
       },
       {
-        segment: 'Vehículos / automóviles',
+        segment: 'Agencia de autos',
         relationship: 'Atención automatizada con agentes de Arkai',
         imageAlt: 'Logotipo de Principal Automóveis proporcionado como referencia',
+      },
+      {
+        segment: 'Hotelería / turismo',
+        relationship: 'Agente de IA en la atención por WhatsApp',
+        imageAlt: 'Captura proporcionada de la marca Hotel Palace',
+      },
+      {
+        segment: 'Mantenimiento de edificios',
+        relationship: 'Agentes de IA en la operación de órdenes de servicio',
+        imageAlt: 'Marca FPVieira sobre fondo oscuro',
       },
     ],
     faqItems: [
@@ -315,8 +362,39 @@ const copy: Record<Locale, SectionCopy> = {
         answer:
           'No necesariamente. Revisamos las herramientas que ya utiliza y evaluamos las integraciones posibles. Si alguna conexión no es viable, explicamos las alternativas antes de implementar.',
       },
+      {
+        question: '¿Cuánto cuesta un agente de IA para mi empresa?',
+        answer:
+          'En Arkai, la implementación cuesta R$ 2.500 (pago único) y la operación de los seis agentes cuesta R$ 2.500 por mes, con acompañamiento incluido. El alcance exacto se confirma en el diagnóstico.',
+      },
+      {
+        question: '¿El agente de IA reemplaza al personal de atención?',
+        answer:
+          'Asume la primera respuesta, la calificación y el seguimiento, 24 horas al día. Tu equipo recibe al cliente listo y se ocupa de lo que necesita personas: negociación, excepciones y relación.',
+      },
+      {
+        question: '¿Funciona en el WhatsApp que ya uso?',
+        answer:
+          'Sí. Los agentes responden en el número que tus clientes ya conocen. El canal y la forma de conexión se definen en el diagnóstico.',
+      },
+      {
+        question: '¿Cuál es la diferencia entre un chatbot y un agente de IA?',
+        answer:
+          'El chatbot sigue un guion fijo de botones y se traba cuando la conversación sale del guion. El agente de IA entiende texto y audio libres, consulta tus datos y ejecuta la acción: responde, califica, agenda y registra en el CRM.',
+      },
+      {
+        question: '¿Cuánto tarda la implementación?',
+        answer:
+          'Hasta 30 días del diagnóstico al go-live: configuración, entrenamiento con tu contenido y pruebas acompañadas antes de liberar.',
+      },
     ],
   },
+}
+
+/** Itens do FAQ por idioma, usados pelo pré-render para o JSON-LD FAQPage. */
+// eslint-disable-next-line react-refresh/only-export-components -- consumido só pelo entry-server no build
+export function getArkaiFaqItems(locale: Locale): ArkaiFaqItem[] {
+  return copy[locale].faqItems
 }
 
 function localeFor(language: string): Locale {
@@ -487,7 +565,7 @@ export function ArkaiCases() {
           <p className="arkai-cases__segment">{text.companies[activeIndex].segment}</p>
           <p className="arkai-cases__relationship">{text.companies[activeIndex].relationship}</p>
         </div>
-        <p className="arkai-cases__note">{text.imageNote}</p>
+        {text.imageNote && <p className="arkai-cases__note">{text.imageNote}</p>}
       </div>
     </section>
   )
