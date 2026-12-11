@@ -4,7 +4,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo). Este arquivo é um resumo operacio
 
 ## Onde estamos
 
-## Assunto em andamento: SEO fase 1 (diagnóstico de 09/12)
+## Assunto concluído em 11/12/2026: SEO fase 1 (diagnóstico de 09/12)
 
 - Pedido em 09/12/2026: o usuário trouxe o documento "Site Arkai: oferta + SEO — diagnóstico e plano" (09/12). Este branch `seo-fase-1` executa os itens da "semana 1" que não dependem de decisão do dono.
 - Fatos verificados antes de editar: `$997` e `socialClients` nos locales eram **código morto** (a página renderiza `ArkaiFAQ`/`ArkaiCases`, sem $997); a única presença da ClickParts no ar era o carrossel de cases.
@@ -21,6 +21,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo). Este arquivo é um resumo operacio
 - Revisão externa de 09/12 aplicada: `audiences.subtitle` agora traz o público novo (o "R$ 300 mil a 1 milhão" tinha sobrado ali; o hero da /agencia voltou ao texto original), badge da oferta virou "Agentes de IA para empresas" (3 idiomas), /agencia perdeu a âncora de salário mínimo e os 3 planos "Sob consulta" viraram a oferta única (implantação R$ 2.500 + R$ 2.500/mês, card único em destaque), e a Offer "Mensalidade" do JSON-LD ganhou UnitPriceSpecification com unitCode MON.
 - Política de privacidade completada para campanhas (11/12, pedido do usuário): seção "Medição e anúncios (Meta e Google)" descrevendo Pixel/GTM/GA4/conversões do Ads, eventos enviados, remarketing, cookies (_fbp, _ga), transferência internacional e revogação pelo botão de preferência; campos de rascunho preenchidos com o fluxo real (CNPJ, Vercel, infra própria, retenção, direitos LGPD); aviso amarelo de rascunho e noindex removidos (páginas legais indexáveis, com "Última atualização"). A revisão jurídica formal segue pendente do usuário; o comportamento de consentimento NÃO foi alterado.
 - Avisos: o formulário de diagnóstico NÃO foi alterado (item 8 do briefing fica para a fase 2, para não arriscar o fluxo GTM/webhook validado); o teste local de /en serve o arquivo via /en/index.html (o vite preview não resolve diretório, a Vercel resolve e há rewrite explícito de garantia). Branch aguardando aprovação do dono para merge.
+- CONCLUSÃO (11/12): merge bb3843d na main, deploy de produção confirmado (success). Provas colhidas por HTTP na produção: título com palavra-chave em /, /en e /es com lang e title próprios, H1 e FAQ presentes no HTML sem JavaScript, FAQPage no JSON-LD, URL inventada respondendo 404, seção de campanhas da política no ar. Também nesta leva: seção de termos de busca na home guiada por volume real do Keyword Planner (chatbot whatsapp ~15 mil/mês, crm whatsapp ~4 mil, automação whatsapp ~3,5 mil; agendamento automático caiu por ter 40/mês) e remoção do componente morto Agents (último 14 agentes do repositório). Pendências que seguem com o dono: Search Console + Perfil da Empresa + Bing (docs/seo-e-marca.md), autorizações por escrito dos 4 clientes, revisão jurídica formal da política. Próxima fase sugerida (30 dias do diagnóstico): páginas dedicadas por termo (chatbot whatsapp, crm whatsapp, automação whatsapp) e filtro de porte no formulário.
 - Branches relacionados: `reescrita-briefing` (institucional + /vagas de 23/09, não mergeado — textos reaproveitáveis), `backup/cases-faq-og`.
 
 ## Assunto em andamento: Google Tag Manager e Google Ads
