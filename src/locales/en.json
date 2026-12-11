@@ -80,6 +80,20 @@
       "ctaSecondary": "How it works",
       "seoLine": "AI agents for automatic customer service on WhatsApp: lead qualification, follow-up and CRM logging, 24 hours a day."
     },
+    "buscas": {
+      "eyebrow": "What we implement",
+      "title": "AI agent for WhatsApp: customer service, pre-sales and follow-up",
+      "subtitle": "If that is what you searched for, it is exactly what the six agents take over in your operation:",
+      "items": [
+        {"t": "Automatic WhatsApp customer service with AI", "d": "Replies in seconds for every customer, day and night, on the number your company already uses."},
+        {"t": "Lead qualification with AI", "d": "The agent tells buyers from browsers and hands your salesperson a qualified contact."},
+        {"t": "Automatic sales follow-up", "d": "Stalled quotes and cold leads get a reply at the right time, until the conversation turns into an answer."},
+        {"t": "Automatic scheduling of meetings and visits", "d": "The agent proposes a time, confirms and logs it, with no endless message exchange."},
+        {"t": "WhatsApp to CRM integration", "d": "Every conversation becomes a record with stage and history, with nobody typing."},
+        {"t": "Business process automation with AI", "d": "Internal routines that steal your team's time start running on their own, connected to the tools you already use."}
+      ],
+      "nichos": "Already running in solar energy, car dealerships, hospitality and building maintenance. We also serve real estate, clinics, auto parts and other segments with a sales team."
+    },
     "problem": {
       "eyebrow": "The real problem",
       "title": "You pay for the click. You only profit when it converts.",

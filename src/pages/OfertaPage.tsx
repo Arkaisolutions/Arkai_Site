@@ -15,6 +15,7 @@ import { setSeo } from '../lib/seo'
 
 interface Stat      { v: string; l: string }
 interface BreakItem { v: string; l: string }
+interface BuscaItem { t: string; d: string }
 interface TeamRole  { icon: string; name: string; role: string; replaces: string }
 
 const agentArt = [
@@ -206,6 +207,37 @@ export default function OfertaPage() {
               title={t('oferta.team.eyebrow')}
               secondaryLabel={t('oferta.team.replaceLabel')}
             />
+          </div>
+        </section>
+
+        {/* ============ TERMOS QUE O EMPRESÁRIO BUSCA (H3 visíveis p/ Google) ============ */}
+        <section id="solucoes" className="relative py-20">
+          <div className="container-content">
+            <Reveal className="mx-auto max-w-3xl text-center">
+              <span className="eyebrow">{t('oferta.buscas.eyebrow')}</span>
+              <h2 className="section-title mt-5">{t('oferta.buscas.title')}</h2>
+              <p className="mt-4 leading-relaxed text-muted">{t('oferta.buscas.subtitle')}</p>
+            </Reveal>
+
+            <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {(t('oferta.buscas.items', { returnObjects: true }) as BuscaItem[]).map((item, i) => (
+                <Reveal key={item.t} delay={i * 60}>
+                  <article className="h-full rounded-2xl border border-line bg-surface p-6 transition-all duration-300 hover:border-accent/50">
+                    <h3 className="flex items-start gap-2.5 text-base font-bold leading-snug">
+                      <IconCheck width={17} height={17} className="mt-1 shrink-0 text-accent-2" />
+                      {item.t}
+                    </h3>
+                    <p className="mt-2.5 text-sm leading-relaxed text-muted">{item.d}</p>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+
+            <Reveal delay={360}>
+              <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-muted">
+                {t('oferta.buscas.nichos')}
+              </p>
+            </Reveal>
           </div>
         </section>
 

@@ -80,6 +80,20 @@
       "ctaSecondary": "Como funciona?",
       "seoLine": "Agentes de IA para atendimento automático no WhatsApp: qualificação de leads, follow-up e registro no CRM, 24 horas por dia."
     },
+    "buscas": {
+      "eyebrow": "O que implantamos",
+      "title": "Agente de IA para WhatsApp: atendimento, pré-vendas e follow-up",
+      "subtitle": "Se foi isso que você procurou no Google, é exatamente isso que os seis agentes assumem na sua operação:",
+      "items": [
+        {"t": "Atendimento automático no WhatsApp com IA", "d": "Resposta em segundos para cada cliente, de dia e de madrugada, no número que sua empresa já usa."},
+        {"t": "Qualificação de leads com IA", "d": "O agente separa quem está pronto para comprar de quem está só olhando e entrega o contato qualificado para o seu vendedor."},
+        {"t": "Follow-up automático de vendas", "d": "Orçamento parado e lead que esfriou recebem retorno na hora certa, até a conversa virar resposta."},
+        {"t": "Agendamento automático de reuniões e visitas", "d": "O agente propõe horário, confirma e registra, sem troca infinita de mensagens."},
+        {"t": "Integração do WhatsApp com o CRM", "d": "Cada conversa vira registro com etapa e histórico, sem ninguém precisar digitar."},
+        {"t": "Automação de processos com IA para empresas", "d": "Rotinas internas que roubam tempo da equipe passam a rodar sozinhas, conectadas às ferramentas que você já usa."}
+      ],
+      "nichos": "Já rodando em energia solar, agência de carros, hotelaria e manutenção predial. Atendemos também imobiliárias, clínicas, autopeças e outros segmentos com equipe comercial."
+    },
     "problem": {
       "eyebrow": "O problema real",
       "title": "Você paga o clique. Mas só fatura se converter.",
