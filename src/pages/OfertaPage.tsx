@@ -96,8 +96,11 @@ export default function OfertaPage() {
             </Reveal>
             <Reveal delay={80}>
               <div className="arkai-hero-headlines mx-auto mt-6" aria-live="off">
-                {[heroLines, alternateHeroLines].map((lines, slide) => (
-                  <h1
+                {[heroLines, alternateHeroLines].map((lines, slide) => {
+                  // Só o primeiro slide é H1: dois H1 na página atrapalham o Google.
+                  const HeadTag = slide === 0 ? 'h1' : 'div'
+                  return (
+                  <HeadTag
                     key={slide}
                     aria-hidden={heroSlide !== slide}
                     className={`arkai-hero-headline mx-auto max-w-full text-center text-[clamp(2rem,6vw,3.75rem)] font-black leading-[1.08] tracking-tight max-[365px]:text-[1.7rem]${heroSlide === slide ? ' arkai-hero-headline--active' : ''}`}
@@ -118,8 +121,9 @@ export default function OfertaPage() {
                         ))}
                       </span>
                     )}
-                  </h1>
-                ))}
+                  </HeadTag>
+                  )
+                })}
               </div>
             </Reveal>
             <Reveal delay={160}>
