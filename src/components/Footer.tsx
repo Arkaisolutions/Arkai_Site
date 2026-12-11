@@ -89,6 +89,14 @@ export default function Footer() {
             © {year} Arkai Solutions
             {config.cnpj ? ` · CNPJ ${config.cnpj}` : ''}. {t('footer.rights')}
           </span>
+          <span className="flex items-center gap-4">
+            <a href="/privacidade" className="transition-colors hover:text-ink">
+              {t('footer.privacy')}
+            </a>
+            <a href="/termos" className="transition-colors hover:text-ink">
+              {t('footer.terms')}
+            </a>
+          </span>
           <span>{t('footer.built')}</span>
         </div>
       </div>
