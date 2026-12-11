@@ -83,14 +83,14 @@
     "buscas": {
       "eyebrow": "What we implement",
       "title": "AI agent for WhatsApp: customer service, pre-sales and follow-up",
-      "subtitle": "If that is what you searched for, it is exactly what the six agents take over in your operation:",
+      "subtitle": "Artificial intelligence for sales and customer service, applied to what your company uses every day. If that is what you searched for, it is what we implement:",
       "items": [
-        {"t": "Automatic WhatsApp customer service with AI", "d": "Replies in seconds for every customer, day and night, on the number your company already uses."},
-        {"t": "Lead qualification with AI", "d": "The agent tells buyers from browsers and hands your salesperson a qualified contact."},
-        {"t": "Automatic sales follow-up", "d": "Stalled quotes and cold leads get a reply at the right time, until the conversation turns into an answer."},
-        {"t": "Automatic scheduling of meetings and visits", "d": "The agent proposes a time, confirms and logs it, with no endless message exchange."},
-        {"t": "WhatsApp to CRM integration", "d": "Every conversation becomes a record with stage and history, with nobody typing."},
-        {"t": "Business process automation with AI", "d": "Internal routines that steal your team's time start running on their own, connected to the tools you already use."}
+        {"t": "WhatsApp chatbot with real AI", "d": "If you are looking for a WhatsApp chatbot, the Arkai agent is the version that understands free text and voice notes, replies like a person and takes action, without getting stuck in buttons."},
+        {"t": "WhatsApp automation for businesses", "d": "Messages, routines and replies on WhatsApp Business running on their own, on the number your customers already know."},
+        {"t": "CRM integrated with WhatsApp", "d": "Every conversation becomes a CRM record with stage and history, with nobody typing. Works with the system you already use."},
+        {"t": "AI agent for WhatsApp", "d": "An agent trained on your content that serves, qualifies, books meetings and visits and hands the hot customer to your salesperson."},
+        {"t": "Automatic sales follow-up", "d": "Stalled quotes and cold leads get the right message at the right time, including winning back inactive customers."},
+        {"t": "Automatic WhatsApp customer service, 24 hours", "d": "A virtual agent that replies in seconds, day and night, and never leaves a customer without an answer."}
       ],
       "nichos": "Already running in solar energy, car dealerships, hospitality and building maintenance. We also serve real estate, clinics, auto parts and other segments with a sales team."
     },

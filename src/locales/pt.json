@@ -83,14 +83,14 @@
     "buscas": {
       "eyebrow": "O que implantamos",
       "title": "Agente de IA para WhatsApp: atendimento, pré-vendas e follow-up",
-      "subtitle": "Se foi isso que você procurou no Google, é exatamente isso que os seis agentes assumem na sua operação:",
+      "subtitle": "Inteligência artificial para vendas e atendimento ao cliente, aplicada no que sua empresa usa todos os dias. Se foi isso que você procurou no Google, é isso que implantamos:",
       "items": [
-        {"t": "Atendimento automático no WhatsApp com IA", "d": "Resposta em segundos para cada cliente, de dia e de madrugada, no número que sua empresa já usa."},
-        {"t": "Qualificação de leads com IA", "d": "O agente separa quem está pronto para comprar de quem está só olhando e entrega o contato qualificado para o seu vendedor."},
-        {"t": "Follow-up automático de vendas", "d": "Orçamento parado e lead que esfriou recebem retorno na hora certa, até a conversa virar resposta."},
-        {"t": "Agendamento automático de reuniões e visitas", "d": "O agente propõe horário, confirma e registra, sem troca infinita de mensagens."},
-        {"t": "Integração do WhatsApp com o CRM", "d": "Cada conversa vira registro com etapa e histórico, sem ninguém precisar digitar."},
-        {"t": "Automação de processos com IA para empresas", "d": "Rotinas internas que roubam tempo da equipe passam a rodar sozinhas, conectadas às ferramentas que você já usa."}
+        {"t": "Chatbot para WhatsApp com IA de verdade", "d": "Se você procura um chatbot para WhatsApp, o agente da Arkai é a versão que entende texto e áudio livres, responde como gente e executa a ação, sem travar em botões."},
+        {"t": "Automação de WhatsApp para empresas", "d": "Mensagens, rotinas e respostas do WhatsApp Business rodando sozinhas, no número que seus clientes já conhecem."},
+        {"t": "CRM integrado com WhatsApp", "d": "Cada conversa vira registro no CRM com etapa e histórico, sem ninguém digitar. Funciona com o sistema que você já usa."},
+        {"t": "Agente de IA para WhatsApp", "d": "Um agente treinado com seu conteúdo que atende, qualifica, agenda reuniões e visitas e entrega o cliente quente pro seu vendedor."},
+        {"t": "Follow-up de vendas automático", "d": "Orçamento parado e lead que esfriou recebem a mensagem certa na hora certa, inclusive para recuperar clientes inativos."},
+        {"t": "Atendimento automático no WhatsApp, 24 horas", "d": "Um atendente virtual que responde em segundos, de dia e de madrugada, e não deixa cliente sem resposta."}
       ],
       "nichos": "Já rodando em energia solar, agência de carros, hotelaria e manutenção predial. Atendemos também imobiliárias, clínicas, autopeças e outros segmentos com equipe comercial."
     },
