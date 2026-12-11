@@ -5,6 +5,8 @@ import './ArkaiProofFaq.css'
 interface Company {
   name: string
   image: string
+  width: number
+  height: number
   mediaVariant?: 'hotel' | 'solar' | 'principal'
 }
 
@@ -45,22 +47,30 @@ export interface ArkaiFaqItem {
 const companies: Company[] = [
   {
     name: 'Futuro Solar',
-    image: '/assets/clientes/futuro-solar-marca-2026-09-25.png',
+    image: '/assets/clientes/futuro-solar-marca-2026-09-25.webp',
+    width: 900,
+    height: 900,
     mediaVariant: 'solar',
   },
   {
     name: 'Principal Automóveis',
     image: '/assets/clientes/principal-automoveis-captura.png',
+    width: 364,
+    height: 122,
     mediaVariant: 'principal',
   },
   {
     name: 'Hotel Palace',
     image: '/assets/clientes/hotel-palace-captura.png',
+    width: 525,
+    height: 532,
     mediaVariant: 'hotel',
   },
   {
     name: 'FPVieira',
-    image: '/assets/clientes/fpvieira-marca.png',
+    image: '/assets/clientes/fpvieira-marca.webp',
+    width: 900,
+    height: 675,
   },
 ]
 
@@ -551,7 +561,15 @@ export function ArkaiCases() {
                   aria-current={position === 'active' ? 'true' : undefined}
                 >
                   <div className={`arkai-cases__media${company.mediaVariant ? ` arkai-cases__media--${company.mediaVariant}` : ''}`}>
-                    <img src={company.image} alt={meta.imageAlt} loading="eager" decoding="async" draggable={false} />
+                    <img
+                      src={company.image}
+                      alt={meta.imageAlt}
+                      width={company.width}
+                      height={company.height}
+                      loading={index === 0 ? 'eager' : 'lazy'}
+                      decoding="async"
+                      draggable={false}
+                    />
                   </div>
                 </article>
               )

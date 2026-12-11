@@ -1,5 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-
+/* Fonte carregada via <link> no index.html (preconnect + stylesheet):
+   @import dentro do CSS criava corrente bloqueante de renderização. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
