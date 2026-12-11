@@ -518,40 +518,6 @@
     "title": "Enterprise-grade tools, agency speed",
     "subtitle": "We build on the same technology powering the world's best AI products."
   },
-  "agents": {
-    "eyebrow": "Your AI team",
-    "title1": "14 agents.",
-    "title2": "24/7. No vacation.",
-    "subtitle": "A full sales and operations team, assembled with agents that already run in production.",
-    "guaranteeBadge": "✓ Full implementation in up to 30 days · Monthly support included",
-    "wa": {
-      "label": "WhatsApp · Front-line agents",
-      "sub": "Receive, qualify and close, connected to your CRM via Evolution API + n8n.",
-      "items": [
-        { "n": "01", "icon": "agent",    "name": "Paid-Traffic Qualifier", "role": "Receives the ad lead, identifies the profile, recommends the right plan and logs in CRM in under 30 seconds, no human." },
-        { "n": "02", "icon": "spark",    "name": "Audio-First Agent",      "role": "Customer describes the part by voice: bot transcribes and understands (Whisper)." },
-        { "n": "03", "icon": "saas",     "name": "Photo Recognition",      "role": "Customer sends a photo of the part: bot identifies and suggests similar items." },
-        { "n": "04", "icon": "workflow", "name": "Broadcast & Remarketing","role": "Re-warms cold base in parallel across multiple numbers, segmented by behavior." },
-        { "n": "05", "icon": "support",  "name": "Smart Hand-off",         "role": "Transfers to a human only when needed: discount, negotiation, complaint." },
-        { "n": "06", "icon": "check",    "name": "Autopilot CRM",          "role": "Moves the lead between pipeline stages on its own, zero typing." }
-      ]
-    },
-    "ops": {
-      "label": "Back-office · Skills that run themselves",
-      "sub": "Operational intelligence: alerts, reports and reactive decisions, on autopilot.",
-      "items": [
-        { "n": "07", "icon": "data",     "name": "Ads Intelligence",       "role": "Watches Google + Meta + GA4 and alerts when CPL or ROAS goes off track." },
-        { "n": "08", "icon": "finance",  "name": "CRM Sales Ops",          "role": "Daily sales report + instant alert for hot leads." },
-        { "n": "09", "icon": "traffic",  "name": "Marketing Ops",          "role": "Multi-channel re-engagement of cold leads." },
-        { "n": "10", "icon": "calendar", "name": "Infra Monitoring",       "role": "Servers monitored 24/7 with Telegram alerts on any anomaly." },
-        { "n": "11", "icon": "docs",     "name": "Competitive Intel",      "role": "Tracks competitor pricing, positioning and offers." },
-        { "n": "12", "icon": "support",  "name": "Content Ops",            "role": "Generates branded content across channels." },
-        { "n": "13", "icon": "spark",    "name": "Brilliant Minds",        "role": "Panel of 5 AI experts for strategic decision support." },
-        { "n": "14", "icon": "agent",    "name": "Sales Engine",           "role": "SPIN methodology to close plans and B2B field sales." }
-      ]
-    },
-    "ctaButton": "I want my AI team"
-  },
   "pricing": {
     "eyebrow": "Investment",
     "title": "Clear investment, no surprises.",

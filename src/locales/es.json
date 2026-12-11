@@ -518,40 +518,6 @@
     "title": "Herramientas enterprise, velocidad de agencia",
     "subtitle": "Construimos sobre la misma tecnología que mueve los mejores productos de IA del mundo."
   },
-  "agents": {
-    "eyebrow": "Tu equipo IA",
-    "title1": "14 agentes.",
-    "title2": "24/7. Sin vacaciones.",
-    "subtitle": "Una operación completa de ventas y atención, armada con agentes que ya corren en producción.",
-    "guaranteeBadge": "✓ Implementación completa en hasta 30 días · Soporte mensual incluido",
-    "wa": {
-      "label": "WhatsApp · Agentes de primera línea",
-      "sub": "Reciben, califican y cierran, conectados a tu CRM vía Evolution API + n8n.",
-      "items": [
-        { "n": "01", "icon": "agent",    "name": "Calificador de Tráfico",   "role": "Recibe el lead del anuncio, identifica el perfil, recomienda el plan y registra en CRM en menos de 30s, sin humano." },
-        { "n": "02", "icon": "spark",    "name": "Agente Audio-First",       "role": "El cliente describe la pieza hablando: el bot transcribe y entiende (Whisper)." },
-        { "n": "03", "icon": "saas",     "name": "Reconocimiento por Foto",  "role": "El cliente manda foto de la pieza: el bot la identifica y sugiere similares." },
-        { "n": "04", "icon": "workflow", "name": "Disparos & Remarketing",   "role": "Reactiva la base fría en varios números en paralelo, segmentado por comportamiento." },
-        { "n": "05", "icon": "support",  "name": "Handoff Inteligente",      "role": "Transfiere al humano solo cuando es necesario: descuento, negociación, queja." },
-        { "n": "06", "icon": "check",    "name": "CRM Automático",           "role": "Mueve el lead entre etapas del embudo solo, cero tipeo." }
-      ]
-    },
-    "ops": {
-      "label": "Back-office · Skills que se cuidan solas",
-      "sub": "Inteligencia operacional: alertas, reportes y decisiones reactivas, en piloto automático.",
-      "items": [
-        { "n": "07", "icon": "data",     "name": "Ads Intelligence",         "role": "Vigila Google + Meta + GA4 y alerta cuando el CPL o ROAS se desvía." },
-        { "n": "08", "icon": "finance",  "name": "CRM Sales Ops",            "role": "Reporte diario de ventas + alerta instantánea de lead caliente." },
-        { "n": "09", "icon": "traffic",  "name": "Marketing Ops",            "role": "Reactivación multicanal de leads fríos." },
-        { "n": "10", "icon": "calendar", "name": "Infra Monitoring",         "role": "Servidor monitoreado 24/7 con alerta por Telegram ante cualquier anomalía." },
-        { "n": "11", "icon": "docs",     "name": "Competitive Intel",        "role": "Vigila precios, posicionamiento y ofertas de la competencia." },
-        { "n": "12", "icon": "support",  "name": "Content Ops",              "role": "Genera contenido para tus canales con tu identidad." },
-        { "n": "13", "icon": "spark",    "name": "Brilliant Minds",          "role": "Panel de 5 expertos IA para soporte estratégico de decisiones." },
-        { "n": "14", "icon": "agent",    "name": "Sales Engine",             "role": "Metodología SPIN para cerrar planes y ventas B2B presenciales." }
-      ]
-    },
-    "ctaButton": "Quiero mi equipo IA"
-  },
   "pricing": {
     "eyebrow": "Inversión",
     "title": "Inversión clara, sin sorpresas.",
