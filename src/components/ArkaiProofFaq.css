@@ -414,7 +414,18 @@
 }
 .arkai-cases__list strong { color: rgb(var(--ink)); }
 
-.arkai-cases__own { margin: 3rem auto 0; max-width: 46rem; text-align: center; }
-.arkai-cases__own h3 { font-size: 1.1rem; font-weight: 800; color: rgb(var(--ink)); }
-.arkai-cases__own > p { margin-top: 0.4rem; font-size: 0.85rem; color: rgb(var(--muted)); }
-.arkai-cases__own .arkai-cases__list { margin-top: 1rem; }
+
+.arkai-cases__wordmark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-align: center;
+  color: rgb(var(--ink));
+  background: linear-gradient(145deg, rgb(var(--surface-2)), rgb(var(--surface)));
+}

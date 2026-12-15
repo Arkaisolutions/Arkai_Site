@@ -4,9 +4,10 @@ import './ArkaiProofFaq.css'
 
 interface Company {
   name: string
-  image: string
-  width: number
-  height: number
+  /** Sem imagem, o cartão mostra o nome em texto (marca ainda sem logo no site). */
+  image?: string
+  width?: number
+  height?: number
   mediaVariant?: 'hotel' | 'solar' | 'principal'
 }
 
@@ -22,9 +23,6 @@ interface SectionCopy {
   casesEyebrow: string
   casesTitle: string
   casesDescription: string
-  ownTitle: string
-  ownDescription: string
-  ownOperations: { name: string; segment: string; what: string }[]
   carouselLabel: string
   carouselRole: string
   slideRole: string
@@ -81,21 +79,17 @@ const companies: Company[] = [
     width: 500,
     height: 357,
   },
+  { name: 'Hostel do Matuto' },
+  { name: 'Casaê Temporada' },
+  { name: 'CM Fretes' },
 ]
 
 const copy: Record<Locale, SectionCopy> = {
   pt: {
     casesEyebrow: 'Projetos e relações reais',
     casesTitle: 'Empresas e operações com projetos Arkai',
-    ownTitle: 'Operações próprias: onde a Arkai testa primeiro',
-    ownDescription: 'Negócios dos sócios da Arkai que rodam com os nossos agentes antes de levarmos a solução aos clientes.',
-    ownOperations: [
-      { name: 'Casaê Temporada', segment: 'Aluguel de temporada', what: 'Agente de IA que atende hóspedes no WhatsApp, consulta datas livres e vende hospedagem, além de ofertas enviadas com áudio' },
-      { name: 'Hostel do Matuto', segment: 'Hospedagem', what: 'Agente de IA que atende hóspedes e faz reservas pelo WhatsApp' },
-      { name: 'CM Fretes', segment: 'Fretes', what: 'WhatsApp integrado e atendimento organizado a partir da análise das conversas, para responder orçamento mais rápido' },
-    ],
     casesDescription:
-      'Estas empresas já receberam serviços com agentes de IA da Arkai. Projetos e resultados específicos são apresentados somente quando aprovados para divulgação.',
+      'Estas empresas já receberam serviços com agentes de IA da Arkai. Inclui operações próprias dos sócios, onde a Arkai testa primeiro. Projetos e resultados específicos são apresentados somente quando aprovados para divulgação.',
     carouselLabel: 'Empresas e operações com projetos Arkai',
     carouselRole: 'carrossel',
     slideRole: 'slide',
@@ -134,6 +128,21 @@ const copy: Record<Locale, SectionCopy> = {
         segment: 'Autopeças',
         relationship: 'Agentes de IA no atendimento e na qualificação pelo WhatsApp',
         imageAlt: 'Marca ClickParts Brasil',
+      },
+      {
+        segment: 'Hospedagem · operação própria',
+        relationship: 'Agente de IA que atende hóspedes e faz reservas pelo WhatsApp',
+        imageAlt: '',
+      },
+      {
+        segment: 'Aluguel de temporada · operação própria',
+        relationship: 'Agente de IA que atende, consulta datas livres e vende hospedagem pelo WhatsApp',
+        imageAlt: '',
+      },
+      {
+        segment: 'Fretes · operação própria',
+        relationship: 'WhatsApp integrado e atendimento reorganizado para responder orçamentos mais rápido',
+        imageAlt: '',
       },
     ],
     faqItems: [
@@ -207,15 +216,8 @@ const copy: Record<Locale, SectionCopy> = {
   en: {
     casesEyebrow: 'Real projects and relationships',
     casesTitle: 'Companies and operations connected to Arkai projects',
-    ownTitle: 'Own operations: where Arkai tests first',
-    ownDescription: 'Businesses owned by Arkai partners that run on our agents before we bring the solution to clients.',
-    ownOperations: [
-      { name: 'Casaê Temporada', segment: 'Vacation rentals', what: 'AI agent that serves guests on WhatsApp, checks open dates and sells stays, plus offers sent with audio' },
-      { name: 'Hostel do Matuto', segment: 'Hospitality', what: 'AI agent that serves guests and takes bookings on WhatsApp' },
-      { name: 'CM Fretes', segment: 'Freight', what: 'Integrated WhatsApp and customer service reorganized from a conversation analysis, to answer quotes faster' },
-    ],
     casesDescription:
-      'These companies have received Arkai AI agent services. Specific projects and results are shared only when approved for publication.',
+      'These companies have received Arkai AI agent services. Includes operations owned by the partners, where Arkai tests first. Specific projects and results are shared only when approved for publication.',
     carouselLabel: 'Companies and operations connected to Arkai projects',
     carouselRole: 'carousel',
     slideRole: 'slide',
@@ -254,6 +256,21 @@ const copy: Record<Locale, SectionCopy> = {
         segment: 'Auto parts',
         relationship: 'AI agents for customer service and lead qualification on WhatsApp',
         imageAlt: 'ClickParts Brasil brand',
+      },
+      {
+        segment: 'Hospitality · own operation',
+        relationship: 'AI agent that serves guests and takes bookings on WhatsApp',
+        imageAlt: '',
+      },
+      {
+        segment: 'Vacation rentals · own operation',
+        relationship: 'AI agent that serves guests, checks open dates and sells stays on WhatsApp',
+        imageAlt: '',
+      },
+      {
+        segment: 'Freight · own operation',
+        relationship: 'Integrated WhatsApp and reorganized service to answer quotes faster',
+        imageAlt: '',
       },
     ],
     faqItems: [
@@ -327,15 +344,8 @@ const copy: Record<Locale, SectionCopy> = {
   es: {
     casesEyebrow: 'Proyectos y relaciones reales',
     casesTitle: 'Empresas y operaciones vinculadas a proyectos Arkai',
-    ownTitle: 'Operaciones propias: donde Arkai prueba primero',
-    ownDescription: 'Negocios de los socios de Arkai que funcionan con nuestros agentes antes de llevar la solución a los clientes.',
-    ownOperations: [
-      { name: 'Casaê Temporada', segment: 'Alquiler de temporada', what: 'Agente de IA que atiende a huéspedes por WhatsApp, consulta fechas libres y vende estadías, además de ofertas enviadas con audio' },
-      { name: 'Hostel do Matuto', segment: 'Hospedaje', what: 'Agente de IA que atiende a huéspedes y hace reservas por WhatsApp' },
-      { name: 'CM Fretes', segment: 'Fletes', what: 'WhatsApp integrado y atención organizada a partir del análisis de las conversaciones, para responder presupuestos más rápido' },
-    ],
     casesDescription:
-      'Estas empresas ya recibieron servicios con agentes de IA de Arkai. Los proyectos y resultados específicos se comparten solo cuando se aprueba su publicación.',
+      'Estas empresas ya recibieron servicios con agentes de IA de Arkai. Incluye operaciones propias de los socios, donde Arkai prueba primero. Los proyectos y resultados específicos se comparten solo cuando se aprueba su publicación.',
     carouselLabel: 'Empresas y operaciones vinculadas a proyectos Arkai',
     carouselRole: 'carrusel',
     slideRole: 'diapositiva',
@@ -374,6 +384,21 @@ const copy: Record<Locale, SectionCopy> = {
         segment: 'Autopartes',
         relationship: 'Agentes de IA en la atención y calificación por WhatsApp',
         imageAlt: 'Marca ClickParts Brasil',
+      },
+      {
+        segment: 'Hospedaje · operación propia',
+        relationship: 'Agente de IA que atiende a huéspedes y hace reservas por WhatsApp',
+        imageAlt: '',
+      },
+      {
+        segment: 'Alquiler de temporada · operación propia',
+        relationship: 'Agente de IA que atiende, consulta fechas libres y vende estadías por WhatsApp',
+        imageAlt: '',
+      },
+      {
+        segment: 'Fletes · operación propia',
+        relationship: 'WhatsApp integrado y atención reorganizada para responder presupuestos más rápido',
+        imageAlt: '',
       },
     ],
     faqItems: [
@@ -606,15 +631,19 @@ export function ArkaiCases() {
                   aria-current={position === 'active' ? 'true' : undefined}
                 >
                   <div className={`arkai-cases__media${company.mediaVariant ? ` arkai-cases__media--${company.mediaVariant}` : ''}`}>
-                    <img
-                      src={company.image}
-                      alt={meta.imageAlt}
-                      width={company.width}
-                      height={company.height}
-                      loading={index === 0 ? 'eager' : 'lazy'}
-                      decoding="async"
-                      draggable={false}
-                    />
+                    {company.image ? (
+                      <img
+                        src={company.image}
+                        alt={meta.imageAlt}
+                        width={company.width}
+                        height={company.height}
+                        loading={index === 0 ? 'eager' : 'lazy'}
+                        decoding="async"
+                        draggable={false}
+                      />
+                    ) : (
+                      <span className="arkai-cases__wordmark" aria-hidden="true">{company.name}</span>
+                    )}
                   </div>
                 </article>
               )
@@ -635,17 +664,6 @@ export function ArkaiCases() {
             </li>
           ))}
         </ul>
-        <div className="arkai-cases__own">
-          <h3>{text.ownTitle}</h3>
-          <p>{text.ownDescription}</p>
-          <ul className="arkai-cases__list">
-            {text.ownOperations.map((op) => (
-              <li key={op.name}>
-                <strong>{op.name}</strong> · {op.segment} · {op.what}
-              </li>
-            ))}
-          </ul>
-        </div>
         {text.imageNote && <p className="arkai-cases__note">{text.imageNote}</p>}
       </div>
     </section>
