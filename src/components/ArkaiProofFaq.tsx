@@ -72,6 +72,12 @@ const companies: Company[] = [
     width: 900,
     height: 675,
   },
+  {
+    name: 'ClickParts Brasil',
+    image: '/assets/clientes/clickparts-captura.png',
+    width: 500,
+    height: 357,
+  },
 ]
 
 const copy: Record<Locale, SectionCopy> = {
@@ -113,6 +119,11 @@ const copy: Record<Locale, SectionCopy> = {
         segment: 'Manutenção predial',
         relationship: 'Agentes de IA na operação de ordens de serviço',
         imageAlt: 'Marca FPVieira sobre fundo escuro',
+      },
+      {
+        segment: 'Autopeças',
+        relationship: 'Agentes de IA no atendimento e na qualificação pelo WhatsApp',
+        imageAlt: 'Marca ClickParts Brasil',
       },
     ],
     faqItems: [
@@ -222,6 +233,11 @@ const copy: Record<Locale, SectionCopy> = {
         relationship: 'AI agents in the service-order operation',
         imageAlt: 'FPVieira brand on a dark background',
       },
+      {
+        segment: 'Auto parts',
+        relationship: 'AI agents for customer service and lead qualification on WhatsApp',
+        imageAlt: 'ClickParts Brasil brand',
+      },
     ],
     faqItems: [
       {
@@ -329,6 +345,11 @@ const copy: Record<Locale, SectionCopy> = {
         segment: 'Mantenimiento de edificios',
         relationship: 'Agentes de IA en la operación de órdenes de servicio',
         imageAlt: 'Marca FPVieira sobre fondo oscuro',
+      },
+      {
+        segment: 'Autopartes',
+        relationship: 'Agentes de IA en la atención y calificación por WhatsApp',
+        imageAlt: 'Marca ClickParts Brasil',
       },
     ],
     faqItems: [

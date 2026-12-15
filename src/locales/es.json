@@ -75,10 +75,10 @@
       "titleLines": ["Contratarías", "a 6 profesionales.", "Contrata 1 sistema,", "por el precio de 1 empleado."],
       "alternateTitleLines": ["No eres tú quien", "se adapta al sistema.", "Es el sistema el que", "se adapta a ti."],
       "alternateMobileTitleLines": ["No eres tú", "quien se adapta", "al sistema.", "Es el sistema", "el que se adapta", "a ti."],
-      "subtitle": "Una operación completa de ventas y atención, armada con agentes que ya corren en producción. Trabajan 24/7, sin vacaciones, sin cargas, sin faltas.",
+      "subtitle": "Agentes de IA a medida para todas las áreas de su empresa: atención, ventas, secretaría, compras, finanzas, RR. HH. y operación. Trabajan 24/7, sin vacaciones, sin aguinaldo, sin faltas.",
       "ctaPrimary": "Quiero mi diagnóstico",
       "ctaSecondary": "¿Cómo funciona?",
-      "seoLine": "Agentes de IA para atención automática en WhatsApp: calificación de leads, seguimiento y registro en el CRM, 24 horas al día."
+      "seoLine": "Escuchamos los problemas de cada área y automatizamos el trabajo repetitivo con las herramientas que su equipo ya usa, para que el equipo rinda más."
     },
     "buscas": {
       "eyebrow": "Qué implementamos",
@@ -92,7 +92,7 @@
         {"t": "Seguimiento de ventas automático", "d": "El presupuesto parado y el lead frío reciben el mensaje justo en el momento justo, incluso para recuperar clientes inactivos."},
         {"t": "Atención automática en WhatsApp, 24 horas", "d": "Un asistente virtual que responde en segundos, de día y de madrugada, y no deja clientes sin respuesta."}
       ],
-      "nichos": "Ya funcionando en energía solar, agencias de autos, hotelería y mantenimiento de edificios. También atendemos inmobiliarias, clínicas, autopartes y otros segmentos con equipo comercial."
+      "nichos": "Ya realizado en energía solar, agencias de autos, hotelería, mantenimiento de edificios y autopartes. También atendemos inmobiliarias, clínicas y otros segmentos con equipo."
     },
     "problem": {
       "eyebrow": "El problema real",

@@ -75,10 +75,10 @@
       "titleLines": ["You'd hire", "6 professionals.", "Hire 1 system,", "for the price of 1 employee."],
       "alternateTitleLines": ["You don't have to", "adapt to a system.", "The system adapts", "to you."],
       "alternateMobileTitleLines": ["You don't have", "to adapt to", "a system.", "The system", "adapts to you."],
-      "subtitle": "A full sales and operations team, built with agents already running in production. Working 24/7, no vacation, no overhead, no sick days.",
+      "subtitle": "Custom AI agents for every department of your company: customer service, sales, admin, purchasing, finance, HR and operations. Working 24/7, no vacation, no overhead, no sick days.",
       "ctaPrimary": "I want my diagnosis",
       "ctaSecondary": "How it works",
-      "seoLine": "AI agents for automatic customer service on WhatsApp: lead qualification, follow-up and CRM logging, 24 hours a day."
+      "seoLine": "We listen to each department's pain points and automate repetitive work with the tools your team already uses, so your people get more done."
     },
     "buscas": {
       "eyebrow": "What we implement",
@@ -92,7 +92,7 @@
         {"t": "Automatic sales follow-up", "d": "Stalled quotes and cold leads get the right message at the right time, including winning back inactive customers."},
         {"t": "Automatic WhatsApp customer service, 24 hours", "d": "A virtual agent that replies in seconds, day and night, and never leaves a customer without an answer."}
       ],
-      "nichos": "Already running in solar energy, car dealerships, hospitality and building maintenance. We also serve real estate, clinics, auto parts and other segments with a sales team."
+      "nichos": "Already delivered in solar energy, car dealerships, hospitality, building maintenance and auto parts. We also serve real estate, clinics and other businesses with a team."
     },
     "problem": {
       "eyebrow": "The real problem",

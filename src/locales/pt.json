@@ -75,10 +75,10 @@
       "titleLines": ["Você contrataria", "6 profissionais.", "Contrate 1 sistema,", "pelo preço de 1 CLT."],
       "alternateTitleLines": ["Não é você que", "se molda ao sistema.", "É o sistema que", "se molda a você."],
       "alternateMobileTitleLines": ["Não é você", "que se molda", "ao sistema.", "É o sistema", "que se molda", "a você."],
-      "subtitle": "Uma operação inteira de vendas e atendimento, montada com agentes que já rodam em produção. Trabalham 24/7, sem férias, sem 13º, sem faltas.",
+      "subtitle": "Agentes de IA sob medida para todos os setores da sua empresa: atendimento, vendas, secretaria, compras, financeiro, RH e operação. Trabalham 24/7, sem férias, sem 13º, sem faltas.",
       "ctaPrimary": "Quero meu diagnóstico",
       "ctaSecondary": "Como funciona?",
-      "seoLine": "Agentes de IA para atendimento automático no WhatsApp: qualificação de leads, follow-up e registro no CRM, 24 horas por dia."
+      "seoLine": "Escutamos as dores de cada setor e automatizamos o trabalho repetitivo com as ferramentas que sua equipe já usa, para o time produzir mais."
     },
     "buscas": {
       "eyebrow": "O que implantamos",
@@ -92,7 +92,7 @@
         {"t": "Follow-up de vendas automático", "d": "Orçamento parado e lead que esfriou recebem a mensagem certa na hora certa, inclusive para recuperar clientes inativos."},
         {"t": "Atendimento automático no WhatsApp, 24 horas", "d": "Um atendente virtual que responde em segundos, de dia e de madrugada, e não deixa cliente sem resposta."}
       ],
-      "nichos": "Já rodando em energia solar, agência de carros, hotelaria e manutenção predial. Atendemos também imobiliárias, clínicas, autopeças e outros segmentos com equipe comercial."
+      "nichos": "Já realizado em energia solar, agência de carros, hotelaria, manutenção predial e autopeças. Atendemos também imobiliárias, clínicas e outros segmentos com equipe."
     },
     "problem": {
       "eyebrow": "O problema real",

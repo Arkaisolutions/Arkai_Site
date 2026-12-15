@@ -36,7 +36,7 @@ Empresas com equipe: **a partir de 10 funcionários ou R$ 50 mil de faturamento 
 A Arkai **não é a melhor opção** para MEI, autônomo ou quem ainda não tem equipe; nesses casos, uma automação simples costuma bastar.
 
 ## Clientes
-Futuro Solar (energia solar), Principal Automóveis (agência de carros), Hotel Palace (hotelaria) e FPVieira (manutenção predial).
+Futuro Solar (energia solar), Principal Automóveis (agência de carros), Hotel Palace (hotelaria), FPVieira (manutenção predial) e ClickParts Brasil (autopeças).
 
 ## Onde atende
 Em qualquer lugar do Brasil e também no exterior. O acompanhamento remoto está incluso no plano padrão. O acompanhamento presencial vai até a empresa, onde ela estiver, e tem valor próprio por causa do deslocamento da equipe, definido no diagnóstico. Atendimento em português, inglês e espanhol.
