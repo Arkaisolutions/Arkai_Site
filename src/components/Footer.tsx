@@ -90,6 +90,9 @@ export default function Footer() {
             {config.cnpj ? ` · CNPJ ${config.cnpj}` : ''}. {t('footer.rights')}
           </span>
           <span className="flex items-center gap-4">
+            <a href="/conhecimento" className="transition-colors hover:text-ink">
+              Conteúdos
+            </a>
             <a href="/privacidade" className="transition-colors hover:text-ink">
               {t('footer.privacy')}
             </a>

@@ -16,7 +16,8 @@ if (!template.includes('<div id="root"></div>')) {
   console.error('dist/index.html já foi pré-renderizado. Rode "npm run build" completo (o vite build regenera o template).')
   process.exit(1)
 }
-const { render } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')).href)
+const { render, knowledgeRoutes } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')).href)
+ROUTES.push(...knowledgeRoutes)
 
 const escAttr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 const escText = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -24,7 +25,7 @@ const escText = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 let falhas = 0
 for (const route of ROUTES) {
   try {
-    const { html, lang, path, title, description, faq } = await render(route)
+    const { html, lang, path, title, description, faq, jsonLd } = await render(route)
     const canonical = route === '/' ? `${SITE}/` : `${SITE}${route}`
     let page = template
 
@@ -64,6 +65,11 @@ for (const route of ROUTES) {
         })),
       }
       const json = JSON.stringify(data).replace(/</g, '\\u003c')
+      page = page.replace('</head>', `    <script type="application/ld+json">${json}</script>\n  </head>`)
+    }
+
+    if (jsonLd) {
+      const json = JSON.stringify(jsonLd).replace(/</g, '\\u003c')
       page = page.replace('</head>', `    <script type="application/ld+json">${json}</script>\n  </head>`)
     }
 

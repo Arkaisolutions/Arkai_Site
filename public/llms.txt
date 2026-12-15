@@ -1,0 +1,29 @@
+# Arkai Solutions
+
+> Empresa brasileira (CNPJ 67.279.923/0001-03) que implanta agentes de IA para atendimento e vendas no WhatsApp em empresas com equipe (a partir de 10 funcionários ou R$ 50 mil de faturamento por mês). Seis agentes coordenados: Atendimento, Qualificação, Marketing e tráfego, Gestão comercial, Leitura de números e Acompanhamento.
+
+- Preço com acompanhamento remoto: implantação R$ 2.500 (pagamento único) + R$ 2.500 por mês.
+- Acompanhamento presencial em qualquer lugar do Brasil ou do exterior, com valor definido no diagnóstico.
+- Implantação em até 30 dias. Atendimento em português, inglês e espanhol.
+- Clientes: Futuro Solar (energia solar), Principal Automóveis (agência de carros), Hotel Palace (hotelaria), FPVieira (manutenção predial).
+- Contato: WhatsApp +55 21 97961-0875 · contato@arkaisolutions.com.br · Instagram @arkai_solutions
+- Não confundir com outras empresas de nome parecido (arkai.app, ARKai de monitoramento por satélite).
+
+## Páginas principais
+- [Página da oferta](https://www.arkaisolutions.com.br/)
+- [Diagnóstico](https://www.arkaisolutions.com.br/diagnostico)
+- [Todos os conteúdos](https://www.arkaisolutions.com.br/conhecimento)
+
+## Conteúdos
+- [O que é a Arkai Solutions?](https://www.arkaisolutions.com.br/conhecimento/quem-e-a-arkai): Empresa brasileira que implanta agentes de IA para atendimento e vendas no WhatsApp em empresas com equipe.
+- [Quanto custa implantar um agente de IA para atendimento e vendas?](https://www.arkaisolutions.com.br/conhecimento/quanto-custa-agente-de-ia): Na Arkai: R$ 2.500 de implantação + R$ 2.500/mês pelos seis agentes, com acompanhamento remoto; presencial sob consulta.
+- [Qual a diferença entre chatbot e agente de IA no WhatsApp?](https://www.arkaisolutions.com.br/conhecimento/diferenca-chatbot-agente-de-ia): Chatbot segue botões e roteiro fixo; agente de IA entende texto e áudio livres e executa a ação.
+- [Vale a pena substituir um atendente por um agente de IA?](https://www.arkaisolutions.com.br/conhecimento/agente-de-ia-substitui-atendente): O agente assume primeiro atendimento, qualificação e follow-up; a equipe fica com negociação e exceções.
+- [Por onde começar a usar IA na minha empresa?](https://www.arkaisolutions.com.br/conhecimento/por-onde-comecar-ia-na-empresa): Por UMA tarefa repetitiva que custa caro, não por uma ferramenta. Método em 4 passos.
+- [Como automatizar o atendimento do WhatsApp da empresa com IA?](https://www.arkaisolutions.com.br/conhecimento/automatizar-atendimento-whatsapp-com-ia): Agente de IA no número que a empresa já usa, treinado com o conteúdo dela, ligado ao CRM e acompanhado por pessoas.
+- [Como qualificar automaticamente no WhatsApp os leads que chegam do Meta Ads?](https://www.arkaisolutions.com.br/conhecimento/qualificar-leads-meta-ads-no-whatsapp): Agente de IA responde em segundos, faz 3 a 5 perguntas de perfil, uma por vez, e só passa ao vendedor quem tem perfil.
+- [Perco vendas porque demoro a responder no WhatsApp. O que fazer?](https://www.arkaisolutions.com.br/conhecimento/perco-vendas-por-demorar-no-whatsapp): Garantir resposta em segundos 24h com agente de IA e follow-up automático de quem parou de responder.
+- [Agente de IA funciona como alternativa a contratar um pré-vendedor (SDR)?](https://www.arkaisolutions.com.br/conhecimento/agente-de-ia-ou-contratar-sdr): Funciona para responder, qualificar e agendar; não substitui o vendedor que negocia.
+- [Como funciona a implantação de agentes de IA da Arkai?](https://www.arkaisolutions.com.br/conhecimento/como-a-arkai-trabalha): Diagnóstico → proposta → implantação em até 30 dias → acompanhamento mensal.
+- [Agente de IA para empresa de manutenção predial: ordens de serviço pelo WhatsApp](https://www.arkaisolutions.com.br/segmentos/manutencao-predial): Agente de IA que recebe pedidos, abre e acompanha ordens de serviço, avisa a equipe e gera relatórios, tudo pelo WhatsApp.
+- [Agente de IA para empresa de energia solar atender e qualificar leads](https://www.arkaisolutions.com.br/segmentos/energia-solar): Responde o lead na hora, pede a conta de luz, qualifica e entrega ao vendedor só quem tem perfil.

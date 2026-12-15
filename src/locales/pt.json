@@ -151,7 +151,7 @@
         ["Tempo de resposta",    "Minutos a horas",              "Menos de 30 segundos"],
         ["Tira férias",          "Sim · 30 dias/ano",            "Não"],
         ["Pede 13º + encargos",  "Sim · ~70% sobre salário",     "Não"],
-        ["Tempo de treinamento", "3-6 meses",                    "7 dias"],
+        ["Tempo de treinamento", "3-6 meses",                    "14 dias"],
         ["Custo por hora coberta", "R$ 14,20", "R$ 3,47"]
       ],
       "notNeededLabel": "Você NÃO precisa de:",

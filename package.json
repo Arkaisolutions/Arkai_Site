@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && npm run prerender",
+    "build": "npm run knowledge && tsc -b && vite build && npm run prerender",
     "prerender": "vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "knowledge": "node scripts/build-knowledge.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.40.0",

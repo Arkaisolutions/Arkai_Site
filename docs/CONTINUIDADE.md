@@ -25,6 +25,17 @@ Atualizado em 09/12/2026 (America/Sao_Paulo). Este arquivo é um resumo operacio
 - CONCLUSÃO (11/12): merge bb3843d na main, deploy de produção confirmado (success). Provas colhidas por HTTP na produção: título com palavra-chave em /, /en e /es com lang e title próprios, H1 e FAQ presentes no HTML sem JavaScript, FAQPage no JSON-LD, URL inventada respondendo 404, seção de campanhas da política no ar. Também nesta leva: seção de termos de busca na home guiada por volume real do Keyword Planner (chatbot whatsapp ~15 mil/mês, crm whatsapp ~4 mil, automação whatsapp ~3,5 mil; agendamento automático caiu por ter 40/mês) e remoção do componente morto Agents (último 14 agentes do repositório). Pendências que seguem com o dono: Search Console + Perfil da Empresa + Bing (docs/seo-e-marca.md), autorizações por escrito dos 4 clientes, revisão jurídica formal da política. Próxima fase sugerida (30 dias do diagnóstico): páginas dedicadas por termo (chatbot whatsapp, crm whatsapp, automação whatsapp) e filtro de porte no formulário.
 - Branches relacionados: `reescrita-briefing` (institucional + /vagas de 23/09, não mergeado — textos reaproveitáveis), `backup/cases-faq-og`.
 
+## Assunto em andamento: SEO fase 2 — conteúdos para ser citado pelas IAs (15/12/2026)
+
+- Pedido do dono: publicar páginas que respondem às perguntas que empresários fazem às IAs (ChatGPT, Claude, Gemini, Perplexity). Base: medição F0 de 15/12 (Claude com busca: Arkai citada em 0 de 21 perguntas; homônimos arkai.app e ARKai satélite aparecem no lugar).
+- Branch `conteudo-fase2` (não mergeado). Fonte do conteúdo: `content/conhecimento/*.md` (YAML + Markdown); `scripts/build-knowledge.mjs` gera `src/content/knowledge.generated.ts` e a seção "Conteúdos" de `public/llms.txt` (roda no `npm run build`). Campos internos (status, fonte, pendente) não vão ao site.
+- Novas rotas (só PT, pré-renderizadas, JSON-LD Article + BreadcrumbList): `/conhecimento` (índice), 10 × `/conhecimento/<slug>`, `/segmentos/manutencao-predial`, `/segmentos/energia-solar`. Rewrites na `vercel.json`, URLs no `sitemap.xml`, link "Conteúdos" no rodapé.
+- Home: lista visível com os 4 clientes (nome · segmento · o que o agente faz) abaixo do carrossel — antes só a Futuro Solar tinha texto no HTML. Tabela CLT × Arkai: treinamento "7 dias" → "14 dias" (bate com o cronograma dias 8–21), nos 3 idiomas.
+- robots.txt lista explicitamente robôs de busca/IA (GPTBot segue liberado só pelo `*`; decisão do dono).
+- Decisões do dono 15/12: sem cidade-alvo; plano com acompanhamento remoto R$ 2.500 + R$ 2.500/mês; presencial em qualquer lugar (Brasil e exterior) com valor definido no diagnóstico; os 4 clientes autorizaram citar o nome.
+- Verificado localmente: `npm run lint` e `npm run build` (20 rotas pré-renderizadas). Pendente: conferir preview da Vercel no navegador e OK do dono para merge na `main`.
+- Em aberto (não afirmado nas páginas): se o diagnóstico é gratuito, se o formulário tem 4 perguntas, se o WhatsApp é API oficial.
+
 ## Assunto em andamento: Google Tag Manager e Google Ads
 
 - Pedido em 05/10/2026: preparar o rastreamento de contatos via formulário e WhatsApp antes de iniciar tráfego no Google Ads.

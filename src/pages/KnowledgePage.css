@@ -1,0 +1,14 @@
+.kb-body { margin-top: 2.5rem; font-size: 1rem; line-height: 1.75; color: rgb(var(--muted)); }
+.kb-body > p:first-child { font-size: 1.15rem; color: rgb(var(--ink)); }
+.kb-body h2 { color: rgb(var(--ink)); margin-top: 2.5rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.01em; }
+.kb-body h3 { color: rgb(var(--ink)); margin-top: 1.75rem; font-size: 1.15rem; font-weight: 700; }
+.kb-body p { margin-top: 1rem; }
+.kb-body ul, .kb-body ol { margin-top: 1rem; padding-left: 1.4rem; }
+.kb-body ul { list-style: disc; }
+.kb-body ol { list-style: decimal; }
+.kb-body li { margin-top: 0.4rem; }
+.kb-body strong { color: rgb(var(--ink)); font-weight: 700; }
+.kb-table { margin-top: 1.25rem; overflow-x: auto; }
+.kb-body table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.kb-body th, .kb-body td { border-bottom: 1px solid rgb(var(--muted) / 0.25); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+.kb-body th { color: rgb(var(--ink)); font-weight: 700; }

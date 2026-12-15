@@ -151,7 +151,7 @@
         ["Response time",    "Minutes to hours",            "Under 30 seconds"],
         ["Takes vacation",   "Yes · 2-4 weeks/year",        "No"],
         ["Payroll overhead", "Yes · ~30% on top",           "No"],
-        ["Time to train",    "3-6 months",                  "7 days"],
+        ["Time to train",    "3-6 months",                  "14 days"],
         ["Cost per covered hour", "R$ 14.20", "R$ 3.47"]
       ],
       "notNeededLabel": "What you DON'T need:",

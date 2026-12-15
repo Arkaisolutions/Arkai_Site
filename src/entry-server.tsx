@@ -5,6 +5,19 @@ import RouteRootStatic from './RouteRootStatic'
 import CookieConsent from './components/CookieConsent'
 import { getArkaiFaqItems } from './components/ArkaiProofFaq'
 import { langFromPath, stripLang } from './lib/locale'
+import {
+  findKnowledge,
+  knowledge,
+  knowledgeTitle,
+  KNOWLEDGE_INDEX_DESC,
+  KNOWLEDGE_INDEX_PATH,
+  KNOWLEDGE_INDEX_TITLE,
+} from './content/knowledge'
+
+const SITE = 'https://www.arkaisolutions.com.br'
+
+/** Rotas de conteúdo (só PT) para o pré-render e o sitemap. */
+export const knowledgeRoutes = [KNOWLEDGE_INDEX_PATH, ...knowledge.map((k) => k.path)]
 
 export interface Prerendered {
   html: string
@@ -13,6 +26,8 @@ export interface Prerendered {
   title: string
   description: string
   faq: { question: string; answer: string }[] | null
+  /** JSON-LD extra da rota (páginas de conteúdo). */
+  jsonLd: object | null
 }
 
 /**
@@ -59,6 +74,49 @@ export async function render(url: string): Promise<Prerendered> {
     description = 'Termos de uso do site e dos serviços da Arkai Solutions.'
   }
 
+  let jsonLd: object | null = null
+  const entry = findKnowledge(path)
+  if (path === KNOWLEDGE_INDEX_PATH) {
+    title = KNOWLEDGE_INDEX_TITLE
+    description = KNOWLEDGE_INDEX_DESC
+  } else if (entry) {
+    title = knowledgeTitle(entry)
+    description = entry.description
+    const url = `${SITE}${entry.path}`
+    jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article',
+          '@id': `${url}#article`,
+          headline: entry.title,
+          description: entry.description,
+          inLanguage: 'pt-BR',
+          dateModified: entry.updated,
+          mainEntityOfPage: url,
+          author: { '@id': `${SITE}/#org` },
+          publisher: { '@id': `${SITE}/#org` },
+        },
+        {
+          '@type': 'Organization',
+          '@id': `${SITE}/#org`,
+          name: 'Arkai Solutions',
+          url: SITE,
+          logo: `${SITE}/logo.png`,
+          sameAs: ['https://www.instagram.com/arkai_solutions/'],
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Arkai Solutions', item: `${SITE}/` },
+            { '@type': 'ListItem', position: 2, name: 'Conteúdos', item: `${SITE}${KNOWLEDGE_INDEX_PATH}` },
+            { '@type': 'ListItem', position: 3, name: entry.title, item: url },
+          ],
+        },
+      ],
+    }
+  }
+
   return {
     html,
     lang,
@@ -66,5 +124,6 @@ export async function render(url: string): Promise<Prerendered> {
     title,
     description,
     faq: path === '/' ? getArkaiFaqItems(lang) : null,
+    jsonLd,
   }
 }

@@ -401,3 +401,15 @@
     transition: none;
   }
 }
+
+.arkai-cases__list {
+  margin: 2rem auto 0;
+  max-width: 46rem;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgb(var(--muted));
+  text-align: center;
+}
+.arkai-cases__list strong { color: rgb(var(--ink)); }

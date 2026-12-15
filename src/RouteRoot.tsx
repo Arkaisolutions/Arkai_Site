@@ -7,6 +7,7 @@ const DiagnosticoPage = lazy(() => import('./pages/DiagnosticoPage.tsx'))
 const OfertaPage = lazy(() => import('./pages/OfertaPage.tsx'))
 const ThankYouPage = lazy(() => import('./pages/ThankYouPage.tsx'))
 const LegalPage = lazy(() => import('./pages/LegalPage.tsx'))
+const KnowledgePage = lazy(() => import('./pages/KnowledgePage.tsx'))
 
 /**
  * Router minimalista, baseado em window.location.pathname.
@@ -18,6 +19,7 @@ function pickRoot(path: string) {
   if (path === '/diagnostico/obrigado' || path === '/audit/thank-you') return <ThankYouPage />
   if (path === '/privacidade') return <LegalPage kind="privacy" />
   if (path === '/termos') return <LegalPage kind="terms" />
+  if (path === '/conhecimento' || path.startsWith('/conhecimento/') || path.startsWith('/segmentos/')) return <KnowledgePage path={path} />
   if (path === '/') return <OfertaPage />
   if (path === '/agencia' || path === '/agency' || path === '/servicos') return <App />
   if (path === '/vagas' || path === '/oferta' || path === '/offer') return <OfertaPage />

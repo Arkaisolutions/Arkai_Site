@@ -583,6 +583,13 @@ export function ArkaiCases() {
           <p className="arkai-cases__segment">{text.companies[activeIndex].segment}</p>
           <p className="arkai-cases__relationship">{text.companies[activeIndex].relationship}</p>
         </div>
+        <ul className="arkai-cases__list">
+          {companies.map((company, index) => (
+            <li key={company.name}>
+              <strong>{company.name}</strong> · {text.companies[index].segment} · {text.companies[index].relationship}
+            </li>
+          ))}
+        </ul>
         {text.imageNote && <p className="arkai-cases__note">{text.imageNote}</p>}
       </div>
     </section>

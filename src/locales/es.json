@@ -151,7 +151,7 @@
         ["Tiempo de respuesta","Minutos a horas",         "Menos de 30 segundos"],
         ["Toma vacaciones",    "Sí · 2-4 semanas/año",    "No"],
         ["Cargas sociales",    "Sí · ~30% extra",         "No"],
-        ["Tiempo de capacitación", "3-6 meses",           "7 días"],
+        ["Tiempo de capacitación", "3-6 meses",           "14 días"],
         ["Costo por hora cubierta", "R$ 14,20", "R$ 3,47"]
       ],
       "notNeededLabel": "Lo que NO necesitas:",
