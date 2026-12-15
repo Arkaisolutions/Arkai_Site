@@ -134,14 +134,14 @@
     },
     "offer": {
       "eyebrow": "A OFERTA",
-      "title": "R$ 2.500/mês",
+      "title": "R$ 2.470/mês",
       "subtitle": "Menos do que custa uma pessoa para cobrir um turno, e os agentes cobrem 24 horas, todos os dias.",
       "priceBreakLabel": "Quebrando o preço",
       "priceBreakItems": [
-        { "v": "R$ 83", "l": "por dia" },
-        { "v": "R$ 3,47", "l": "por hora (24/7)" },
-        { "v": "R$ 417", "l": "por agente/mês" },
-        { "v": "R$ 0,58", "l": "por hora · cada agente" }
+        { "v": "R$ 82", "l": "por dia" },
+        { "v": "R$ 3,43", "l": "por hora (24/7)" },
+        { "v": "R$ 412", "l": "por agente/mês" },
+        { "v": "R$ 0,57", "l": "por hora · cada agente" }
       ],
       "compareLabel": "1 funcionário vs. Arkai (6 agentes)",
       "compareHeaders": ["", "1 funcionário", "Arkai (6 agentes)"],
@@ -152,7 +152,7 @@
         ["Tira férias",          "Sim · 30 dias/ano",            "Não"],
         ["Pede 13º + encargos",  "Sim · ~70% sobre salário",     "Não"],
         ["Tempo de treinamento", "3-6 meses",                    "14 dias"],
-        ["Custo por hora coberta", "R$ 14,20", "R$ 3,47"]
+        ["Custo por hora coberta", "R$ 14,20", "R$ 3,43"]
       ],
       "notNeededLabel": "Você NÃO precisa de:",
       "notNeededItems": [
@@ -173,7 +173,7 @@
         "Suporte mensal incluído + otimizações contínuas",
         "Onboarding completo (normalmente 30 dias)"
       ],
-      "implantacao": "Implantação: R$ 2.500 (pagamento único)",
+      "implantacao": "Implantação: R$ 2.470 (pagamento único)",
       "cta": "Quero meu diagnóstico"
     },
     "timeline": {
@@ -208,8 +208,8 @@
       ]
     },
     "finalCta": {
-      "title1": "Implantação R$ 2.500",
-      "title2": "+ R$ 2.500/mês.",
+      "title1": "Implantação R$ 2.470",
+      "title2": "+ R$ 2.470/mês.",
       "subtitle": "Você não está contratando uma agência. Está colocando uma equipe de agentes de IA pra trabalhar dentro da sua operação.",
       "button": "Quero meu diagnóstico →",
       "note": "Clica → preenche 4 perguntas → recebe diagnóstico + proposta em 24h."
@@ -521,7 +521,7 @@
   "pricing": {
     "eyebrow": "Investimento",
     "title": "Investimento claro, sem surpresa.",
-    "subtitle": "Uma oferta única: implantação de R$ 2.500 paga uma vez e mensalidade de R$ 2.500 para operar os seis agentes. O escopo é confirmado no diagnóstico.",
+    "subtitle": "Uma oferta única: implantação de R$ 2.470 paga uma vez e mensalidade de R$ 2.470 para operar os seis agentes. O escopo é confirmado no diagnóstico.",
     "sixAgentNote": "O escopo exato e as integrações são confirmados no diagnóstico gratuito.",
     "perMonth": "/mês",
     "setupSuffix": "de implantação (pagamento único)",
@@ -529,8 +529,8 @@
     "plans": [
       {
         "name": "Operação com seis agentes",
-        "price": "R$ 2.500",
-        "setup": "R$ 2.500",
+        "price": "R$ 2.470",
+        "setup": "R$ 2.470",
         "desc": "Implantação paga uma única vez e mensalidade fixa para operar os seis agentes, com acompanhamento incluso.",
         "features": [
           "Seis agentes implantados e treinados com seu conteúdo",

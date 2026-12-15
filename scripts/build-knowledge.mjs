@@ -115,4 +115,15 @@ writeFileSync(
     entries.map((e) => `- [${e.title}](https://www.arkaisolutions.com.br${e.path}): ${e.description}`).join('\n') +
     '\n',
 )
+// sitemap.xml: bloco entre os marcadores é regenerado.
+const smPath = join(root, 'public', 'sitemap.xml')
+const sm = readFileSync(smPath, 'utf-8')
+const ini = sm.indexOf('<!-- conteudos:inicio')
+const fim = sm.indexOf('  <!-- conteudos:fim -->')
+if (ini < 0 || fim < 0) throw new Error('public/sitemap.xml sem os marcadores de conteúdos')
+const lastmod = entries.map((e) => e.updated).sort().at(-1)
+const urls = [{ path: '/conhecimento', updated: lastmod }, ...entries]
+  .map((e) => `  <url>\n    <loc>https://www.arkaisolutions.com.br${e.path}</loc>\n    <lastmod>${e.updated}</lastmod>\n    <priority>0.7</priority>\n  </url>`)
+  .join('\n')
+writeFileSync(smPath, sm.slice(0, sm.indexOf('\n', ini) + 1) + urls + '\n' + sm.slice(fim))
 console.log(`knowledge: ${entries.length} páginas -> src/content/knowledge.generated.ts`)

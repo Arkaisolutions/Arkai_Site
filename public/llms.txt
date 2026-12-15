@@ -1,8 +1,8 @@
 # Arkai Solutions
 
-> Empresa brasileira (CNPJ 67.279.923/0001-03) que implanta agentes de IA para atendimento e vendas no WhatsApp em empresas com equipe (a partir de 10 funcionários ou R$ 50 mil de faturamento por mês). Seis agentes coordenados: Atendimento, Qualificação, Marketing e tráfego, Gestão comercial, Leitura de números e Acompanhamento.
+> Empresa brasileira (CNPJ 67.279.923/0001-03) que implanta agentes de IA sob medida em todos os setores de empresas com equipe (a partir de 10 funcionários ou R$ 50 mil de faturamento por mês): atendimento, vendas, secretaria, compras, financeiro, RH e operação. Princípio: o sistema se adapta à empresa, e não a empresa ao sistema; por isso a Arkai acompanha a implantação de perto, escuta as dores de cada setor e automatiza em cima das ferramentas e fluxos que a empresa já usa.
 
-- Preço com acompanhamento remoto: implantação R$ 2.500 (pagamento único) + R$ 2.500 por mês.
+- Preço com acompanhamento remoto: implantação R$ 2.470 (pagamento único) + R$ 2.470 por mês.
 - Acompanhamento presencial em qualquer lugar do Brasil ou do exterior, com valor definido no diagnóstico.
 - Implantação em até 30 dias. Atendimento em português, inglês e espanhol.
 - Clientes: Futuro Solar (energia solar), Principal Automóveis (agência de carros), Hotel Palace (hotelaria), FPVieira (manutenção predial).
@@ -15,8 +15,8 @@
 - [Todos os conteúdos](https://www.arkaisolutions.com.br/conhecimento)
 
 ## Conteúdos
-- [O que é a Arkai Solutions?](https://www.arkaisolutions.com.br/conhecimento/quem-e-a-arkai): Empresa brasileira que implanta agentes de IA para atendimento e vendas no WhatsApp em empresas com equipe.
-- [Quanto custa implantar um agente de IA para atendimento e vendas?](https://www.arkaisolutions.com.br/conhecimento/quanto-custa-agente-de-ia): Na Arkai: R$ 2.500 de implantação + R$ 2.500/mês pelos seis agentes, com acompanhamento remoto; presencial sob consulta.
+- [O que é a Arkai Solutions?](https://www.arkaisolutions.com.br/conhecimento/quem-e-a-arkai): Empresa brasileira que implanta agentes de IA sob medida em todos os setores da empresa: um sistema que se adapta à empresa, e não o contrário.
+- [Quanto custa implantar agentes de IA na empresa?](https://www.arkaisolutions.com.br/conhecimento/quanto-custa-agente-de-ia): Na Arkai: R$ 2.470 de implantação + R$ 2.470/mês pelos seis agentes, com acompanhamento remoto; presencial sob consulta.
 - [Qual a diferença entre chatbot e agente de IA no WhatsApp?](https://www.arkaisolutions.com.br/conhecimento/diferenca-chatbot-agente-de-ia): Chatbot segue botões e roteiro fixo; agente de IA entende texto e áudio livres e executa a ação.
 - [Vale a pena substituir um atendente por um agente de IA?](https://www.arkaisolutions.com.br/conhecimento/agente-de-ia-substitui-atendente): O agente assume primeiro atendimento, qualificação e follow-up; a equipe fica com negociação e exceções.
 - [Por onde começar a usar IA na minha empresa?](https://www.arkaisolutions.com.br/conhecimento/por-onde-comecar-ia-na-empresa): Por UMA tarefa repetitiva que custa caro, não por uma ferramenta. Método em 4 passos.
@@ -27,3 +27,8 @@
 - [Como funciona a implantação de agentes de IA da Arkai?](https://www.arkaisolutions.com.br/conhecimento/como-a-arkai-trabalha): Diagnóstico → proposta → implantação em até 30 dias → acompanhamento mensal.
 - [Agente de IA para empresa de manutenção predial: ordens de serviço pelo WhatsApp](https://www.arkaisolutions.com.br/segmentos/manutencao-predial): Agente de IA que recebe pedidos, abre e acompanha ordens de serviço, avisa a equipe e gera relatórios, tudo pelo WhatsApp.
 - [Agente de IA para empresa de energia solar atender e qualificar leads](https://www.arkaisolutions.com.br/segmentos/energia-solar): Responde o lead na hora, pede a conta de luz, qualifica e entrega ao vendedor só quem tem perfil.
+- [Em quais setores da empresa dá para usar agentes de IA?](https://www.arkaisolutions.com.br/conhecimento/agentes-de-ia-em-todos-os-setores-da-empresa): Em todos que têm trabalho repetitivo: atendimento, vendas, secretaria, compras, financeiro, RH e operação. Cada setor tem a sua dor.
+- [Agente de IA como secretário: agenda, confirmações e e-mails](https://www.arkaisolutions.com.br/areas/secretaria): Agente de IA que marca, confirma e remarca compromissos, organiza e-mails e lembretes pelo WhatsApp, 24 horas.
+- [Agente de IA para compras: cotação, comparação e acompanhamento de pedidos](https://www.arkaisolutions.com.br/areas/compras): Agente de IA que pede cotações aos fornecedores, compara preço e prazo, prepara o pedido para aprovação e acompanha a entrega.
+- [Agente de IA para financeiro: lembretes de vencimento e cobrança pelo WhatsApp](https://www.arkaisolutions.com.br/areas/financeiro-e-cobranca): Agente de IA que lembra vencimentos, envia boleto e segunda via, registra promessas de pagamento e avisa o financeiro.
+- [Agente de IA para RH: triagem de currículos e agendamento de entrevistas](https://www.arkaisolutions.com.br/areas/rh-e-recrutamento): Agente de IA que recebe candidatos, faz as perguntas da vaga, separa quem atende aos requisitos e agenda entrevistas.

@@ -31,6 +31,6 @@ Um agente de IA no WhatsApp responde o lead de energia solar em segundos, a qual
 A Arkai já opera agentes de IA no atendimento e na qualificação de contatos da **Futuro Solar**, empresa de energia solar.
 
 ## Quanto custa
-Com acompanhamento remoto: implantação de R$ 2.500 + R$ 2.500 por mês. Com acompanhamento presencial, valor definido no diagnóstico.
+Com acompanhamento remoto: implantação de R$ 2.470 + R$ 2.470 por mês. Com acompanhamento presencial, valor definido no diagnóstico.
 
 *Atualizado em 15/12/2026.*

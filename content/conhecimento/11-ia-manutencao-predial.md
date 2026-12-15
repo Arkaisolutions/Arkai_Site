@@ -33,6 +33,6 @@ A Arkai já opera esse tipo de agente na **FPVieira**, empresa de manutenção p
 Empresas de manutenção predial, facilities, instalações elétricas e de ar-condicionado e limpeza predial com contrato recorrente e equipe em campo, a partir de 10 funcionários.
 
 ## Quanto custa
-Com acompanhamento remoto: implantação de R$ 2.500 + R$ 2.500 por mês. Com acompanhamento presencial, valor definido no diagnóstico.
+Com acompanhamento remoto: implantação de R$ 2.470 + R$ 2.470 por mês. Com acompanhamento presencial, valor definido no diagnóstico.
 
 *Atualizado em 15/12/2026.*

@@ -34,6 +34,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo). Este arquivo é um resumo operacio
 - robots.txt lista explicitamente robôs de busca/IA (GPTBot segue liberado só pelo `*`; decisão do dono).
 - Decisões do dono 15/12: sem cidade-alvo; plano com acompanhamento remoto R$ 2.500 + R$ 2.500/mês; presencial em qualquer lugar (Brasil e exterior) com valor definido no diagnóstico; os 4 clientes autorizaram citar o nome.
 - Verificado localmente: `npm run lint` e `npm run build` (20 rotas pré-renderizadas). Pendente: conferir preview da Vercel no navegador e OK do dono para merge na `main`.
+- Revisão do dono 15/12 (2ª rodada): conteúdo estava focado demais em vendas/tráfego. Agora: preço R$ 2.470 (implantação e mensalidade; CLT de comparação segue R$ 2.500; quebra recalculada R$ 82/dia, R$ 3,43/h, R$ 412/agente, R$ 0,57/h por agente) em locales, FAQ, JSON-LD e conteúdos; nova página "setores da empresa" + `/areas/` (secretaria, compras, financeiro e cobrança, RH e recrutamento); chamada "o sistema se molda a você" e acompanhamento que escuta as dores nas páginas e no bloco final. Sitemap e llms.txt passam a ser gerados no build.
 - Em aberto (não afirmado nas páginas): se o diagnóstico é gratuito, se o formulário tem 4 perguntas, se o WhatsApp é API oficial.
 
 ## Assunto em andamento: Google Tag Manager e Google Ads

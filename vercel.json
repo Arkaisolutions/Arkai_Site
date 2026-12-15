@@ -9,7 +9,7 @@
       "destination": "/conhecimento/index.html"
     },
     {
-      "source": "/(conhecimento|segmentos)/:slug",
+      "source": "/(conhecimento|segmentos|areas)/:slug",
       "destination": "/$1/:slug/index.html"
     },
     {

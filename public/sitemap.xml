@@ -47,6 +47,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
+  <!-- conteudos:inicio (gerado por scripts/build-knowledge.mjs) -->
   <url>
     <loc>https://www.arkaisolutions.com.br/conhecimento</loc>
     <lastmod>2026-12-15</lastmod>
@@ -112,4 +113,30 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.arkaisolutions.com.br/conhecimento/agentes-de-ia-em-todos-os-setores-da-empresa</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.arkaisolutions.com.br/areas/secretaria</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.arkaisolutions.com.br/areas/compras</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.arkaisolutions.com.br/areas/financeiro-e-cobranca</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.arkaisolutions.com.br/areas/rh-e-recrutamento</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <!-- conteudos:fim -->
 </urlset>

@@ -18,7 +18,7 @@ Funciona para a parte do trabalho do SDR que se repete: responder quem chega, fa
 | | SDR contratado (CLT) | Agentes de IA da Arkai |
 |---|---|---|
 | Horas cobertas | 8 h/dia, 22 dias/mês | 24 h/dia, 30 dias/mês |
-| Custo por hora coberta (base R$ 2.500/mês) | R$ 14,20 | R$ 3,47 |
+| Custo por hora coberta | R$ 14,20 (CLT de R$ 2.500) | R$ 3,43 (R$ 2.470/mês) |
 | Tempo para começar | Recrutar + treinar | Até 30 dias |
 | Férias, 13º e encargos | Sim | Não |
 | Atende vários ao mesmo tempo | Não | Sim |

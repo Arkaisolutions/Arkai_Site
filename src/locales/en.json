@@ -134,14 +134,14 @@
     },
     "offer": {
       "eyebrow": "THE OFFER",
-      "title": "R$ 2,500/mo",
+      "title": "R$ 2,470/mo",
       "subtitle": "Less than it costs one person to cover a single shift, and the agents cover 24 hours, every day.",
       "priceBreakLabel": "Breaking down the price",
       "priceBreakItems": [
-        { "v": "R$ 83", "l": "per day" },
-        { "v": "R$ 3.47", "l": "per hour (24/7)" },
-        { "v": "R$ 417", "l": "per agent/month" },
-        { "v": "R$ 0.58", "l": "per hour · each agent" }
+        { "v": "R$ 82", "l": "per day" },
+        { "v": "R$ 3.43", "l": "per hour (24/7)" },
+        { "v": "R$ 412", "l": "per agent/month" },
+        { "v": "R$ 0.57", "l": "per hour · each agent" }
       ],
       "compareLabel": "1 employee vs. Arkai (6 agents)",
       "compareHeaders": ["", "1 employee", "Arkai (6 agents)"],
@@ -152,7 +152,7 @@
         ["Takes vacation",   "Yes · 2-4 weeks/year",        "No"],
         ["Payroll overhead", "Yes · ~30% on top",           "No"],
         ["Time to train",    "3-6 months",                  "14 days"],
-        ["Cost per covered hour", "R$ 14.20", "R$ 3.47"]
+        ["Cost per covered hour", "R$ 14.20", "R$ 3.43"]
       ],
       "notNeededLabel": "What you DON'T need:",
       "notNeededItems": [
@@ -173,7 +173,7 @@
         "Monthly support included + ongoing optimization",
         "Complete onboarding (typically 30 days)"
       ],
-      "implantacao": "Implementation: R$ 2,500 (one-time payment)",
+      "implantacao": "Implementation: R$ 2,470 (one-time payment)",
       "cta": "I want my diagnosis"
     },
     "timeline": {
@@ -208,8 +208,8 @@
       ]
     },
     "finalCta": {
-      "title1": "Implementation R$ 2,500",
-      "title2": "+ R$ 2,500/month.",
+      "title1": "Implementation R$ 2,470",
+      "title2": "+ R$ 2,470/month.",
       "subtitle": "You are not hiring an agency. You are putting a team of AI agents to work inside your operation.",
       "button": "I want my diagnosis →",
       "note": "Click → answer 4 questions → get your diagnosis + proposal in 24h."
@@ -521,7 +521,7 @@
   "pricing": {
     "eyebrow": "Investment",
     "title": "Clear investment, no surprises.",
-    "subtitle": "One single offer: a R$ 2,500 one-time implementation and a R$ 2,500 monthly fee to run the six agents. The scope is confirmed in the diagnosis.",
+    "subtitle": "One single offer: a R$ 2,470 one-time implementation and a R$ 2,470 monthly fee to run the six agents. The scope is confirmed in the diagnosis.",
     "sixAgentNote": "The exact scope and integrations are confirmed in the free diagnosis.",
     "perMonth": "/mo",
     "setupSuffix": "implementation (one-time payment)",
@@ -529,8 +529,8 @@
     "plans": [
       {
         "name": "Six-agent operation",
-        "price": "R$ 2,500",
-        "setup": "R$ 2,500",
+        "price": "R$ 2,470",
+        "setup": "R$ 2,470",
         "desc": "A one-time implementation and a fixed monthly fee to run the six agents, follow-up included.",
         "features": [
           "Six agents implemented and trained with your content",

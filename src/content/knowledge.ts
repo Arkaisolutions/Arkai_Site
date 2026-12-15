@@ -7,7 +7,7 @@ export type { KnowledgeEntry }
 export const KNOWLEDGE_INDEX_PATH = '/conhecimento'
 export const KNOWLEDGE_INDEX_TITLE = 'Conteúdos sobre agentes de IA para empresas | Arkai Solutions'
 export const KNOWLEDGE_INDEX_DESC =
-  'Respostas diretas sobre agentes de IA no WhatsApp: quanto custa, como implantar, chatbot × agente, SDR, qualificação de leads e segmentos atendidos pela Arkai.'
+  'Respostas diretas sobre agentes de IA em todos os setores da empresa: atendimento, vendas, secretaria, compras, financeiro, RH e operação. Quanto custa e como implantar.'
 
 export function findKnowledge(path: string): KnowledgeEntry | undefined {
   return knowledge.find((k) => k.path === path)

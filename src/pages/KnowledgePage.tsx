@@ -18,6 +18,7 @@ const TYPE_LABEL: Record<string, string> = {
   faq: 'Pergunta frequente',
   comparativo: 'Comparativo',
   segmento: 'Segmento',
+  area: 'Setor da empresa',
 }
 
 function formatDate(iso: string) {
@@ -35,10 +36,13 @@ function Shell({ children }: { children: React.ReactNode }) {
         </nav>
         {children}
         <section className="mt-16 rounded-2xl border border-line p-6 sm:p-8">
-          <h2 className="text-xl font-extrabold">Quer saber por onde começar na sua empresa?</h2>
+          <p className="text-xs font-bold uppercase tracking-widest text-accent">Arkai Solutions</p>
+          <h2 className="mt-2 text-xl font-extrabold">
+            Não é você que se molda ao sistema. É o sistema que se molda a você.
+          </h2>
           <p className="mt-2 text-sm leading-6 text-muted">
-            No diagnóstico, a Arkai encontra a tarefa que mais pesa na sua operação e mostra o agente de IA que assume
-            esse trabalho, com prazo e preço.
+            No diagnóstico, a Arkai escuta as dores de cada setor, encontra a tarefa que mais pesa e mostra o agente de IA
+            que assume esse trabalho, integrado às ferramentas que sua equipe já usa, com prazo e preço.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <a href="/diagnostico" className="rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-bg hover:opacity-90">
@@ -76,14 +80,15 @@ export default function KnowledgePage({ path }: { path: string }) {
     const groups = [
       { title: 'Sobre a Arkai', items: knowledge.filter((k) => k.type === 'institucional') },
       { title: 'Perguntas frequentes e comparativos', items: knowledge.filter((k) => k.type === 'faq' || k.type === 'comparativo') },
+      { title: 'Setores da empresa', items: knowledge.filter((k) => k.type === 'area') },
       { title: 'Segmentos', items: knowledge.filter((k) => k.type === 'segmento') },
     ]
     return (
       <Shell>
         <h1 className="mt-12 text-4xl font-black tracking-tight sm:text-5xl">Conteúdos sobre agentes de IA para empresas</h1>
         <p className="mt-4 text-base leading-7 text-muted">
-          Respostas diretas para as perguntas que donos de empresa fazem antes de colocar um agente de IA no atendimento
-          e nas vendas pelo WhatsApp.
+          Respostas diretas para as perguntas que donos de empresa fazem antes de colocar agentes de IA para trabalhar em
+          qualquer setor: atendimento, vendas, secretaria, compras, financeiro, RH e operação.
         </p>
         {groups.map((g) => (
           <section key={g.title} className="mt-12">

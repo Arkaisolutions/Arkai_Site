@@ -159,7 +159,7 @@ const copy: Record<Locale, SectionCopy> = {
       {
         question: 'Quanto custa um agente de IA para minha empresa?',
         answer:
-          'Na Arkai, a implantação custa R$ 2.500 (pagamento único) e a operação dos seis agentes custa R$ 2.500 por mês, com acompanhamento incluso. O escopo exato é confirmado no diagnóstico.',
+          'Na Arkai, a implantação custa R$ 2.470 (pagamento único) e a operação dos seis agentes custa R$ 2.470 por mês, com acompanhamento incluso. O escopo exato é confirmado no diagnóstico.',
       },
       {
         question: 'Agente de IA substitui o atendente?',
@@ -267,7 +267,7 @@ const copy: Record<Locale, SectionCopy> = {
       {
         question: 'How much does an AI agent cost for my company?',
         answer:
-          'At Arkai, implementation costs R$ 2,500 (one-time payment) and the operation of the six agents costs R$ 2,500 per month, with ongoing follow-up included. The exact scope is confirmed in the diagnosis.',
+          'At Arkai, implementation costs R$ 2,470 (one-time payment) and the operation of the six agents costs R$ 2,470 per month, with ongoing follow-up included. The exact scope is confirmed in the diagnosis.',
       },
       {
         question: 'Does an AI agent replace my support staff?',
@@ -375,7 +375,7 @@ const copy: Record<Locale, SectionCopy> = {
       {
         question: '¿Cuánto cuesta un agente de IA para mi empresa?',
         answer:
-          'En Arkai, la implementación cuesta R$ 2.500 (pago único) y la operación de los seis agentes cuesta R$ 2.500 por mes, con acompañamiento incluido. El alcance exacto se confirma en el diagnóstico.',
+          'En Arkai, la implementación cuesta R$ 2.470 (pago único) y la operación de los seis agentes cuesta R$ 2.470 por mes, con acompañamiento incluido. El alcance exacto se confirma en el diagnóstico.',
       },
       {
         question: '¿El agente de IA reemplaza al personal de atención?',
