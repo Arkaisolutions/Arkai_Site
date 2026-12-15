@@ -22,6 +22,9 @@ interface SectionCopy {
   casesEyebrow: string
   casesTitle: string
   casesDescription: string
+  ownTitle: string
+  ownDescription: string
+  ownOperations: { name: string; segment: string; what: string }[]
   carouselLabel: string
   carouselRole: string
   slideRole: string
@@ -84,6 +87,12 @@ const copy: Record<Locale, SectionCopy> = {
   pt: {
     casesEyebrow: 'Projetos e relações reais',
     casesTitle: 'Empresas e operações com projetos Arkai',
+    ownTitle: 'Operações próprias: onde a Arkai testa primeiro',
+    ownDescription: 'Negócios dos sócios da Arkai que rodam com os nossos agentes antes de levarmos a solução aos clientes.',
+    ownOperations: [
+      { name: 'Casaê Temporada', segment: 'Aluguel de temporada', what: 'Agente de IA que atende hóspedes no WhatsApp, consulta datas livres e vende hospedagem, além de ofertas enviadas com áudio' },
+      { name: 'CM Fretes', segment: 'Fretes', what: 'WhatsApp integrado e atendimento organizado a partir da análise das conversas, para responder orçamento mais rápido' },
+    ],
     casesDescription:
       'Estas empresas já receberam serviços com agentes de IA da Arkai. Projetos e resultados específicos são apresentados somente quando aprovados para divulgação.',
     carouselLabel: 'Empresas e operações com projetos Arkai',
@@ -197,6 +206,12 @@ const copy: Record<Locale, SectionCopy> = {
   en: {
     casesEyebrow: 'Real projects and relationships',
     casesTitle: 'Companies and operations connected to Arkai projects',
+    ownTitle: 'Own operations: where Arkai tests first',
+    ownDescription: 'Businesses owned by Arkai partners that run on our agents before we bring the solution to clients.',
+    ownOperations: [
+      { name: 'Casaê Temporada', segment: 'Vacation rentals', what: 'AI agent that serves guests on WhatsApp, checks open dates and sells stays, plus offers sent with audio' },
+      { name: 'CM Fretes', segment: 'Freight', what: 'Integrated WhatsApp and customer service reorganized from a conversation analysis, to answer quotes faster' },
+    ],
     casesDescription:
       'These companies have received Arkai AI agent services. Specific projects and results are shared only when approved for publication.',
     carouselLabel: 'Companies and operations connected to Arkai projects',
@@ -310,6 +325,12 @@ const copy: Record<Locale, SectionCopy> = {
   es: {
     casesEyebrow: 'Proyectos y relaciones reales',
     casesTitle: 'Empresas y operaciones vinculadas a proyectos Arkai',
+    ownTitle: 'Operaciones propias: donde Arkai prueba primero',
+    ownDescription: 'Negocios de los socios de Arkai que funcionan con nuestros agentes antes de llevar la solución a los clientes.',
+    ownOperations: [
+      { name: 'Casaê Temporada', segment: 'Alquiler de temporada', what: 'Agente de IA que atiende a huéspedes por WhatsApp, consulta fechas libres y vende estadías, además de ofertas enviadas con audio' },
+      { name: 'CM Fretes', segment: 'Fletes', what: 'WhatsApp integrado y atención organizada a partir del análisis de las conversaciones, para responder presupuestos más rápido' },
+    ],
     casesDescription:
       'Estas empresas ya recibieron servicios con agentes de IA de Arkai. Los proyectos y resultados específicos se comparten solo cuando se aprueba su publicación.',
     carouselLabel: 'Empresas y operaciones vinculadas a proyectos Arkai',
@@ -611,6 +632,17 @@ export function ArkaiCases() {
             </li>
           ))}
         </ul>
+        <div className="arkai-cases__own">
+          <h3>{text.ownTitle}</h3>
+          <p>{text.ownDescription}</p>
+          <ul className="arkai-cases__list">
+            {text.ownOperations.map((op) => (
+              <li key={op.name}>
+                <strong>{op.name}</strong> · {op.segment} · {op.what}
+              </li>
+            ))}
+          </ul>
+        </div>
         {text.imageNote && <p className="arkai-cases__note">{text.imageNote}</p>}
       </div>
     </section>
