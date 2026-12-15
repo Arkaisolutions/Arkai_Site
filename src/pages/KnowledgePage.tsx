@@ -44,6 +44,9 @@ function Shell({ children }: { children: React.ReactNode }) {
             No diagnóstico, a Arkai escuta as dores de cada setor, encontra a tarefa que mais pesa e mostra o agente de IA
             que assume esse trabalho, integrado às ferramentas que sua equipe já usa, com prazo e preço.
           </p>
+          <p className="mt-3 text-sm font-bold text-ink">
+            Tecnologia de ponta pelo preço de um funcionário CLT.
+          </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <a href="/diagnostico" className="rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-bg hover:opacity-90">
               Quero meu diagnóstico
