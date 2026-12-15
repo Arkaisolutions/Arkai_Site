@@ -91,6 +91,7 @@ const copy: Record<Locale, SectionCopy> = {
     ownDescription: 'Negócios dos sócios da Arkai que rodam com os nossos agentes antes de levarmos a solução aos clientes.',
     ownOperations: [
       { name: 'Casaê Temporada', segment: 'Aluguel de temporada', what: 'Agente de IA que atende hóspedes no WhatsApp, consulta datas livres e vende hospedagem, além de ofertas enviadas com áudio' },
+      { name: 'Hostel do Matuto', segment: 'Hospedagem', what: 'Agente de IA que atende hóspedes e faz reservas pelo WhatsApp' },
       { name: 'CM Fretes', segment: 'Fretes', what: 'WhatsApp integrado e atendimento organizado a partir da análise das conversas, para responder orçamento mais rápido' },
     ],
     casesDescription:
@@ -210,6 +211,7 @@ const copy: Record<Locale, SectionCopy> = {
     ownDescription: 'Businesses owned by Arkai partners that run on our agents before we bring the solution to clients.',
     ownOperations: [
       { name: 'Casaê Temporada', segment: 'Vacation rentals', what: 'AI agent that serves guests on WhatsApp, checks open dates and sells stays, plus offers sent with audio' },
+      { name: 'Hostel do Matuto', segment: 'Hospitality', what: 'AI agent that serves guests and takes bookings on WhatsApp' },
       { name: 'CM Fretes', segment: 'Freight', what: 'Integrated WhatsApp and customer service reorganized from a conversation analysis, to answer quotes faster' },
     ],
     casesDescription:
@@ -329,6 +331,7 @@ const copy: Record<Locale, SectionCopy> = {
     ownDescription: 'Negocios de los socios de Arkai que funcionan con nuestros agentes antes de llevar la solución a los clientes.',
     ownOperations: [
       { name: 'Casaê Temporada', segment: 'Alquiler de temporada', what: 'Agente de IA que atiende a huéspedes por WhatsApp, consulta fechas libres y vende estadías, además de ofertas enviadas con audio' },
+      { name: 'Hostel do Matuto', segment: 'Hospedaje', what: 'Agente de IA que atiende a huéspedes y hace reservas por WhatsApp' },
       { name: 'CM Fretes', segment: 'Fletes', what: 'WhatsApp integrado y atención organizada a partir del análisis de las conversaciones, para responder presupuestos más rápido' },
     ],
     casesDescription:
